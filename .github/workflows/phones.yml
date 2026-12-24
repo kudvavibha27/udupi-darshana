@@ -57,7 +57,7 @@ jobs:
         uses: actions/upload-artifact@v7
         with: { name: android-pictures, path: 'phone-*.png', if-no-files-found: ignore }
   iphone:
-    runs-on: xcode-27
+    runs-on: macos-26
     timeout-minutes: 45
     env: { TEAM: '${{ secrets.APPLE_TEAM_ID }}', KEY_ID: '${{ secrets.APPLE_KEY_ID }}', ISSUER: '${{ secrets.APPLE_ISSUER_ID }}', P8: '${{ secrets.APPLE_KEY_P8 }}' }
     steps:

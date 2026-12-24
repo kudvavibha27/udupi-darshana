@@ -56,3 +56,8 @@ test('a business website is dropped only after three days gone, never when every
   let l = {}; for (let i = 0; i < 3; i++) l = await checkLinks(l, bad, list); expect(l).toEqual({ 'https://a.in/': 3 }); expect(await checkLinks(l, async () => false, list)).toEqual({}); expect(await checkLinks(l, async () => true, list)).toEqual(l)
   const o = await run({ fetchText: net(), now, prev: { raw: { links: l } } }); expect(o.dead).toEqual(['https://a.in/'])
 })
+test('greetings and repeated headlines are left out, also from the saved list', async () => {
+  const d = 'Thu, 24 Dec 2026 06:49:00 +0000', two = feed([['Udupi: Leaders Greet on Christmas', d, 'Udupi', 'https://mangalorean.com/1/'], ['New museum opens in Udupi', d, 'Udupi', 'https://mangalorean.com/2/'], ['New museum opens in Udupi', d, 'Udupi', 'https://mangalorean.com/3/']], 'mangalorean.com')
+  const o = await run({ fetchText: net({ mangalorean: two }), now, prev: { news: [{ title: 'Udupi: Leaders Greet on Christmas', url: 'https://mangalorean.com/9/', source: 'x', at: '2026-12-24T01:00:00Z' }] } })
+  expect(o.news.filter(n => /museum/.test(n.title)).length).toBe(1); expect(o.news.some(n => /Greet/.test(n.title))).toBe(false)
+})

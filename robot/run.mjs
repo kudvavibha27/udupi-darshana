@@ -10,6 +10,8 @@ export async function get(url, tries = 3) {
     const t = await r.text(); if (t.length > 8e6) throw new Error('too large'); return t
   } catch (e) { if (i >= tries) throw e; await new Promise(f => setTimeout(f, 3000 * i)) }
 }
+// Headlines saved before a rule was tightened are cleaned up too.
+const JUNK = /\bgreet\w*\b/i
 const NEWS = [['News Karnataka', 'newskarnataka.com', 'https://newskarnataka.com/udupi/feed/'], ['Udupi Times', 'udupitimes.com', 'https://udupitimes.com/feed/'], ['Mangalorean', 'mangalorean.com', 'https://mangalorean.com/feed/']]
 const TOUR = 'https://www.udupitourism.com/experience/festivals-and-events', WARN = 'https://sachet.ndma.gov.in/cap_public_website/rss/rss_india.xml'
 const WX = 'https://api.open-meteo.com/v1/forecast?latitude=13.34&longitude=74.74&current=temperature_2m,weather_code&daily=precipitation_probability_max&timezone=Asia%2FKolkata&forecast_days=1', SEA = 'https://marine-api.open-meteo.com/v1/marine?latitude=13.35&longitude=74.6&daily=wave_height_max&timezone=Asia%2FKolkata&forecast_days=1'
@@ -35,7 +37,7 @@ export async function run({ fetchText = get, prev = {}, now = Date.now(), links 
   raw.news = uniq([...raw.news, ...(was.news || [])], e => e.id).filter(e => (e.to || e.from) >= today)
   raw.offs = uniq([...raw.offs, ...(was.offs || [])], e => e.url).filter(e => e.at > now - 45 * 864e5)
   notices = uniq([...notices, ...(prev.notices || [])], n => n.url).filter(n => n.until >= today).slice(0, 8)
-  news = uniq([...news, ...(prev.news || [])], n => n.url).filter(n => Date.parse(n.at) > now - 10 * 864e5).sort((a, b) => a.at < b.at ? 1 : -1).slice(0, 24)
+  news = uniq(uniq([...news, ...(prev.news || [])], n => n.url), n => n.title.toLowerCase()).filter(n => !JUNK.test(n.title)).filter(n => Date.parse(n.at) > now - 10 * 864e5).sort((a, b) => a.at < b.at ? 1 : -1).slice(0, 24)
   seen = merge(EVENTS, raw.official, raw.news, raw.offs, today)
   return { v: 1, at, events: seen, notices, news, weather, sources, dead: Object.keys(raw.links).filter(u => raw.links[u] >= 3), raw }
 }

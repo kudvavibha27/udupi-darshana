@@ -17,7 +17,12 @@ Every hour GitHub runs `robot/run.mjs`, writes `src/data/live.json`, rebuilds th
 
 Rules are in `robot/read.mjs`, tests in `tests/robot.test.js`. If a source fails, its last good answer stays. If one is silent for two days, GitHub emails the owner. Business websites are checked daily; a site gone for three days loses its button. Events that appear only on Facebook, Instagram, posters or by word of mouth are not found. Phone numbers, taxi prices, places, stories and dishes are written in the code and do not refresh.
 
-## Go live
+## Go live on Hostinger (or any Node.js hosting)
+`npm run hosting` makes `../udupi-darshana-hostinger.zip`: the website plus the robot in one small Node.js app (`hosting/server.js`). Create the subdomain `udupi.mahamayahomestay.cloud` as its own website, choose Web app > Upload your files, preset Express, entry file `server.js`, Node 22 or 24, no build command. The list refreshes hourly while the site is awake, and on the first visit when it was asleep. `/health` shows when each source last answered. Build with another address by setting `VITE_SITE_URL` first.
+
+Android without GitHub: `scripts/Build-Android-App.bat`, inside the ready-made `udupi-android-build` folder, uses the Java in Android Studio.
+
+## Go live on GitHub Pages instead
 1. Create a **public** GitHub repository named `udupi-darshana` and push this folder to `main`.
 2. Settings > Pages > Source: **GitHub Actions**. Actions > "Website and live events" > Run workflow. The address is `https://YOUR-NAME.github.io/udupi-darshana/`.
 3. Optional, Settings > Secrets and variables > Actions > Variables: `CONTACT_EMAIL` (only to change the address on the privacy page), `SITE_URL` (your own domain, ending with `/`).
