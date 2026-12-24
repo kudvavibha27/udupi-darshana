@@ -1,6 +1,6 @@
 {
  "v": 1,
- "at": "2026-12-24T10:00:00.000Z",
+ "at": "2026-12-24T10:59:45.954Z",
  "events": [
   {
    "id": "ev-xmas",
@@ -495,7 +495,7 @@
    "id": "of-navaratri-sharada-mahotsava-2027",
    "kind": "festival",
    "name": "Navaratri, Sharada Mahotsava",
-   "place": "Kollur, Mandarthi and Udupi town",
+   "place": "Kollur, Mandarthi and Udupi town; Byndoor, Brahmavar and Udupi taluks",
    "from": "2027-09-30",
    "to": "2027-10-09",
    "subject": "hulivesha",
@@ -663,6 +663,18 @@
  ],
  "news": [
   {
+   "title": "Udupi: Leaders Greet on Christmas",
+   "url": "https://www.mangalorean.com/udupi-leaders-greet-on-christmas-4/",
+   "source": "Mangalorean",
+   "at": "2026-12-24T10:38:46.000Z"
+  },
+  {
+   "title": "Udupi: Leaders Greet on Christmas",
+   "url": "https://www.mangalorean.com/udupi-leaders-greet-on-christmas-3/",
+   "source": "Mangalorean",
+   "at": "2026-12-24T10:33:42.000Z"
+  },
+  {
    "title": "Karkala schools to get three-day holiday for Bahubali Mahamastakabhisheka",
    "url": "https://newskarnataka.com/udupi/karkala-schools-to-get-three-day-holiday-for-bahubali-mahamastakabhisheka/23122026/",
    "source": "News Karnataka",
@@ -675,49 +687,54 @@
    "at": "2026-12-23T05:27:52.000Z"
   }
  ],
- "weather": null,
+ "weather": {
+  "t": 29,
+  "rain": 0,
+  "at": "2026-12-24T10:59:45.954Z",
+  "wave": 0.7
+ },
  "sources": [
   {
    "name": "Udupi Tourism",
    "url": "https://www.udupitourism.com/experience/festivals-and-events",
    "ok": true,
-   "at": "2026-12-24T10:00:00.000Z",
+   "at": "2026-12-24T10:59:45.954Z",
    "found": 38
   },
   {
    "name": "News Karnataka",
    "url": "https://newskarnataka.com/udupi/feed/",
-   "ok": true,
+   "ok": false,
    "at": "2026-12-24T10:00:00.000Z",
-   "found": 4
+   "why": "answered 403"
   },
   {
    "name": "Udupi Times",
    "url": "https://udupitimes.com/feed/",
-   "ok": false,
-   "at": null,
-   "why": "not read yet"
+   "ok": true,
+   "at": "2026-12-24T10:59:45.954Z",
+   "found": 0
   },
   {
    "name": "Mangalorean",
    "url": "https://mangalorean.com/feed/",
-   "ok": false,
-   "at": null,
-   "why": "not read yet"
+   "ok": true,
+   "at": "2026-12-24T10:59:45.954Z",
+   "found": 2
   },
   {
    "name": "National disaster alerts (NDMA)",
    "url": "https://sachet.ndma.gov.in/cap_public_website/rss/rss_india.xml",
-   "ok": false,
-   "at": null,
-   "why": "not read yet"
+   "ok": true,
+   "at": "2026-12-24T10:59:45.954Z",
+   "found": 0
   },
   {
    "name": "Open-Meteo",
    "url": "https://api.open-meteo.com/v1/forecast?latitude=13.34&longitude=74.74&current=temperature_2m,weather_code&daily=precipitation_probability_max&timezone=Asia%2FKolkata&forecast_days=1",
-   "ok": false,
-   "at": null,
-   "why": "not read yet"
+   "ok": true,
+   "at": "2026-12-24T10:59:45.954Z",
+   "found": 1
   }
  ],
  "dead": [],
@@ -1071,7 +1088,7 @@
     "id": "of-navaratri-sharada-mahotsava-2027",
     "kind": "festival",
     "name": "Navaratri, Sharada Mahotsava",
-    "place": "Kollur, Mandarthi and Udupi town",
+    "place": "Kollur, Mandarthi and Udupi town; Byndoor, Brahmavar and Udupi taluks",
     "from": "2027-09-30",
     "to": "2027-10-09",
     "subject": "hulivesha",
