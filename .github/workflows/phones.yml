@@ -1,0 +1,91 @@
+name: Android and iPhone apps
+on:
+  push: { branches: [main], paths-ignore: ['**.md', 'robot/**'] }
+  workflow_dispatch: {}
+permissions: { contents: write }
+concurrency: { group: phones, cancel-in-progress: true }
+env:
+  APP_BUILD: ${{ github.run_number }}
+  VITE_CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
+  VITE_SITE_URL: ${{ vars.SITE_URL || format('https://{0}.github.io/{1}/', github.repository_owner, github.event.repository.name) }}
+  VITE_SUPABASE_URL: ${{ secrets.VITE_SUPABASE_URL }}
+  VITE_SUPABASE_ANON_KEY: ${{ secrets.VITE_SUPABASE_ANON_KEY }}
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env: { KEY_64: '${{ secrets.ANDROID_KEY }}', KEY_PASSWORD: '${{ secrets.ANDROID_KEY_PASSWORD }}' }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 24, cache: npm }
+      - uses: actions/setup-java@v6
+        with: { distribution: temurin, java-version: 21, cache: gradle }
+      - run: npm ci
+      - run: npm run sync
+      - name: Test app
+        run: cd android && chmod +x gradlew && ./gradlew assembleDebug && cp app/build/outputs/apk/debug/app-debug.apk ../udupi-darshana-test.apk
+      - uses: actions/upload-artifact@v7
+        with: { name: udupi-darshana-test-app, path: udupi-darshana-test.apk }
+      - name: Put the test app where a phone can download it
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          gh release view test >/dev/null 2>&1 || gh release create test --prerelease --title "Test app for Android" --notes "Open this page on an Android phone and tap udupi-darshana-test.apk. For testing only."
+          gh release upload test udupi-darshana-test.apk --clobber
+      - name: Play Store file
+        if: env.KEY_64 != ''
+        run: |
+          printf '%s' "$KEY_64" | base64 -d > "$RUNNER_TEMP/store.jks"
+          cd android && KEY_FILE="$RUNNER_TEMP/store.jks" ./gradlew bundleRelease
+          rm -f "$RUNNER_TEMP/store.jks"
+      - if: env.KEY_64 != ''
+        uses: actions/upload-artifact@v7
+        with: { name: udupi-darshana-play-store, path: android/app/build/outputs/bundle/release/app-release.aab }
+  android-opens:
+    needs: android
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with: { name: udupi-darshana-test-app }
+      - run: echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm.rules && sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - name: Install it on a pretend phone, open it and take a picture
+        uses: reactivecircus/android-emulator-runner@v2
+        with: { api-level: 34, arch: x86_64, target: google_apis, script: bash scripts/android-opens.sh }
+      - if: always()
+        uses: actions/upload-artifact@v7
+        with: { name: android-pictures, path: 'phone-*.png', if-no-files-found: ignore }
+  iphone:
+    runs-on: xcode-27
+    timeout-minutes: 45
+    env: { TEAM: '${{ secrets.APPLE_TEAM_ID }}', KEY_ID: '${{ secrets.APPLE_KEY_ID }}', ISSUER: '${{ secrets.APPLE_ISSUER_ID }}', P8: '${{ secrets.APPLE_KEY_P8 }}' }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 24, cache: npm }
+      - run: npm ci
+      - run: npm run sync
+      - name: Build for a pretend iPhone
+        run: cd ios/App && xcodebuild -project App.xcodeproj -scheme App -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath out CODE_SIGNING_ALLOWED=NO build
+      - name: Open it and take a picture
+        run: |
+          ID=$(xcrun simctl list devices available | grep -E 'iPhone' | head -1 | grep -oE '[0-9A-F-]{36}')
+          xcrun simctl boot "$ID"; xcrun simctl bootstatus "$ID" -b
+          xcrun simctl install "$ID" ios/App/out/Build/Products/Debug-iphonesimulator/App.app
+          xcrun simctl launch "$ID" in.udupidarshana.app; sleep 20
+          xcrun simctl io "$ID" screenshot iphone.png
+          xcrun simctl spawn "$ID" launchctl list | grep -q in.udupidarshana.app
+      - if: always()
+        uses: actions/upload-artifact@v7
+        with: { name: iphone-picture, path: iphone.png, if-no-files-found: ignore }
+      - name: Send to TestFlight
+        if: env.P8 != ''
+        run: |
+          printf '%s' "$P8" > "$RUNNER_TEMP/key.p8"
+          AUTH=(-allowProvisioningUpdates -authenticationKeyPath "$RUNNER_TEMP/key.p8" -authenticationKeyID "$KEY_ID" -authenticationKeyIssuerID "$ISSUER")
+          cd ios/App
+          xcodebuild -project App.xcodeproj -scheme App -destination 'generic/platform=iOS' -archivePath out/App.xcarchive DEVELOPMENT_TEAM="$TEAM" CODE_SIGN_IDENTITY="Apple Development" CURRENT_PROJECT_VERSION="$APP_BUILD" "${AUTH[@]}" archive
+          printf '<?xml version="1.0" encoding="UTF-8"?><plist version="1.0"><dict><key>method</key><string>app-store-connect</string><key>destination</key><string>upload</string><key>teamID</key><string>%s</string><key>signingStyle</key><string>automatic</string></dict></plist>' "$TEAM" > out/export.plist
+          xcodebuild -exportArchive -archivePath out/App.xcarchive -exportOptionsPlist out/export.plist -exportPath out/send "${AUTH[@]}"
+          rm -f "$RUNNER_TEMP/key.p8"

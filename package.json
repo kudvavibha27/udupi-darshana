@@ -1,0 +1,49 @@
+{
+  "name": "udupi-app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "oxlint --quiet src robot scripts && vitest run",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "robot": "node robot/run.mjs",
+    "seed": "node scripts/seed.mjs",
+    "sync": "vite build && cap sync",
+    "android": "npm run sync && cap open android",
+    "ios": "npm run sync && cap open ios",
+    "photos": "node scripts/photos.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@capacitor/app": "^9.0.3",
+    "@capacitor/core": "^9.2.1",
+    "@capacitor/splash-screen": "^9.0.3",
+    "@capacitor/status-bar": "^9.0.3",
+    "@fontsource-variable/anek-devanagari": "^5.3.1",
+    "@fontsource-variable/anek-kannada": "^5.3.1",
+    "@fontsource/baloo-tamma-2": "^5.3.1",
+    "@supabase/supabase-js": "^2.121.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^9.2.1",
+    "@capacitor/ios": "^9.2.1",
+    "@electric-sql/pglite": "^0.6.4",
+    "@vitejs/plugin-react": "^6.4.0",
+    "oxlint": "^1.99.0",
+    "sharp": "^0.35.6",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  }
+}

@@ -1,0 +1,1276 @@
+{
+ "v": 1,
+ "at": "2026-12-24T10:00:00.000Z",
+ "events": [
+  {
+   "id": "ev-xmas",
+   "kind": "festival",
+   "name": "Christmas",
+   "place": "Churches across the district",
+   "from": "2026-12-24",
+   "to": "2026-12-25",
+   "tradition": "christmas"
+  },
+  {
+   "id": "nw-malpe-food-fest",
+   "kind": "festival",
+   "name": "Malpe Food Fest",
+   "place": "Malpe Beach",
+   "from": "2026-12-26",
+   "to": "2026-12-27",
+   "subject": "food-fishfry",
+   "auto": 1,
+   "src": {
+    "name": "News Karnataka",
+    "url": "https://newskarnataka.com/udupi/malpe-food-fest-2026-to-be-held-on-december-26-and-27/18122026/"
+   }
+  },
+  {
+   "id": "kb-mulki",
+   "kind": "kambala",
+   "name": "Mulki Kambala",
+   "place": "Mulki",
+   "from": "2026-12-26",
+   "near": 1
+  },
+  {
+   "id": "kb-ballamanja",
+   "kind": "kambala",
+   "name": "Ballamanja Kambala",
+   "place": "Ballamanja, Belthangady",
+   "from": "2026-12-27",
+   "near": 1
+  },
+  {
+   "id": "nw-sri-shankara-vijayotsava",
+   "kind": "festival",
+   "name": "Sri Shankara Vijayotsava",
+   "place": "MGM College Grounds, Udupi",
+   "from": "2026-12-28",
+   "to": "2026-12-30",
+   "subject": "rathotsava",
+   "auto": 1,
+   "src": {
+    "name": "Daijiworld",
+    "url": "https://www.daijiworld.com/news/newsDisplay?newsID=1337363"
+   }
+  },
+  {
+   "id": "kb-miyar",
+   "kind": "kambala",
+   "name": "Miyar Kambala",
+   "place": "Miyar, Karkala",
+   "from": "2027-01-02",
+   "lat": 13.24,
+   "lng": 75.01,
+   "src": {
+    "name": "Udupi Tourism",
+    "url": "https://www.udupitourism.com/event/kambala-buffalo-race"
+   }
+  },
+  {
+   "id": "kb-naringana",
+   "kind": "kambala",
+   "name": "Naringana Kambala",
+   "place": "Naringana, Ullal",
+   "from": "2027-01-09",
+   "near": 1
+  },
+  {
+   "id": "ev-sapta",
+   "kind": "festival",
+   "name": "Saptotsava",
+   "place": "Sri Krishna Matha, Udupi",
+   "from": "2027-01-10",
+   "to": "2027-01-15",
+   "tradition": "saptotsava",
+   "confirm": 1,
+   "src": {
+    "name": "Udupi Tourism",
+    "url": "https://www.udupitourism.com/event/saptotsava-makara-sankranti"
+   }
+  },
+  {
+   "id": "nw-udupipages-beach-run",
+   "kind": "festival",
+   "name": "Udupipages Beach Run",
+   "place": "Malpe Padukere Ground",
+   "from": "2027-01-10",
+   "subject": "malpe-beach",
+   "auto": 1,
+   "src": {
+    "name": "Udupipages Beach Run",
+    "url": "https://www.udupibeachrun.com/"
+   }
+  },
+  {
+   "id": "of-brahmakalashotsava-and-jatra-mahotsava-2027",
+   "kind": "festival",
+   "name": "Brahmakalashotsava and Jatra Mahotsava",
+   "place": "Sri Mahasatishwari Masti Amma Temple, Kodi Kanyana, Brahmavara taluk",
+   "from": "2027-01-14",
+   "to": "2027-01-21",
+   "subject": "rathotsava",
+   "auto": 1,
+   "src": {
+    "name": "Udupi Tourism",
+    "url": "https://www.udupitourism.com/event/brahmakalashotsava-jatra-mahotsava"
+   }
+  },
+  {
+   "id": "of-karnataka-state-inter-university-athletics-champio-2027",
+   "kind": "festival",
+   "name": "Karnataka State Inter University Athletics Championships",
+   "place": "Udupi",
+   "from": "2027-01-15",
+   "subject": "krishna-matha",
+   "auto": 1,
+   "src": {
+    "name": "Udupi Tourism",
+    "url": "https://www.udupitourism.com/experience/festivals-and-events"
+   }
+  },
+  {
+   "id": "of-shankaranarayana-jatre-and-rathotsava-2027",
+   "kind": "festival",
+   "name": "Shankaranarayana Jatre and Rathotsava",
+   "place": "Shri Shankaranarayana Temple, Kundapura taluk",
+   "from": "2027-01-15",
+   "subject": "rathotsava",
+   "auto": 1,
+   "src": {
+    "name": "Udupi Tourism",
+    "url": "https://www.udupitourism.com/event/shankaranarayana-jatre-rathotsava"
+   }
+  },
+  {
+   "id": "kb-adve",
+   "kind": "kambala",
+   "name": "Adve Kambala",
+   "place": "Adve, Nandikoor",
+   "from": "2027-01-16",
+   "lat": 13.115,
+   "lng": 74.81,
+   "src": {
+    "name": "Udupi Tourism",
+    "url": "https://www.udupitourism.com/event/adve-nandikooru-kambala"
+   }
+  },
+  {
+   "id": "kb-moodbidri",
+   "kind": "kambala",
+   "name": "Moodbidri Kambala",
+   "place": "Moodbidri",
+   "from": "2027-01-23",
+   "near": 1
+  },
+  {
+   "id": "of-attur-festival-st-lawrence-shrine-basilica-karkala-2027",
+   "kind": "festival",
+   "name": "Attur Festival – St. Lawrence Shrine Basilica, Karkala",
+   "place": "St. Lawrence Shrine Basilica, Karkala",
+   "from": "2027-01-24",
+   "to": "2027-01-28",
+   "subject": "attur-feast",
+   "auto": 1,
+   "src": {
+    "name": "Udupi Tourism",
+    "url": "https://www.udupitourism.com/event/attur-festival-udupi"
+   }
+  },
+  {
+   "id": "kb-aikala",
+   "kind": "kambala",
+   "name": "Aikala Kambala",
+   "place": "Aikala, Kinnigoli",
+   "from": "2027-01-30",
+   "near": 1
+  },
+  {
+   "id": "kb-puttur",
+   "kind": "kambala",
+   "name": "Puttur Kambala",
+   "place": "Puttur",
+   "from": "2027-02-06",
+   "near": 1
+  },
+  {
+   "id": "ev-mahamastaka",
+   "kind": "festival",
+   "name": "Mahamastakabhisheka",
+   "place": "Gommata Betta, Karkala",
+   "from": "2027-02-08",
+   "to": "2027-02-28",
+   "tradition": "mahamastaka",
+   "big": 1,
+   "src": {
+    "name": "Udupi Tourism",
+    "url": "https://www.udupitourism.com/event/bahubali-mahamastakabhisheka-karkala"
+   }
+  },
+  {
+   "id": "kb-jeppu",
+   "kind": "kambala",
+   "name": "Jeppu Kambala",
+   "place": "Jeppu, Mangaluru",
+   "from": "2027-02-13",
+   "near": 1
+  },
+  {
+   "id": "of-sri-madhva-navami-2027",
+   "kind": "festival",
+   "name": "Sri Madhva Navami",
+   "place": "Sri Anantheshwara Temple and Sri Krishna Mutt, Udupi",
+   "from": "2027-02-15",
+   "subject": "rathotsava",
+   "auto": 1,
+   "src": {
+    "name": "Udupi Tourism",
+    "url": "https://www.udupitourism.com/event/sri-madhva-navami"
+   }
+  },
+  {
+   "id": "kb-vamanjoor",
+   "kind": "kambala",
+   "name": "Vamanjoor Kambala",
+   "place": "Vamanjoor, Mangaluru",
+   "from": "2027-02-20",
+   "near": 1
+  },
+  {
+   "id": "kb-yermal",
+   "kind": "kambala",
+   "name": "Yermal Kambala",
+   "place": "Yermal, Kapu",
+   "from": "2027-02-27",
+   "lat": 13.17,
+   "lng": 74.76,
+   "src": {
+    "name": "Udupi Tourism",
+    "url": "https://www.udupitourism.com/event/yermal-kambala"
+   }
+  },
+  {
+   "id": "of-maha-shivaratri-2027",
+   "kind": "festival",
+   "name": "Maha Shivaratri",
+   "place": "Kotilingeshwara Temple and Shiva temples across the district",
+   "from": "2027-03-06",
+   "subject": "rathotsava",
+   "auto": 1,
+   "src": {
+    "name": "Udupi Tourism",
+    "url": "https://www.udupitourism.com/event/maha-shivaratri"
+   }
+  },
+  {
+   "id": "kb-bantwal",
+   "kind": "kambala",
+   "name": "Bantwal Kambala",
+   "place": "Bantwal",
+   "from": "2027-03-07",
+   "near": 1,
+   "confirm": 1
+  },
+  {
+   "id": "kb-uppinangady",
+   "kind": "kambala",
+   "name": "Uppinangady Kambala",
+   "place": "Uppinangady",
+   "from": "2027-03-13",
+   "near": 1,
+   "confirm": 1
+  },
+  {
+   "id": "of-suggi-mari-pooje-kaup-2027",
+   "kind": "festival",
+   "name": "Suggi Mari Pooje, Kaup",
+   "place": "Marigudi temples, Kaup",
+   "from": "2027-03-16",
+   "subject": "rathotsava",
+   "auto": 1,
+   "src": {
+    "name": "Udupi Tourism",
+    "url": "https://www.udupitourism.com/event/suggi-mari-pooje"
+   }
+  },
+  {
+   "id": "kb-venoor",
+   "kind": "kambala",
+   "name": "Venoor Kambala",
+   "place": "Venoor",
+   "from": "2027-03-20",
+   "near": 1
+  },
+  {
+   "id": "of-holi-and-the-kudubi-holi-dance-2027",
+   "kind": "festival",
+   "name": "Holi and the Kudubi Holi Dance",
+   "place": "Suralu Aramane, Brahmavara taluk",
+   "from": "2027-03-21",
+   "to": "2027-03-22",
+   "subject": "krishna-matha",
+   "auto": 1,
+   "src": {
+    "name": "Udupi Tourism",
+    "url": "https://www.udupitourism.com/event/holi-kudubi-dance"
+   }
+  },
+  {
+   "id": "kb-bangady",
+   "kind": "kambala",
+   "name": "Bangady Kambala",
+   "place": "Bangady, Belthangady",
+   "from": "2027-03-27",
+   "near": 1,
+   "confirm": 1
+  },
+  {
+   "id": "of-mookambika-temple-annual-car-festival-2027",
+   "kind": "festival",
+   "name": "Mookambika Temple – Annual Car Festival",
+   "place": "Kollur Sri Mookambika Temple, Byndoor taluk",
+   "from": "2027-03-29",
+   "subject": "rathotsava",
+   "auto": 1,
+   "src": {
+    "name": "Udupi Tourism",
+    "url": "https://www.udupitourism.com/event/mookambika-temple-annual-car-festival"
+   }
+  },
+  {
+   "id": "kb-gurupura",
+   "kind": "kambala",
+   "name": "Gurupura Kambala",
+   "place": "Gurupura",
+   "from": "2027-04-03",
+   "near": 1
+  },
+  {
+   "id": "of-ugadi-2027",
+   "kind": "festival",
+   "name": "Ugadi",
+   "place": "Across the district",
+   "from": "2027-04-07",
+   "subject": "krishna-matha",
+   "auto": 1,
+   "src": {
+    "name": "Udupi Tourism",
+    "url": "https://www.udupitourism.com/event/ugadi"
+   }
+  },
+  {
+   "id": "kb-balkunje",
+   "kind": "kambala",
+   "name": "Balkunje Kambala",
+   "place": "Balkunje, Mulki",
+   "from": "2027-04-10",
+   "near": 1
+  },
+  {
+   "id": "ev-bisu",
+   "kind": "festival",
+   "name": "Bisu Parba",
+   "place": "Across the district",
+   "from": "2027-04-14",
+   "tradition": "bisu",
+   "src": {
+    "name": "Udupi Tourism",
+    "url": "https://www.udupitourism.com/event/bisu-tulu-new-year"
+   }
+  },
+  {
+   "id": "kb-harekala",
+   "kind": "kambala",
+   "name": "Harekala Kambala",
+   "place": "Harekala, Mangaluru",
+   "from": "2027-04-17",
+   "near": 1
+  },
+  {
+   "id": "kb-badagabettu",
+   "kind": "kambala",
+   "name": "Badagabettu Kambala",
+   "place": "80 Badagabettu, Udupi",
+   "from": "2027-04-24",
+   "lat": 13.355,
+   "lng": 74.78,
+   "src": {
+    "name": "Udupi Tourism",
+    "url": "https://www.udupitourism.com/event/badagabettu-kambala"
+   }
+  },
+  {
+   "id": "kb-kadandale",
+   "kind": "kambala",
+   "name": "Kadandale Parari Kambala",
+   "place": "Kadandale, Moodbidri",
+   "from": "2027-05-01",
+   "near": 1,
+   "src": {
+    "name": "Udupi Tourism",
+    "url": "https://www.udupitourism.com/event/kambala-buffalo-race"
+   }
+  },
+  {
+   "id": "of-narasimha-jayanti-2027",
+   "kind": "festival",
+   "name": "Narasimha Jayanti",
+   "place": "Sri Guru Narasimha Temple, Saligrama, Brahmavara taluk",
+   "from": "2027-05-18",
+   "subject": "rathotsava",
+   "auto": 1,
+   "src": {
+    "name": "Udupi Tourism",
+    "url": "https://www.udupitourism.com/event/narasimha-jayanti"
+   }
+  },
+  {
+   "id": "of-aati-mari-pooje-kaup-2027",
+   "kind": "festival",
+   "name": "Aati Mari Pooje, Kaup",
+   "place": "Marigudi temples, Kaup",
+   "from": "2027-07-20",
+   "subject": "rathotsava",
+   "auto": 1,
+   "src": {
+    "name": "Udupi Tourism",
+    "url": "https://www.udupitourism.com/event/aati-mari-pooje"
+   }
+  },
+  {
+   "id": "of-nagara-panchami-2027",
+   "kind": "festival",
+   "name": "Nagara Panchami",
+   "place": "Naga banas across the district",
+   "from": "2027-08-06",
+   "subject": "nagamandala",
+   "auto": 1,
+   "src": {
+    "name": "Udupi Tourism",
+    "url": "https://www.udupitourism.com/event/nagara-panchami"
+   }
+  },
+  {
+   "id": "of-vitla-pindi-2027",
+   "kind": "festival",
+   "name": "Vitla Pindi",
+   "place": "Sri Krishna Mutt, Udupi",
+   "from": "2027-08-25",
+   "to": "2027-08-26",
+   "subject": "vitlapindi",
+   "auto": 1,
+   "src": {
+    "name": "Udupi Tourism",
+    "url": "https://www.udupitourism.com/event/vitla-pindi-sri-krishna-temple"
+   }
+  },
+  {
+   "id": "of-gowri-and-ganesha-chaturthi-2027",
+   "kind": "festival",
+   "name": "Gowri and Ganesha Chaturthi",
+   "place": "Across the district",
+   "from": "2027-09-03",
+   "to": "2027-09-04",
+   "subject": "krishna-matha",
+   "auto": 1,
+   "src": {
+    "name": "Udupi Tourism",
+    "url": "https://www.udupitourism.com/event/gowri-and-ganesha-chaturthi"
+   }
+  },
+  {
+   "id": "ev-monti",
+   "kind": "festival",
+   "name": "Monti Fest",
+   "place": "Catholic parishes",
+   "from": "2027-09-08",
+   "tradition": "monti-fest",
+   "src": {
+    "name": "Udupi Tourism",
+    "url": "https://www.udupitourism.com/event/monti-fest"
+   }
+  },
+  {
+   "id": "of-navaratri-sharada-mahotsava-2027",
+   "kind": "festival",
+   "name": "Navaratri, Sharada Mahotsava",
+   "place": "Kollur, Mandarthi and Udupi town",
+   "from": "2027-09-30",
+   "to": "2027-10-09",
+   "subject": "hulivesha",
+   "auto": 1,
+   "src": {
+    "name": "Udupi Tourism",
+    "url": "https://www.udupitourism.com/event/navaratri-sharada-mahotsava"
+   }
+  },
+  {
+   "id": "of-uchila-dasara-2027",
+   "kind": "festival",
+   "name": "Uchila Dasara",
+   "place": "Shri Mahalakshmi Temple, Uchila, Kapu taluk",
+   "from": "2027-09-30",
+   "to": "2027-10-10",
+   "subject": "hulivesha",
+   "auto": 1,
+   "src": {
+    "name": "Udupi Tourism",
+    "url": "https://www.udupitourism.com/event/uchila-dasara"
+   }
+  },
+  {
+   "id": "of-vijayadashami-vidyarambha-2027",
+   "kind": "festival",
+   "name": "Vijayadashami, Vidyarambha",
+   "place": "Sri Mookambika Temple, Kollur, Byndoor taluk",
+   "from": "2027-10-09",
+   "subject": "rathotsava",
+   "auto": 1,
+   "src": {
+    "name": "Udupi Tourism",
+    "url": "https://www.udupitourism.com/event/vijayadashami-vidyarambha"
+   }
+  },
+  {
+   "id": "of-madhva-jayanti-2027",
+   "kind": "festival",
+   "name": "Madhva Jayanti",
+   "place": "Pajaka Kshetra, Kunjarugiri, Kaup taluk",
+   "from": "2027-10-10",
+   "subject": "rathotsava",
+   "auto": 1,
+   "src": {
+    "name": "Udupi Tourism",
+    "url": "https://www.udupitourism.com/event/madhva-jayanti"
+   }
+  },
+  {
+   "id": "of-deepavali-balindra-puje-go-puje-2027",
+   "kind": "festival",
+   "name": "Deepavali, Balindra Puje, Go Puje",
+   "place": "Across the district",
+   "from": "2027-10-28",
+   "to": "2027-10-30",
+   "subject": "krishna-matha",
+   "auto": 1,
+   "src": {
+    "name": "Udupi Tourism",
+    "url": "https://www.udupitourism.com/event/deepavali-balindra-puje"
+   }
+  },
+  {
+   "id": "of-laksha-deepotsava-2027",
+   "kind": "festival",
+   "name": "Laksha Deepotsava",
+   "place": "Sri Krishna Mutt, Udupi",
+   "from": "2027-11-11",
+   "subject": "krishna-matha",
+   "auto": 1,
+   "src": {
+    "name": "Udupi Tourism",
+    "url": "https://www.udupitourism.com/event/laksha-deepotsava"
+   }
+  },
+  {
+   "id": "of-jarde-mari-pooje-2027",
+   "kind": "festival",
+   "name": "Jarde Mari Pooje",
+   "place": "Marigudi temples, Kaup",
+   "from": "2027-11-23",
+   "subject": "rathotsava",
+   "auto": 1,
+   "src": {
+    "name": "Udupi Tourism",
+    "url": "https://www.udupitourism.com/event/jarde-mari-pooje"
+   }
+  },
+  {
+   "id": "of-subramanya-shashti-2027",
+   "kind": "festival",
+   "name": "Subramanya Shashti",
+   "place": "Subramanya temples across the district",
+   "from": "2027-12-04",
+   "subject": "rathotsava",
+   "auto": 1,
+   "src": {
+    "name": "Udupi Tourism",
+    "url": "https://www.udupitourism.com/event/subramanya-shashti"
+   }
+  },
+  {
+   "id": "of-udupi-triathlon-2027",
+   "kind": "festival",
+   "name": "Udupi Triathlon",
+   "place": "Udupi",
+   "from": "2027-12-05",
+   "subject": "malpe-beach",
+   "auto": 1,
+   "src": {
+    "name": "Udupi Tourism",
+    "url": "https://www.udupitourism.com/experience/festivals-and-events"
+   }
+  },
+  {
+   "id": "of-gita-jayanti-2027",
+   "kind": "festival",
+   "name": "Gita Jayanti",
+   "place": "Sri Krishna Matha, Udupi",
+   "from": "2027-12-09",
+   "subject": "rathotsava",
+   "auto": 1,
+   "src": {
+    "name": "Udupi Tourism",
+    "url": "https://www.udupitourism.com/event/gita-jayanti"
+   }
+  },
+  {
+   "id": "of-christmas-2027",
+   "kind": "festival",
+   "name": "Christmas",
+   "place": "Milagres Cathedral, Kallianpur, Udupi taluk",
+   "from": "2027-12-25",
+   "subject": "christmas",
+   "auto": 1,
+   "src": {
+    "name": "Udupi Tourism",
+    "url": "https://www.udupitourism.com/event/christmas-kallianpur"
+   }
+  },
+  {
+   "id": "of-new-year-eve-2027",
+   "kind": "festival",
+   "name": "New Year Eve",
+   "place": "Malpe Beach, Udupi taluk",
+   "from": "2027-12-31",
+   "subject": "malpe-beach",
+   "auto": 1,
+   "src": {
+    "name": "Udupi Tourism",
+    "url": "https://www.udupitourism.com/event/new-year-eve-malpe"
+   }
+  }
+ ],
+ "notices": [
+  {
+   "title": "Malpe fishing harbour shutdown on December 26",
+   "url": "https://newskarnataka.com/udupi/malpe-fishing-harbour-shutdown-on-december-26/24122026/",
+   "source": "News Karnataka",
+   "at": "2026-12-24T05:02:00.000Z",
+   "until": "2026-12-26",
+   "from": "2026-12-26"
+  }
+ ],
+ "news": [
+  {
+   "title": "Karkala schools to get three-day holiday for Bahubali Mahamastakabhisheka",
+   "url": "https://newskarnataka.com/udupi/karkala-schools-to-get-three-day-holiday-for-bahubali-mahamastakabhisheka/23122026/",
+   "source": "News Karnataka",
+   "at": "2026-12-23T16:24:23.000Z"
+  },
+  {
+   "title": "Malpe Sea Walk in Udupi Faces Maintenance Neglect",
+   "url": "https://newskarnataka.com/udupi/malpe-sea-walk-in-udupi-faces-maintenance-neglect/23122026/",
+   "source": "News Karnataka",
+   "at": "2026-12-23T05:27:52.000Z"
+  }
+ ],
+ "weather": null,
+ "sources": [
+  {
+   "name": "Udupi Tourism",
+   "url": "https://www.udupitourism.com/experience/festivals-and-events",
+   "ok": true,
+   "at": "2026-12-24T10:00:00.000Z",
+   "found": 38
+  },
+  {
+   "name": "News Karnataka",
+   "url": "https://newskarnataka.com/udupi/feed/",
+   "ok": true,
+   "at": "2026-12-24T10:00:00.000Z",
+   "found": 4
+  },
+  {
+   "name": "Udupi Times",
+   "url": "https://udupitimes.com/feed/",
+   "ok": false,
+   "at": null,
+   "why": "not read yet"
+  },
+  {
+   "name": "Mangalorean",
+   "url": "https://mangalorean.com/feed/",
+   "ok": false,
+   "at": null,
+   "why": "not read yet"
+  },
+  {
+   "name": "National disaster alerts (NDMA)",
+   "url": "https://sachet.ndma.gov.in/cap_public_website/rss/rss_india.xml",
+   "ok": false,
+   "at": null,
+   "why": "not read yet"
+  },
+  {
+   "name": "Open-Meteo",
+   "url": "https://api.open-meteo.com/v1/forecast?latitude=13.34&longitude=74.74&current=temperature_2m,weather_code&daily=precipitation_probability_max&timezone=Asia%2FKolkata&forecast_days=1",
+   "ok": false,
+   "at": null,
+   "why": "not read yet"
+  }
+ ],
+ "dead": [],
+ "raw": {
+  "official": [
+   {
+    "id": "of-baradibeedu-kambala-2026",
+    "kind": "kambala",
+    "name": "Baradibeedu Kambala",
+    "place": "Baradibeedu",
+    "from": "2026-11-12",
+    "subject": "kambala",
+    "auto": 1,
+    "src": {
+     "name": "Udupi Tourism",
+     "url": "https://www.udupitourism.com/event/kambala-buffalo-race"
+    }
+   },
+   {
+    "id": "of-sanoor-kambala-2026",
+    "kind": "kambala",
+    "name": "Sanoor Kambala",
+    "place": "Sanoor",
+    "from": "2026-11-14",
+    "subject": "kambala",
+    "auto": 1,
+    "src": {
+     "name": "Udupi Tourism",
+     "url": "https://www.udupitourism.com/event/kambala-buffalo-race"
+    }
+   },
+   {
+    "id": "of-miyar-kambala-2027",
+    "kind": "kambala",
+    "name": "Miyar Kambala",
+    "place": "Miyar",
+    "from": "2027-01-02",
+    "subject": "kambala",
+    "auto": 1,
+    "src": {
+     "name": "Udupi Tourism",
+     "url": "https://www.udupitourism.com/event/kambala-buffalo-race"
+    }
+   },
+   {
+    "id": "of-brahmakalashotsava-and-jatra-mahotsava-2027",
+    "kind": "festival",
+    "name": "Brahmakalashotsava and Jatra Mahotsava",
+    "place": "Sri Mahasatishwari Masti Amma Temple, Kodi Kanyana, Brahmavara taluk",
+    "from": "2027-01-14",
+    "to": "2027-01-21",
+    "subject": "rathotsava",
+    "auto": 1,
+    "src": {
+     "name": "Udupi Tourism",
+     "url": "https://www.udupitourism.com/event/brahmakalashotsava-jatra-mahotsava"
+    }
+   },
+   {
+    "id": "of-saptotsava-makara-sankranti-three-chariot-festival-2027",
+    "kind": "festival",
+    "name": "Saptotsava – Makara Sankranti Three-Chariot Festival",
+    "place": "Sri Krishna Mutt, Udupi",
+    "from": "2027-01-15",
+    "subject": "saptotsava",
+    "auto": 1,
+    "src": {
+     "name": "Udupi Tourism",
+     "url": "https://www.udupitourism.com/event/saptotsava-makara-sankranti"
+    }
+   },
+   {
+    "id": "of-karnataka-state-inter-university-athletics-champio-2027",
+    "kind": "festival",
+    "name": "Karnataka State Inter University Athletics Championships",
+    "place": "Udupi",
+    "from": "2027-01-15",
+    "subject": "krishna-matha",
+    "auto": 1,
+    "src": {
+     "name": "Udupi Tourism",
+     "url": "https://www.udupitourism.com/experience/festivals-and-events"
+    }
+   },
+   {
+    "id": "of-shankaranarayana-jatre-and-rathotsava-2027",
+    "kind": "festival",
+    "name": "Shankaranarayana Jatre and Rathotsava",
+    "place": "Shri Shankaranarayana Temple, Kundapura taluk",
+    "from": "2027-01-15",
+    "subject": "rathotsava",
+    "auto": 1,
+    "src": {
+     "name": "Udupi Tourism",
+     "url": "https://www.udupitourism.com/event/shankaranarayana-jatre-rathotsava"
+    }
+   },
+   {
+    "id": "of-adve-nandikooru-kambala-2027",
+    "kind": "kambala",
+    "name": "Adve Nandikooru Kambala",
+    "place": "Adve, near Padubidri, Kaup taluk",
+    "from": "2027-01-16",
+    "subject": "kambala",
+    "auto": 1,
+    "src": {
+     "name": "Udupi Tourism",
+     "url": "https://www.udupitourism.com/event/adve-nandikooru-kambala"
+    }
+   },
+   {
+    "id": "of-attur-festival-st-lawrence-shrine-basilica-karkala-2027",
+    "kind": "festival",
+    "name": "Attur Festival – St. Lawrence Shrine Basilica, Karkala",
+    "place": "St. Lawrence Shrine Basilica, Karkala",
+    "from": "2027-01-24",
+    "to": "2027-01-28",
+    "subject": "attur-feast",
+    "auto": 1,
+    "src": {
+     "name": "Udupi Tourism",
+     "url": "https://www.udupitourism.com/event/attur-festival-udupi"
+    }
+   },
+   {
+    "id": "of-shri-bahubali-mahamastakabhisheka-karkala-2027",
+    "kind": "festival",
+    "name": "Shri Bahubali Mahamastakabhisheka, Karkala",
+    "place": "Gommateshwara statue, Gommatta Betta, Karkala",
+    "from": "2027-02-08",
+    "to": "2027-02-28",
+    "subject": "mahamastaka",
+    "auto": 1,
+    "src": {
+     "name": "Udupi Tourism",
+     "url": "https://www.udupitourism.com/event/bahubali-mahamastakabhisheka-karkala"
+    }
+   },
+   {
+    "id": "of-sri-madhva-navami-2027",
+    "kind": "festival",
+    "name": "Sri Madhva Navami",
+    "place": "Sri Anantheshwara Temple and Sri Krishna Mutt, Udupi",
+    "from": "2027-02-15",
+    "subject": "rathotsava",
+    "auto": 1,
+    "src": {
+     "name": "Udupi Tourism",
+     "url": "https://www.udupitourism.com/event/sri-madhva-navami"
+    }
+   },
+   {
+    "id": "of-yermal-kambala-2027",
+    "kind": "kambala",
+    "name": "Yermal Kambala",
+    "place": "Yermal, Kaup taluk",
+    "from": "2027-02-27",
+    "subject": "kambala",
+    "auto": 1,
+    "src": {
+     "name": "Udupi Tourism",
+     "url": "https://www.udupitourism.com/event/yermal-kambala"
+    }
+   },
+   {
+    "id": "of-maha-shivaratri-2027",
+    "kind": "festival",
+    "name": "Maha Shivaratri",
+    "place": "Kotilingeshwara Temple and Shiva temples across the district",
+    "from": "2027-03-06",
+    "subject": "rathotsava",
+    "auto": 1,
+    "src": {
+     "name": "Udupi Tourism",
+     "url": "https://www.udupitourism.com/event/maha-shivaratri"
+    }
+   },
+   {
+    "id": "of-suggi-mari-pooje-kaup-2027",
+    "kind": "festival",
+    "name": "Suggi Mari Pooje, Kaup",
+    "place": "Marigudi temples, Kaup",
+    "from": "2027-03-16",
+    "subject": "rathotsava",
+    "auto": 1,
+    "src": {
+     "name": "Udupi Tourism",
+     "url": "https://www.udupitourism.com/event/suggi-mari-pooje"
+    }
+   },
+   {
+    "id": "of-holi-and-the-kudubi-holi-dance-2027",
+    "kind": "festival",
+    "name": "Holi and the Kudubi Holi Dance",
+    "place": "Suralu Aramane, Brahmavara taluk",
+    "from": "2027-03-21",
+    "to": "2027-03-22",
+    "subject": "krishna-matha",
+    "auto": 1,
+    "src": {
+     "name": "Udupi Tourism",
+     "url": "https://www.udupitourism.com/event/holi-kudubi-dance"
+    }
+   },
+   {
+    "id": "of-mookambika-temple-annual-car-festival-2027",
+    "kind": "festival",
+    "name": "Mookambika Temple – Annual Car Festival",
+    "place": "Kollur Sri Mookambika Temple, Byndoor taluk",
+    "from": "2027-03-29",
+    "subject": "rathotsava",
+    "auto": 1,
+    "src": {
+     "name": "Udupi Tourism",
+     "url": "https://www.udupitourism.com/event/mookambika-temple-annual-car-festival"
+    }
+   },
+   {
+    "id": "of-ugadi-2027",
+    "kind": "festival",
+    "name": "Ugadi",
+    "place": "Across the district",
+    "from": "2027-04-07",
+    "subject": "krishna-matha",
+    "auto": 1,
+    "src": {
+     "name": "Udupi Tourism",
+     "url": "https://www.udupitourism.com/event/ugadi"
+    }
+   },
+   {
+    "id": "of-bisu-tulu-new-year-2027",
+    "kind": "festival",
+    "name": "Bisu, Tulu New Year",
+    "place": "Across the district",
+    "from": "2027-04-14",
+    "subject": "bisu",
+    "auto": 1,
+    "src": {
+     "name": "Udupi Tourism",
+     "url": "https://www.udupitourism.com/event/bisu-tulu-new-year"
+    }
+   },
+   {
+    "id": "of-badagabettu-kambala-2027",
+    "kind": "kambala",
+    "name": "Badagabettu Kambala",
+    "place": "Badagabettu, Udupi taluk",
+    "from": "2027-04-24",
+    "subject": "kambala",
+    "auto": 1,
+    "src": {
+     "name": "Udupi Tourism",
+     "url": "https://www.udupitourism.com/event/badagabettu-kambala"
+    }
+   },
+   {
+    "id": "of-kadandale-kambala-2027",
+    "kind": "kambala",
+    "name": "Kadandale Kambala",
+    "place": "Kadandale",
+    "from": "2027-05-01",
+    "subject": "kambala",
+    "auto": 1,
+    "src": {
+     "name": "Udupi Tourism",
+     "url": "https://www.udupitourism.com/event/kambala-buffalo-race"
+    }
+   },
+   {
+    "id": "of-narasimha-jayanti-2027",
+    "kind": "festival",
+    "name": "Narasimha Jayanti",
+    "place": "Sri Guru Narasimha Temple, Saligrama, Brahmavara taluk",
+    "from": "2027-05-18",
+    "subject": "rathotsava",
+    "auto": 1,
+    "src": {
+     "name": "Udupi Tourism",
+     "url": "https://www.udupitourism.com/event/narasimha-jayanti"
+    }
+   },
+   {
+    "id": "of-aati-mari-pooje-kaup-2027",
+    "kind": "festival",
+    "name": "Aati Mari Pooje, Kaup",
+    "place": "Marigudi temples, Kaup",
+    "from": "2027-07-20",
+    "subject": "rathotsava",
+    "auto": 1,
+    "src": {
+     "name": "Udupi Tourism",
+     "url": "https://www.udupitourism.com/event/aati-mari-pooje"
+    }
+   },
+   {
+    "id": "of-nagara-panchami-2027",
+    "kind": "festival",
+    "name": "Nagara Panchami",
+    "place": "Naga banas across the district",
+    "from": "2027-08-06",
+    "subject": "nagamandala",
+    "auto": 1,
+    "src": {
+     "name": "Udupi Tourism",
+     "url": "https://www.udupitourism.com/event/nagara-panchami"
+    }
+   },
+   {
+    "id": "of-vitla-pindi-2027",
+    "kind": "festival",
+    "name": "Vitla Pindi",
+    "place": "Sri Krishna Mutt, Udupi",
+    "from": "2027-08-25",
+    "to": "2027-08-26",
+    "subject": "vitlapindi",
+    "auto": 1,
+    "src": {
+     "name": "Udupi Tourism",
+     "url": "https://www.udupitourism.com/event/vitla-pindi-sri-krishna-temple"
+    }
+   },
+   {
+    "id": "of-gowri-and-ganesha-chaturthi-2027",
+    "kind": "festival",
+    "name": "Gowri and Ganesha Chaturthi",
+    "place": "Across the district",
+    "from": "2027-09-03",
+    "to": "2027-09-04",
+    "subject": "krishna-matha",
+    "auto": 1,
+    "src": {
+     "name": "Udupi Tourism",
+     "url": "https://www.udupitourism.com/event/gowri-and-ganesha-chaturthi"
+    }
+   },
+   {
+    "id": "of-monti-fest-2027",
+    "kind": "festival",
+    "name": "Monti Fest",
+    "place": "Churches across the district",
+    "from": "2027-09-08",
+    "subject": "monti-fest",
+    "auto": 1,
+    "src": {
+     "name": "Udupi Tourism",
+     "url": "https://www.udupitourism.com/event/monti-fest"
+    }
+   },
+   {
+    "id": "of-navaratri-sharada-mahotsava-2027",
+    "kind": "festival",
+    "name": "Navaratri, Sharada Mahotsava",
+    "place": "Kollur, Mandarthi and Udupi town",
+    "from": "2027-09-30",
+    "to": "2027-10-09",
+    "subject": "hulivesha",
+    "auto": 1,
+    "src": {
+     "name": "Udupi Tourism",
+     "url": "https://www.udupitourism.com/event/navaratri-sharada-mahotsava"
+    }
+   },
+   {
+    "id": "of-uchila-dasara-2027",
+    "kind": "festival",
+    "name": "Uchila Dasara",
+    "place": "Shri Mahalakshmi Temple, Uchila, Kapu taluk",
+    "from": "2027-09-30",
+    "to": "2027-10-10",
+    "subject": "hulivesha",
+    "auto": 1,
+    "src": {
+     "name": "Udupi Tourism",
+     "url": "https://www.udupitourism.com/event/uchila-dasara"
+    }
+   },
+   {
+    "id": "of-vijayadashami-vidyarambha-2027",
+    "kind": "festival",
+    "name": "Vijayadashami, Vidyarambha",
+    "place": "Sri Mookambika Temple, Kollur, Byndoor taluk",
+    "from": "2027-10-09",
+    "subject": "rathotsava",
+    "auto": 1,
+    "src": {
+     "name": "Udupi Tourism",
+     "url": "https://www.udupitourism.com/event/vijayadashami-vidyarambha"
+    }
+   },
+   {
+    "id": "of-madhva-jayanti-2027",
+    "kind": "festival",
+    "name": "Madhva Jayanti",
+    "place": "Pajaka Kshetra, Kunjarugiri, Kaup taluk",
+    "from": "2027-10-10",
+    "subject": "rathotsava",
+    "auto": 1,
+    "src": {
+     "name": "Udupi Tourism",
+     "url": "https://www.udupitourism.com/event/madhva-jayanti"
+    }
+   },
+   {
+    "id": "of-deepavali-balindra-puje-go-puje-2027",
+    "kind": "festival",
+    "name": "Deepavali, Balindra Puje, Go Puje",
+    "place": "Across the district",
+    "from": "2027-10-28",
+    "to": "2027-10-30",
+    "subject": "krishna-matha",
+    "auto": 1,
+    "src": {
+     "name": "Udupi Tourism",
+     "url": "https://www.udupitourism.com/event/deepavali-balindra-puje"
+    }
+   },
+   {
+    "id": "of-laksha-deepotsava-2027",
+    "kind": "festival",
+    "name": "Laksha Deepotsava",
+    "place": "Sri Krishna Mutt, Udupi",
+    "from": "2027-11-11",
+    "subject": "krishna-matha",
+    "auto": 1,
+    "src": {
+     "name": "Udupi Tourism",
+     "url": "https://www.udupitourism.com/event/laksha-deepotsava"
+    }
+   },
+   {
+    "id": "of-jarde-mari-pooje-2027",
+    "kind": "festival",
+    "name": "Jarde Mari Pooje",
+    "place": "Marigudi temples, Kaup",
+    "from": "2027-11-23",
+    "subject": "rathotsava",
+    "auto": 1,
+    "src": {
+     "name": "Udupi Tourism",
+     "url": "https://www.udupitourism.com/event/jarde-mari-pooje"
+    }
+   },
+   {
+    "id": "of-subramanya-shashti-2027",
+    "kind": "festival",
+    "name": "Subramanya Shashti",
+    "place": "Subramanya temples across the district",
+    "from": "2027-12-04",
+    "subject": "rathotsava",
+    "auto": 1,
+    "src": {
+     "name": "Udupi Tourism",
+     "url": "https://www.udupitourism.com/event/subramanya-shashti"
+    }
+   },
+   {
+    "id": "of-udupi-triathlon-2027",
+    "kind": "festival",
+    "name": "Udupi Triathlon",
+    "place": "Udupi",
+    "from": "2027-12-05",
+    "subject": "malpe-beach",
+    "auto": 1,
+    "src": {
+     "name": "Udupi Tourism",
+     "url": "https://www.udupitourism.com/experience/festivals-and-events"
+    }
+   },
+   {
+    "id": "of-gita-jayanti-2027",
+    "kind": "festival",
+    "name": "Gita Jayanti",
+    "place": "Sri Krishna Matha, Udupi",
+    "from": "2027-12-09",
+    "subject": "rathotsava",
+    "auto": 1,
+    "src": {
+     "name": "Udupi Tourism",
+     "url": "https://www.udupitourism.com/event/gita-jayanti"
+    }
+   },
+   {
+    "id": "of-christmas-2027",
+    "kind": "festival",
+    "name": "Christmas",
+    "place": "Milagres Cathedral, Kallianpur, Udupi taluk",
+    "from": "2027-12-25",
+    "subject": "christmas",
+    "auto": 1,
+    "src": {
+     "name": "Udupi Tourism",
+     "url": "https://www.udupitourism.com/event/christmas-kallianpur"
+    }
+   },
+   {
+    "id": "of-new-year-eve-2027",
+    "kind": "festival",
+    "name": "New Year Eve",
+    "place": "Malpe Beach, Udupi taluk",
+    "from": "2027-12-31",
+    "subject": "malpe-beach",
+    "auto": 1,
+    "src": {
+     "name": "Udupi Tourism",
+     "url": "https://www.udupitourism.com/event/new-year-eve-malpe"
+    }
+   }
+  ],
+  "news": [
+   {
+    "id": "nw-malpe-food-fest",
+    "kind": "festival",
+    "name": "Malpe Food Fest",
+    "place": "Malpe Beach",
+    "from": "2026-12-26",
+    "to": "2026-12-27",
+    "subject": "food-fishfry",
+    "auto": 1,
+    "src": {
+     "name": "News Karnataka",
+     "url": "https://newskarnataka.com/udupi/malpe-food-fest-2026-to-be-held-on-december-26-and-27/18122026/"
+    }
+   },
+   {
+    "id": "nw-sri-shankara-vijayotsava",
+    "kind": "festival",
+    "name": "Sri Shankara Vijayotsava",
+    "place": "MGM College Grounds, Udupi",
+    "from": "2026-12-28",
+    "to": "2026-12-30",
+    "subject": "rathotsava",
+    "auto": 1,
+    "src": {
+     "name": "Daijiworld",
+     "url": "https://www.daijiworld.com/news/newsDisplay?newsID=1337363"
+    }
+   },
+   {
+    "id": "nw-udupipages-beach-run",
+    "kind": "festival",
+    "name": "Udupipages Beach Run",
+    "place": "Malpe Padukere Ground",
+    "from": "2027-01-10",
+    "subject": "malpe-beach",
+    "auto": 1,
+    "src": {
+     "name": "Udupipages Beach Run",
+     "url": "https://www.udupibeachrun.com/"
+    }
+   }
+  ],
+  "offs": [],
+  "links": {}
+ }
+}

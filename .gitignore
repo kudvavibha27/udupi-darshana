@@ -1,0 +1,11 @@
+node_modules
+dist
+dist-preview
+.env
+.env.local
+*.keystore
+*.jks
+*.p12
+*.mobileprovision
+!android/app/test.keystore
+robot-problem.txt

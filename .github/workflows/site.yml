@@ -1,0 +1,46 @@
+name: Website and live events
+# Every hour: read the sources, rebuild, put the website online. Also after every change to the project.
+on:
+  schedule: [{ cron: '17 * * * *' }]
+  push: { branches: [main] }
+  workflow_dispatch: {}
+permissions: { contents: write, pages: write, id-token: write }
+concurrency: { group: site, cancel-in-progress: false }
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment: { name: github-pages, url: '${{ steps.deploy.outputs.page_url }}' }
+    env:
+      VITE_CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
+      VITE_GOOGLE_MAPS_KEY: ${{ secrets.VITE_GOOGLE_MAPS_KEY }}
+      VITE_SUPABASE_URL: ${{ secrets.VITE_SUPABASE_URL }}
+      VITE_SUPABASE_ANON_KEY: ${{ secrets.VITE_SUPABASE_ANON_KEY }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 24, cache: npm }
+      - run: npm ci
+      - name: Check everything still works
+        if: github.event_name != 'schedule'
+        run: npm test
+      - name: Read what is on in Udupi
+        id: robot
+        run: npm run robot
+      - run: npm run build
+      - name: Keep the new list
+        if: steps.robot.outputs.save == 'true'
+        run: |
+          git config user.name "Udupi events robot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/live.json
+          git commit -m "Live events updated" || exit 0
+          git pull --rebase origin "${GITHUB_REF_NAME}" && git push || echo "::warning::The list was not saved this time. The next run will try again."
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with: { path: dist }
+      - id: deploy
+        uses: actions/deploy-pages@v5
+      - name: Tell the owner when a source has gone silent
+        if: steps.robot.outputs.silent == 'true'
+        run: echo "::error::A source has not answered for two days. The website is fine; see the step 'Read what is on in Udupi'." && exit 1
