@@ -1,6 +1,6 @@
 {
  "v": 1,
- "at": "2026-12-24T10:59:45.954Z",
+ "at": "2026-12-24T11:06:48.691Z",
  "events": [
   {
    "id": "ev-xmas",
@@ -663,18 +663,6 @@
  ],
  "news": [
   {
-   "title": "Udupi: Leaders Greet on Christmas",
-   "url": "https://www.mangalorean.com/udupi-leaders-greet-on-christmas-4/",
-   "source": "Mangalorean",
-   "at": "2026-12-24T10:38:46.000Z"
-  },
-  {
-   "title": "Udupi: Leaders Greet on Christmas",
-   "url": "https://www.mangalorean.com/udupi-leaders-greet-on-christmas-3/",
-   "source": "Mangalorean",
-   "at": "2026-12-24T10:33:42.000Z"
-  },
-  {
    "title": "Karkala schools to get three-day holiday for Bahubali Mahamastakabhisheka",
    "url": "https://newskarnataka.com/udupi/karkala-schools-to-get-three-day-holiday-for-bahubali-mahamastakabhisheka/23122026/",
    "source": "News Karnataka",
@@ -690,7 +678,7 @@
  "weather": {
   "t": 29,
   "rain": 0,
-  "at": "2026-12-24T10:59:45.954Z",
+  "at": "2026-12-24T11:06:48.691Z",
   "wave": 0.7
  },
  "sources": [
@@ -698,7 +686,7 @@
    "name": "Udupi Tourism",
    "url": "https://www.udupitourism.com/experience/festivals-and-events",
    "ok": true,
-   "at": "2026-12-24T10:59:45.954Z",
+   "at": "2026-12-24T11:06:48.691Z",
    "found": 38
   },
   {
@@ -712,28 +700,28 @@
    "name": "Udupi Times",
    "url": "https://udupitimes.com/feed/",
    "ok": true,
-   "at": "2026-12-24T10:59:45.954Z",
+   "at": "2026-12-24T11:06:48.691Z",
    "found": 0
   },
   {
    "name": "Mangalorean",
    "url": "https://mangalorean.com/feed/",
    "ok": true,
-   "at": "2026-12-24T10:59:45.954Z",
-   "found": 2
+   "at": "2026-12-24T11:06:48.691Z",
+   "found": 0
   },
   {
    "name": "National disaster alerts (NDMA)",
    "url": "https://sachet.ndma.gov.in/cap_public_website/rss/rss_india.xml",
    "ok": true,
-   "at": "2026-12-24T10:59:45.954Z",
+   "at": "2026-12-24T11:06:48.691Z",
    "found": 0
   },
   {
    "name": "Open-Meteo",
    "url": "https://api.open-meteo.com/v1/forecast?latitude=13.34&longitude=74.74&current=temperature_2m,weather_code&daily=precipitation_probability_max&timezone=Asia%2FKolkata&forecast_days=1",
    "ok": true,
-   "at": "2026-12-24T10:59:45.954Z",
+   "at": "2026-12-24T11:06:48.691Z",
    "found": 1
   }
  ],
