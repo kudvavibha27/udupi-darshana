@@ -17,10 +17,25 @@ Every hour GitHub runs `robot/run.mjs`, writes `src/data/live.json`, rebuilds th
 
 Rules are in `robot/read.mjs`, tests in `tests/robot.test.js`. If a source fails, its last good answer stays. If one is silent for two days, GitHub emails the owner. Business websites are checked daily; a site gone for three days loses its button. Events that appear only on Facebook, Instagram, posters or by word of mouth are not found. Phone numbers, taxi prices, places, stories and dishes are written in the code and do not refresh.
 
+## Login and saved trips on SQL Server
+
+Everything works without a login. With one, a person's trips and saved places open on every device. Login is a code sent by email; there are no passwords. `hosting/accounts.js` is the login server, `hosting/sqlserver.js` the database part, `hosting/tables.sql` the tables, which the server makes by itself on first start.
+
+1. **Database.** In the Azure portal create a "SQL Database" with the free offer, region Central India. Authentication: SQL. Networking: public endpoint, and add the address of your hosting to the firewall. Any other SQL Server 2016 or newer works too.
+2. **Mailbox.** Make one on your hosting, for example `login@your-domain`.
+3. **Settings** in the hosting panel, under the Node.js app's environment variables: `DB_SERVER`, `DB_NAME`, `DB_USER`, `DB_PASSWORD`, `MAIL_HOST`, `MAIL_USER`, `MAIL_PASSWORD` (`MAIL_PORT` is 465 unless you set it). Type them there only; never put them in this project or on GitHub.
+4. Restart and open `/health`: it says `"login":{"database":"ok","mail":"ok"}`. Until then the website runs normally with no login.
+5. Put the website address in `src/config.js`, so the Android and iPhone apps and GitHub Pages use the same login.
+
+Every change to this part is checked on a real, throw-away SQL Server by the workflow "Login on a real SQL Server".
+
 ## Go live on Hostinger (or any Node.js hosting)
 `npm run hosting` makes `../udupi-darshana-hostinger.zip`: the website plus the robot in one small Node.js app (`hosting/server.js`). Create the subdomain `udupi.mahamayahomestay.cloud` as its own website, choose Web app > Upload your files, preset Express, entry file `server.js`, Node 22 or 24, no build command. The list refreshes hourly while the site is awake, and on the first visit when it was asleep. `/health` shows when each source last answered. Build with another address by setting `VITE_SITE_URL` first.
 
 Android without GitHub: `scripts/Build-Android-App.bat`, inside the ready-made `udupi-android-build` folder, uses the Java in Android Studio.
+
+### Maps
+Maps inside the app are Google's own. They work without a key through Google's share map. For the official, free Maps Embed API, create a key in Google Cloud, allow only that API and your website address, and save it as the secret `VITE_GOOGLE_MAPS_KEY`.
 
 ## Go live on GitHub Pages instead
 1. Create a **public** GitHub repository named `udupi-darshana` and push this folder to `main`.
@@ -44,8 +59,9 @@ Save it as text in the secret `ANDROID_KEY` (PowerShell: `[Convert]::ToBase64Str
 | Website and all features | Built; checked feature by feature in a browser at phone, tablet and desktop sizes |
 | Robot | Rules tested on samples shaped like the real pages of 24 December 2026. First real run happens on GitHub |
 | Android and iPhone apps | Projects ready. First compiled on GitHub; the store steps need your accounts |
-| Database, booking desk and control room | Optional, switched off. Sections 1 to 3 below, only for a team that will answer requests |
-| Photos | 184 real photographs from Wikimedia Commons, credited in the app under Photo credits. Keep that page: the licences require it |
+| Login and saved trips | Built and tested; needs your database, mailbox and settings (above) |
+| Booking desk and control room | Optional, switched off. Sections 1 to 3 below, only for a team that will answer requests |
+| Photos | 494 real photographs from Wikimedia Commons, credited in the app under Photo credits. Keep that page: the licences require it |
 | Travel | `src/data/directory.js`: about 260 real stays, restaurants, rides, activities and guides with website, call and WhatsApp buttons. Homestays, resorts, kayaks and boats come from the public Udupi Tourism register (read 23 December 2026). Re-check numbers every few months;  |
 | Traditions | One mixed list, never sorted or filtered by religion or caste (`MIXED` in `src/data/culture.js`). Have members of each community check the pages about them before launch. |
 | Photo captions | `src/data/captions.js` marks photos taken outside the district and photos lent from a related place. |

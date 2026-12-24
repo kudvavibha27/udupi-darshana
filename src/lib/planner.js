@@ -6,6 +6,10 @@ export const BASES = {
   Udupi: { lat: 13.3409, lng: 74.7421 }, Malpe: { lat: 13.35, lng: 74.705 }, Manipal: { lat: 13.35, lng: 74.785 },
   Kundapura: { lat: 13.6269, lng: 74.693 }, Karkala: { lat: 13.2137, lng: 74.9921 }, Kollur: { lat: 13.8638, lng: 74.8145 },
 }
+// Kinds of worship places the traveller picked. Trips saved before this choice existed keep their temples.
+export const picked = o => o.worship ?? (o.likes?.includes('temple') ? ['temple'] : [])
+// A stop is one of our places, or an event the traveller chose to build the trip around.
+export const look = (t, id) => byId[id] || t?.extra?.[id]
 const PACE = { easy: 360, steady: 480, full: 600 }
 
 export const iso = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`
@@ -40,19 +44,30 @@ const dayLoad = (base, list) => {
   return t + driveMins(at, base) + (list.length ? 45 : 0)
 }
 
+// Races are best late in the day; other events come first, while you are fresh.
+const arrange = l => [...l.filter(p => p.ev && !p.late), ...l.filter(p => !p.ev), ...l.filter(p => p.ev && p.late)]
+// Puts an event into a finished plan. Stops that no longer fit that day are left out and returned.
+export function addEvent(trip, ev, i) {
+  const b = BASES[trip.base] || BASES.Udupi, t = { ...trip, extra: { ...trip.extra, [ev.id]: ev }, wants: [...(trip.wants || []).filter(w => w.id !== ev.id), { id: ev.id, date: trip.plan[i].date }] }, keep = [], out = []
+  for (const p of trip.plan[i].stops.filter(id => id !== ev.id).map(id => look(t, id)).filter(Boolean)) (p.ev || dayLoad(b, arrange([...keep, p, ev])) <= PACE[trip.pace] + 60 ? keep : out).push(p)
+  return { trip: { ...t, plan: trip.plan.map((d, n) => n === i ? { ...d, stops: arrange([...keep, ev]).map(p => p.id) } : d) }, out }
+}
 export function makePlan(opt) {
   const { days, start, base = 'Udupi', likes = [], pace = 'steady', kids, elders, nearby } = opt
   const b = BASES[base] || BASES.Udupi, used = new Set(), out = []
-  const likeHidden = likes.includes('hidden')
-  const score = p => (p.must ? 3 : 0) + (likes.includes(p.cat) ? 4 : 0) + (likeHidden && p.hidden ? 4 : 0) + (kids && p.cat === 'family' ? 2 : 0) - km(b, p) / 40
+  const likeHidden = likes.includes('hidden'), holy = picked(opt)
+  const score = p => (p.must ? 3 : 0) + (likes.includes(p.cat) || p.worship ? 4 : 0) + (likeHidden && p.hidden ? 4 : 0) + (kids && p.cat === 'family' ? 2 : 0) - km(b, p) / 40
+  // Each kind of worship place that was picked gets at least one visit, however far it is.
+  const met = new Set(), owed = p => p.worship && !met.has(p.worship) ? 9 : 0
+  const wants = (opt.wants || []).filter(w => opt.extra?.[w.id])
   for (let d = 0; d < days; d++) {
-    const date = addDays(start, d), limit = PACE[pace]
-    const ok = p => !used.has(p.id) && !p.noplan && !(p.sea && seaClosed(date)) && !(p.trek && (elders || kids || seaClosed(date)))
+    const date = addDays(start, d), limit = PACE[pace], fixed = wants.filter(w => w.date === date).map(w => opt.extra[w.id])
+    const ok = p => !used.has(p.id) && !p.noplan && (!p.worship || holy.includes(p.worship)) && !(p.sea && seaClosed(date)) && !(p.trek && (elders || kids || seaClosed(date)))
     const pool = [...PLACES, ...(nearby ? NEARBY : [])].filter(ok)
-    if (!pool.length) { out.push({ date, stops: [] }); continue }
-    let chosen = []
-    const seeds = pool.sort((a, c) => score(c) - score(a))
-    for (const seed of seeds) if (dayLoad(b, [seed]) <= limit) { chosen = [seed]; break }
+    if (!pool.length && !fixed.length) { out.push({ date, stops: [] }); continue }
+    let chosen = [...fixed]
+    const seeds = pool.sort((a, c) => score(c) + owed(c) - score(a) - owed(a))
+    if (!fixed.length) for (const seed of seeds) if (dayLoad(b, [seed]) <= limit) { chosen = [seed]; break }
     if (chosen.length) for (;;) {
       const seed = chosen[0]
       const next = pool.filter(p => !chosen.includes(p)).map(p => [p, score(p) - km(seed, p) / 6]).sort((x, y) => y[1] - x[1])
@@ -60,10 +75,17 @@ export function makePlan(opt) {
       if (!next || chosen.length >= 6) break
       chosen.push(next[0])
     }
-    chosen.forEach(p => used.add(p.id))
-    out.push({ date, stops: route(b, chosen).map(p => p.id) })
+    chosen.forEach(p => { used.add(p.id); if (p.worship) met.add(p.worship) })
+    out.push({ date, stops: arrange(route(b, chosen)).map(p => p.id) })
   }
   return { ...opt, base, plan: out }
+}
+
+// Places near this day that fit the traveller's choices: to add, or to put in place of `swap`.
+export function suggest(trip, i, swap, n = 4) {
+  const day = trip.plan[i], used = new Set(trip.plan.flatMap(d => d.stops)), holy = picked(trip), old = look(trip, swap), round = old ? [old] : day.stops.map(id => look(trip, id)).filter(Boolean), from = round.length ? round : [BASES[trip.base] || BASES.Udupi]
+  return [...PLACES, ...(trip.nearby ? NEARBY : [])].filter(p => !used.has(p.id) && !p.noplan && (!p.worship || holy.includes(p.worship)) && !(p.sea && seaClosed(day.date)) && !(p.trek && (trip.elders || trip.kids || seaClosed(day.date))))
+    .map(p => { const f = from.reduce((a, b) => km(b, p) < km(a, p) ? b : a); return { p, mins: driveMins(f, p), from: f.name, s: km(f, p) - (p.must ? 6 : 0) - (old?.cat === p.cat ? 5 : 0) - (trip.likes?.includes(p.cat) ? 4 : 0) } }).sort((a, b) => a.s - b.s).slice(0, n)
 }
 
 const clock = m => { const h = Math.floor(m / 60) % 24; return `${((h + 11) % 12) + 1}:${String(m % 60).padStart(2, '0')} ${h < 12 ? 'AM' : 'PM'}` }
@@ -71,16 +93,16 @@ export function timeline(trip, i) {
   const base = BASES[trip.base], day = trip.plan[i], rows = []
   let at = base, t = 8 * 60 + 30, lunch = false, dist = 0
   for (const id of day.stops) {
-    const p = byId[id]; if (!p) continue
-    const d = driveMins(at, p); dist += km(at, p); t += d
-    if (!lunch && t >= 12 * 60 + 15) { rows.push({ lunch: 1, time: clock(t) }); t += 45; lunch = true }
+    const p = look(trip, id); if (!p) continue
+    const d = driveMins(at, p), road = Math.max(1, Math.round(km(at, p))); let leg = { drive: d, km: road }; dist += km(at, p); t += d
+    if (!lunch && t >= 12 * 60 + 15) { rows.push({ lunch: 1, time: clock(t), leg }); leg = null; t += 45; lunch = true }
     const last = id === day.stops.at(-1)
-    if (last && ['beach', 'view'].includes(p.cat) && !p.sea && !p.trek && t < 16 * 60 + 30) { rows.push({ rest: 1, time: clock(t) }); t = 16 * 60 + 30 }
-    rows.push({ p, drive: d, time: clock(t), end: clock(t + p.mins), closed: !!p.sea && seaClosed(day.date) })
+    if (last && ['beach', 'view'].includes(p.cat) && !p.sea && !p.trek && t < 16 * 60 + 30) { rows.push({ rest: 1, time: clock(t), leg }); leg = null; t = 16 * 60 + 30 }
+    rows.push({ p, drive: d, leg, time: clock(t), end: clock(t + p.mins), closed: !!p.sea && seaClosed(day.date) })
     t += p.mins; at = p
   }
   dist += km(at, base); t += driveMins(at, base)
-  return { rows, back: clock(t), late: t > 21 * 60, km: Math.round(dist) }
+  return { rows, back: clock(t), late: t > 21 * 60, km: Math.round(dist), home: driveMins(at, base) }
 }
 
 export function budget(trip) {
@@ -91,7 +113,8 @@ export function budget(trip) {
   const cars = ride === 'bike' ? Math.ceil(people / 2) : ride === 'tempo' ? Math.ceil(people / 16) : ride === 'auto' ? 1 : Math.ceil(people / 4)
   const fuel = ride === 'selfdrive' ? dist * 8 * cars : ride === 'bike' ? dist * 2.5 * cars : 0
   const visits = trip.plan.flatMap(d => d.stops).reduce((s, id) => s + (id === 'st-marys-island' ? 350 : byId[id]?.cat === 'museum' ? 150 : 20), 0) * people
-  const items = [['Stay', STAY_COST[level] * nights * rooms], ['Food', FOOD_COST[level] * days * people], [r.name, Math.round(r.perDay * days * cars + fuel)], ['Tickets and small costs', visits]]
+const inr = n => '₹' + Math.round(n).toLocaleString('en-IN'), many = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`
+  const items = [['Stay', STAY_COST[level] * nights * rooms, nights ? `${many(nights, 'night')}, ${many(rooms, 'room')} at ${inr(STAY_COST[level])}` : 'Day trip, no room needed'], ['Food', FOOD_COST[level] * days * people, `${many(days, 'day')}, ${many(people, 'person').replace('persons', 'people')} at ${inr(FOOD_COST[level])}`], [r.name, Math.round(r.perDay * days * cars + fuel), `${many(days, 'day')}${cars > 1 ? `, ${cars} vehicles` : ''} at ${inr(r.perDay)}${fuel ? `, plus ${inr(fuel)} fuel for ${dist} km` : `, about ${dist} km`}`], ['Tickets and small costs', visits, 'Entry, boat fares and parking']]
   return { items, total: items.reduce((s, x) => s + x[1], 0), nights, rooms, dist }
 }
 

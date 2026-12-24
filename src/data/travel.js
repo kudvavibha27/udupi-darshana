@@ -1,6 +1,16 @@
 // Prices are planning guides, not quotes. Update them in the admin page.
 export const maps = q => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q)
-export const directions = p => 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(`${p.name}, ${p.taluk}, Karnataka`)
+// Names Google knows better than ours. The island is reached from the boat office at Malpe.
+const KNOWN = { 'st-marys-island': 'St. Mary’s Island boat office, Malpe', 'kaup-lighthouse': 'Kaup Lighthouse, Kapu', mattu: 'Mattu Beach, Udupi', 'saligrama-kayak': 'Saligrama Kayaking Point, Saligrama', gommateshwara: 'Gomateshwara Betta, Karkala', 'mulki-surf': 'Surfing Swami Ashram, Mulki', barkur: 'Barkur, Udupi', basrur: 'Basrur, Kundapura', maravanthe: 'Maravanthe Beach', padubidri: 'Padubidri Blue Flag Beach', 'hebri-padmanabha': 'Ananthapadmanabha Temple, Hebri', uchila: 'Mahalakshmi Temple, Uchila', kollur: 'Mookambika Temple, Kollur', koteshwara: 'Kotilingeshwara Temple, Koteshwara', varanga: 'Kere Basadi, Varanga' }
+const gname = p => p.q || (KNOWN[p.id] || `${p.name}, ${p.taluk}`) + ', Karnataka', e = encodeURIComponent
+export const directions = p => 'https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=' + e(gname(p))
+// A whole day in the Google Maps app or site, stop by stop.
+export const dayRoute = (base, stops) => 'https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=' + e(base + ', Karnataka') + '&destination=' + e(gname(stops.at(-1))) + (stops.length > 1 ? '&waypoints=' + stops.slice(0, -1).map(p => e(gname(p))).join('%7C') : '')
+// Google's own map inside a page. With a key it uses the official Embed API, which is free; without one, the plain share map.
+const at = p => p.q ? e(p.q) : p.id === 'st-marys-island' ? '13.3477,74.6958' : `${p.lat},${p.lng}`
+export const mapPlace = (p, key, z = 14) => key ? `https://www.google.com/maps/embed/v1/place?key=${key}&zoom=${z}&q=${at(p)}` : `https://maps.google.com/maps?q=${at(p)}${p.q ? '' : `+(${e(p.name.replace(/[()]/g, ''))})`}&z=${z}&output=embed`
+export const mapSearch = (q, key, z = 13) => key ? `https://www.google.com/maps/embed/v1/place?key=${key}&zoom=${z}&q=${e(q)}` : `https://maps.google.com/maps?q=${e(q)}&z=${z}&output=embed`
+export const mapRoute = (base, stops, key) => { const o = e(base + ', Karnataka'), l = stops.map(at); return key ? `https://www.google.com/maps/embed/v1/directions?key=${key}&mode=driving&origin=${o}&destination=${l.at(-1)}${l.length > 1 ? '&waypoints=' + l.slice(0, -1).join('%7C') : ''}` : `https://maps.google.com/maps?saddr=${o}&daddr=${l.join('+to:')}&output=embed` }
 
 export const REACH = [
   { id: 'train', name: 'Train', text: 'Udupi station (UD) is on the Konkan line. Kundapura (KUDA), Byndoor, Barkur and Padubidri also have stations.', link: ['Book on IRCTC', 'https://www.irctc.co.in/'] },

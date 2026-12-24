@@ -1,9 +1,12 @@
 // Runs every hour on GitHub. Reads public sources, writes src/data/live.json. One source failing never breaks the others: its last good answer is kept.
 import { appendFileSync, readFileSync, writeFileSync } from 'node:fs'
 import { EVENTS } from '../src/data/culture.js'
+import { ALL } from '../src/data/places.js'
 import { DIRECTORY } from '../src/data/directory.js'
 import { official, rss, sort, merge, alerts, isoIST } from './read.mjs'
 const FILE = process.env.LIVE_FILE || 'src/data/live.json', UA = 'UdupiDarshana/1.0 (visitor events reader; hourly)'
+const WXALL = `https://api.open-meteo.com/v1/forecast?latitude=${ALL.map(p => p.lat).join(',')}&longitude=${ALL.map(p => p.lng).join(',')}&current=temperature_2m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Asia%2FKolkata&forecast_days=7`
+export const places = (j, at) => { if (!Array.isArray(j) || j.length !== ALL.length) throw new Error('unexpected answer'); return { at, p: Object.fromEntries(j.map((x, i) => [ALL[i].id, { t: Math.round(x.current.temperature_2m), c: x.current.weather_code, d: x.daily.time.map((day, k) => [day, Math.round(x.daily.temperature_2m_max[k]), Math.round(x.daily.temperature_2m_min[k]), x.daily.precipitation_probability_max[k], x.daily.weather_code[k]]) }])) } }
 export async function get(url, tries = 3) {
   for (let i = 1; ; i++) try {
     const r = await fetch(url, { headers: { 'user-agent': UA, accept: 'text/html,application/rss+xml,application/json,*/*' }, signal: AbortSignal.timeout(25000) }); if (!r.ok) throw new Error('answered ' + r.status)
@@ -33,13 +36,15 @@ export async function run({ fetchText = get, prev = {}, now = Date.now(), links 
   await ask('National disaster alerts (NDMA)', WARN, t => { const items = rss(t, 'sachet.ndma.gov.in'), l = alerts(items, 'NDMA', now); notices.unshift(...l); return l.length })
   let weather = prev.weather || null
   await ask('Open-Meteo', WX, async t => { const j = JSON.parse(t), w = { t: Math.round(j.current.temperature_2m), rain: j.daily.precipitation_probability_max[0], at }; if (!Number.isFinite(w.t)) throw new Error('no reading'); try { const h = JSON.parse(await fetchText(SEA)).daily.wave_height_max[0]; if (Number.isFinite(h)) w.wave = Math.round(h * 10) / 10 } catch { /* weather without waves is still useful */ } weather = w; return 1 })
+  let wx = prev.wx || null
+  await ask('Weather for each place (Open-Meteo)', WXALL, t => { wx = places(JSON.parse(t), at); return ALL.length })
   const uniq = (l, k) => { const s = new Set(); return l.filter(x => !s.has(k(x)) && s.add(k(x))) }
   raw.news = uniq([...raw.news, ...(was.news || [])], e => e.id).filter(e => (e.to || e.from) >= today)
   raw.offs = uniq([...raw.offs, ...(was.offs || [])], e => e.url).filter(e => e.at > now - 45 * 864e5)
   notices = uniq([...notices, ...(prev.notices || [])], n => n.url).filter(n => n.until >= today).slice(0, 8)
   news = uniq(uniq([...news, ...(prev.news || [])], n => n.url), n => n.title.toLowerCase()).filter(n => !JUNK.test(n.title)).filter(n => Date.parse(n.at) > now - 10 * 864e5).sort((a, b) => a.at < b.at ? 1 : -1).slice(0, 24)
   seen = merge(EVENTS, raw.official, raw.news, raw.offs, today)
-  return { v: 1, at, events: seen, notices, news, weather, sources, dead: Object.keys(raw.links).filter(u => raw.links[u] >= 3), raw }
+  return { v: 1, at, events: seen, notices, news, weather, wx, sources, dead: Object.keys(raw.links).filter(u => raw.links[u] >= 3), raw }
 }
 if (process.argv[1]?.endsWith('run.mjs')) {
   let prev = {}; try { prev = JSON.parse(readFileSync(FILE, 'utf8')) } catch { /* first run */ }

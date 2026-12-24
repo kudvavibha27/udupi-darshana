@@ -1,0 +1,22 @@
+name: Login on a real SQL Server
+# Starts a throw-away SQL Server and runs every login and saved-trip check against it. Your own database is never touched.
+on:
+  push: { branches: [main], paths: ['hosting/**', 'tests/account.test.js', 'src/lib/mine.js', '.github/workflows/database.yml'] }
+  workflow_dispatch: {}
+permissions: { contents: read }
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env: { TEST_DB_PASSWORD: 'Throwaway-Only-1' }
+    services:
+      sql:
+        image: mcr.microsoft.com/mssql/server:2022-latest
+        env: { ACCEPT_EULA: 'Y', MSSQL_SA_PASSWORD: 'Throwaway-Only-1' }
+        ports: ['1433:1433']
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 24, cache: npm }
+      - run: npm ci
+      - run: npx vitest run tests/account.test.js

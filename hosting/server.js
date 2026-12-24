@@ -1,10 +1,12 @@
-// Runs the website on ordinary Node.js hosting such as Hostinger, and keeps live events fresh by itself. No cron job, no database.
+// Runs the website on ordinary Node.js hosting such as Hostinger, and keeps live events fresh by itself.
+// With the database and mail settings filled in, it also runs login and saved trips.
 import { readFileSync, writeFileSync, mkdirSync, renameSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { homedir } from 'node:os'
 import { fileURLToPath } from 'node:url'
 import express from 'express'
 import { run as collect } from '../robot/run.mjs'
+import { accounts, fromSettings } from './accounts.js'
 const HERE = dirname(fileURLToPath(import.meta.url)), HOUR = 36e5
 // Kept outside the website folder, because a new upload replaces everything inside it.
 const KEEP = process.env.DATA_DIR || join(homedir(), 'udupi-darshana-data'), FILE = join(KEEP, 'live.json')
@@ -24,8 +26,8 @@ export function refresh(run = collect) {
   }).catch(e => console.log('Refresh failed: ' + e.message)).finally(() => { busy = null })
 }
 const due = () => !data || (age(data) > HOUR && Date.now() - tried > HOUR / 6)
-export function site(pub = join(HERE, 'public'), run) {
-  const app = express(); app.disable('x-powered-by')
+export function site(pub = join(HERE, 'public'), run, people = null) {
+  const app = express(); app.disable('x-powered-by'); app.set('trust proxy', 1)
   app.use((q, r, next) => { r.set({ 'X-Content-Type-Options': 'nosniff', 'Referrer-Policy': 'strict-origin-when-cross-origin', 'X-Frame-Options': 'SAMEORIGIN', 'Strict-Transport-Security': 'max-age=31536000' }); next() })
   app.get('/live.json', async (q, r) => {
     // A sleeping site wakes on the first visit; that visitor waits a few seconds at most for a fresh list.
@@ -33,13 +35,16 @@ export function site(pub = join(HERE, 'public'), run) {
     if (!data) return r.status(503).json({ error: 'starting' })
     const { raw: _, ...open } = data; r.set({ 'Access-Control-Allow-Origin': '*', 'Cache-Control': 'public, max-age=120' }).json(open)
   })
-  app.get('/health', (q, r) => r.set('Cache-Control', 'no-store').json({ ok: !!data && age(data) < 3 * HOUR, refreshed: data?.at, events: data?.events.length, sources: data?.sources.map(({ name, ok, at, found, why }) => ({ name, ok, at, found, why })) }))
+  let seen = null
+  app.get('/health', async (q, r) => r.set('Cache-Control', 'no-store').json({ login: people ? (seen && Date.now() - seen.t < 3e5 ? seen : (seen = { ...await people.check(), t: Date.now() })) : 'off', ok: !!data && age(data) < 3 * HOUR, refreshed: data?.at, events: data?.events.length, sources: data?.sources.map(({ name, ok, at, found, why }) => ({ name, ok, at, found, why })) }))
+  if (people) app.use('/api', accounts(people)); else app.use('/api', (q, r) => r.set({ 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Headers': 'authorization, content-type' }).json({ login: false }))
   app.use(express.static(pub, { index: 'index.html', setHeaders: (r, f) => r.set('Cache-Control', /[\\/]assets[\\/]/.test(f) ? 'public, max-age=31536000, immutable' : /[\\/]photos[\\/]/.test(f) ? 'public, max-age=604800' : 'no-cache') }))
   app.use((q, r) => r.status(404).sendFile(join(pub, 'index.html')))
   return app
 }
 if (!process.env.VITEST) {
-  site().listen(process.env.PORT || 3000, () => console.log('Udupi Darshana is running'))
+  const people = await fromSettings(process.env, readFileSync(join(HERE, 'tables.sql'), 'utf8')).catch(e => { console.log('Login is off: ' + e.message); return null })
+  site(undefined, undefined, people).listen(process.env.PORT || 3000, () => console.log('Udupi Darshana is running'))
   if (due()) refresh()
   setInterval(() => { if (due()) refresh() }, 5 * 6e4)
 }

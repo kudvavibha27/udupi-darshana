@@ -19,11 +19,11 @@ for (const f of readdirSync(IN).filter(f => /\.(jpe?g|png|webp)$/i.test(f)).sort
   const img = sharp(`${IN}/${f}`).rotate().toColorspace('srgb'), { width, height } = await sharp(`${IN}/${f}`).metadata()
   if (Math.max(width, height) < 1000) { bad.push(`${f}: too small (${width}x${height}); use at least 1000 px`); continue }
   const k = map[id]?.length || 0
-  await img.clone().resize({ width: id === 'hero' ? 1800 : 1200, height: 1400, fit: 'inside', withoutEnlargement: true }).webp({ quality: 70 }).toFile(`${OUT}/${base}.webp`)
-  await img.clone().resize({ width: 640, height: 640, fit: 'inside' }).webp({ quality: 66 }).toFile(`${OUT}/${base}-s.webp`)
+  await img.clone().resize({ width: id === 'hero' ? 1800 : 1200, height: 1400, fit: 'inside', withoutEnlargement: true }).webp({ quality: 66 }).toFile(`${OUT}/${base}.webp`)
+  await img.clone().resize({ width: 640, height: 640, fit: 'inside' }).webp({ quality: 62 }).toFile(`${OUT}/${base}-s.webp`)
   ;(map[id] ||= []).push({ src: `./photos/${base}.webp`, small: `./photos/${base}-s.webp`, alt: names[id] || HERO[k] || 'Udupi', by: c.by, licence: c.licence, source: c.source || '' })
 }
 // Covers chosen by eye: this photo leads the page.
-for (const f of ['krishna-matha-2', 'panjurli-2', 'varanga-2', 'mahamastaka-2', 'suralu-2']) { const l = map[f.slice(0, -2)], i = l?.findIndex(x => x.src.endsWith(f + '.webp')); if (i > 0) l.unshift(...l.splice(i, 1)) }
+for (const f of ['krishna-matha-2', 'panjurli-2', 'varanga-2', 'mahamastaka-2', 'suralu-2', 'metkalgudde-3']) { const l = map[f.slice(0, -2)], i = l?.findIndex(x => x.src.endsWith(f + '.webp')); if (i > 0) l.unshift(...l.splice(i, 1)) }
 writeFileSync(MAP, JSON.stringify(map, null, 1))
 console.log(`${Object.values(map).flat().length} photos ready for ${Object.keys(map).length} subjects.`); bad.forEach(b => console.log('Skipped ' + b))

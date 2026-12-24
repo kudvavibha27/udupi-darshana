@@ -1,11 +1,17 @@
 import { test, expect } from 'vitest'
 import { dates, nameFrom, rss, sort, text, link } from '../robot/read.mjs'
 import { run, checkLinks } from '../robot/run.mjs'
+import { ALL } from '../src/data/places.js'
 import { tourism, feed, NK, KN } from './samples/make.mjs'
 const now = Date.parse('2026-12-24T09:52:00Z'), WX = JSON.stringify({ current: { temperature_2m: 29.6 }, daily: { precipitation_probability_max: [4], wave_height_max: [1.24] } })
-const net = (o = {}) => async u => { const f = u.includes('udupitourism') ? tourism : u.includes('newskarnataka') ? feed(NK) : u.includes('udupitimes') ? feed(KN, 'udupitimes.com') : u.includes('mangalorean') ? feed([['Delhi fog', 'Thu, 24 Dec 2026 06:49:00 +0000', 'x']], 'mangalorean.com') : u.includes('ndma') ? feed([['Dense fog in Punjab', 'Thu, 24 Dec 2026 06:49:00 +0000', 'x', 'https://sachet.ndma.gov.in/x']], 'sachet.ndma.gov.in') : WX; for (const k in o) if (u.includes(k)) { if (o[k] === null) throw new Error('down'); return o[k] } return f }
+const net = (o = {}) => async u => { const f = u.includes('udupitourism') ? tourism : u.includes('newskarnataka') ? feed(NK) : u.includes('udupitimes') ? feed(KN, 'udupitimes.com') : u.includes('mangalorean') ? feed([['Delhi fog', 'Thu, 24 Dec 2026 06:49:00 +0000', 'x']], 'mangalorean.com') : u.includes('ndma') ? feed([['Dense fog in Punjab', 'Thu, 24 Dec 2026 06:49:00 +0000', 'x', 'https://sachet.ndma.gov.in/x']], 'sachet.ndma.gov.in') : u.includes('latitude=13.3412,') ? WXALL : WX; for (const k in o) if (u.includes(k)) { if (o[k] === null) throw new Error('down'); return o[k] } return f }
 const item = (title, body = 'In Udupi.', pub = now) => ({ title, body, url: 'https://newskarnataka.com/x/', at: pub })
 
+const WXALL = JSON.stringify(ALL.map((p, i) => ({ current: { temperature_2m: 20 + i / 10, weather_code: 3 }, daily: { time: ['2026-12-24', '2026-12-25'], weather_code: [0, 61], temperature_2m_max: [31.4, 30], temperature_2m_min: [22, 21.6], precipitation_probability_max: [0, 40] } })))
+test('every place gets its own weather', async () => {
+  const o = await run({ fetchText: net(), now }); expect(Object.keys(o.wx.p).length).toBe(ALL.length); expect(o.wx.p['malpe-beach']).toEqual({ t: Math.round(20 + ALL.findIndex(p => p.id === 'malpe-beach') / 10), c: 3, d: [['2026-12-24', 31, 22, 0, 0], ['2026-12-25', 30, 22, 40, 61]] })
+  const bad = await run({ fetchText: net({ 'latitude=13.3412,': '{}' }), prev: o, now }); expect(bad.wx).toEqual(o.wx)
+})
 test('reads the ways local papers write dates', () => {
   const d = s => { const r = dates(s, '2026-12-24'); return r && [r.from, r.to].filter(Boolean).join(' ') }
   expect(d('on December 26 and 27')).toBe('2026-12-26 2026-12-27'); expect(d('December 28, 29 and 30: x')).toBe('2026-12-28 2026-12-30'); expect(d('from Dec 18 to January 31')).toBe('2026-12-18 2027-01-31')

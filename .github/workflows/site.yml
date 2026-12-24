@@ -1,7 +1,7 @@
 name: Website and live events
-# Every hour: read the sources, rebuild, put the website online. Also after every change to the project.
+# GitHub often starts timers late or skips them, so there are three chances an hour. Read the sources, rebuild, put the website online. Also after every change to the project.
 on:
-  schedule: [{ cron: '17 * * * *' }]
+  schedule: [{ cron: '7,27,47 * * * *' }]
   push: { branches: [main] }
   workflow_dispatch: {}
 permissions: { contents: write, pages: write, id-token: write }
