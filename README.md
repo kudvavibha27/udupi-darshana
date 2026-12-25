@@ -19,12 +19,14 @@ Rules are in `robot/read.mjs`, tests in `tests/robot.test.js`. If a source fails
 
 ## Login and saved trips on SQL Server
 
-Everything works without a login. With one, a person's trips and saved places open on every device. Login is a code sent by email; there are no passwords. `hosting/accounts.js` is the login server, `hosting/sqlserver.js` the database part, `hosting/tables.sql` the tables, which the server makes by itself on first start.
+Everything works without a login. With one, a person's trips and saved places open on every device. There are three ways in, and each appears only when its settings are filled in: Google, a code by SMS to an Indian mobile number, and a code by email. There are no passwords. `hosting/accounts.js` is the login server, `google.js` and `sms.js` the two services, `sqlserver.js` the database part, `tables.sql` the tables, which the server makes by itself on first start.
 
-1. **Database.** In the Azure portal create a "SQL Database" with the free offer, region Central India. Authentication: SQL. Networking: public endpoint, and add the address of your hosting to the firewall. Any other SQL Server 2016 or newer works too.
-2. **Mailbox.** Make one on your hosting, for example `login@your-domain`.
-3. **Settings** in the hosting panel, under the Node.js app's environment variables: `DB_SERVER`, `DB_NAME`, `DB_USER`, `DB_PASSWORD`, `MAIL_HOST`, `MAIL_USER`, `MAIL_PASSWORD` (`MAIL_PORT` is 465 unless you set it). Type them there only; never put them in this project or on GitHub.
-4. Restart and open `/health`: it says `"login":{"database":"ok","mail":"ok"}`. Until then the website runs normally with no login.
+1. **Database.** In the Azure portal create a "SQL Database" with the free offer, region Central India. Authentication: SQL. Networking: public endpoint, and add the address of your hosting to the firewall. Any other SQL Server 2016 or newer works too. Settings: `DB_SERVER`, `DB_NAME`, `DB_USER`, `DB_PASSWORD`.
+2. **Google login (free).** In Google Cloud, Google Auth Platform > Clients, make a client of type Web application. Authorized JavaScript origins: your website, and `https://YOUR-NAME.github.io` if you use GitHub Pages. Setting: `GOOGLE_CLIENT_ID`.
+   **Mobile code (optional, costs money per SMS).** Register the business, sender name and message on a DLT portal, then make an MSG91 account and an OTP template. Settings: `SMS_KEY`, `SMS_TEMPLATE`, and `SMS_DAILY_LIMIT` (300 a day unless you set it).
+   **Email code (optional).** A mailbox on your hosting. Settings: `MAIL_HOST`, `MAIL_USER`, `MAIL_PASSWORD` (`MAIL_PORT` is 465 unless you set it).
+3. Type all settings in the hosting panel, under the Node.js app's environment variables. Type them there only; never put them in this project or on GitHub.
+4. Restart and open `/health`: it says `"database":"ok"`, and `set` or `ok` beside each way of logging in. Until then the website runs normally with no login.
 5. Put the website address in `src/config.js`, so the Android and iPhone apps and GitHub Pages use the same login.
 
 Every change to this part is checked on a real, throw-away SQL Server by the workflow "Login on a real SQL Server".

@@ -1,5 +1,5 @@
 import { test, expect } from 'vitest'
-import { makePlan, suggest, addEvent, look, timeline, budget, seaClosed, sunset, asIcs, asText } from '../src/lib/planner.js'
+import { makePlan, suggest, addEvent, look, googleDay, timeline, budget, seaClosed, sunset, asIcs, asText } from '../src/lib/planner.js'
 import { ALL, byId, TALUKS, PLACES, WORSHIP } from '../src/data/places.js'
 import { TRADITIONS, EVENTS } from '../src/data/culture.js'
 
@@ -61,4 +61,13 @@ test('a trip can be built around an event', () => {
 })
 test('an event joins a finished trip and the day still works', () => {
   for (const pace of ['easy', 'steady', 'full']) { const old = makePlan({ ...base, pace }), { trip, out } = addEvent(old, kambala, 0); expect(trip.plan[0].stops.at(-1)).toBe(kambala.id); expect(timeline(trip, 0).late).toBe(false); for (const p of out) expect(trip.plan[0].stops).not.toContain(p.id); expect(trip.plan[0].stops.length - 1 + out.length).toBe(old.plan[0].stops.length); expect(trip.plan.slice(1)).toEqual(old.plan.slice(1)); expect(look(trip, kambala.id).name).toBe('Miyar Kambala') }
+})
+test('Google Calendar opens with the trip or one day filled in', () => {
+  const t = makePlan({ ...base, start: '2027-01-30' }), n = t.plan.length, a = new URL(googleDay(t)).searchParams, b = new URL(googleDay(t, n - 1)).searchParams
+  expect(a.get('dates').split('/')[0]).toBe('20270130'); expect(a.get('dates').split('/')[1]).toBe(b.get('dates').split('/')[1]); expect(a.get('details')).toContain('Day 1'); expect(b.get('text')).toBe('Udupi trip, day ' + n); expect(googleDay(t).length).toBeLessThan(8000)
+})
+test('two travellers with the same wishes get different trips, and each trip still works', () => {
+  const plans = Array.from({ length: 30 }, (_, n) => makePlan({ ...base, days: 3, seed: 1000 + n * 77 })), seen = new Set(plans.map(t => t.plan.map(d => d.stops.join()).join('|')))
+  expect(seen.size).toBeGreaterThan(24); for (const t of plans) for (let i = 0; i < 3; i++) { expect(t.plan[i].stops.length).toBeGreaterThan(0); expect(timeline(t, i).late).toBe(false) }
+  expect(makePlan({ ...base, seed: 5 })).toEqual(makePlan({ ...base, seed: 5 }))
 })

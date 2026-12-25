@@ -52,11 +52,14 @@ export function addEvent(trip, ev, i) {
   for (const p of trip.plan[i].stops.filter(id => id !== ev.id).map(id => look(t, id)).filter(Boolean)) (p.ev || dayLoad(b, arrange([...keep, p, ev])) <= PACE[trip.pace] + 60 ? keep : out).push(p)
   return { trip: { ...t, plan: trip.plan.map((d, n) => n === i ? { ...d, stops: arrange([...keep, ev]).map(p => p.id) } : d) }, out }
 }
+// Every new trip carries its own number, which nudges the choice of places, so two travellers with the same wishes get different days.
+const nudge = (seed, id) => { if (!seed) return 0; let h = 2166136261 ^ seed; for (const c of id) h = Math.imul(h ^ c.charCodeAt(0), 16777619); h ^= h >>> 13; h = Math.imul(h, 1540483477); return ((h ^ h >>> 15) >>> 0) / 4294967296 * 6 }
+export const newSeed = () => 1 + Math.floor(Math.random() * 2e9)
 export function makePlan(opt) {
   const { days, start, base = 'Udupi', likes = [], pace = 'steady', kids, elders, nearby } = opt
   const b = BASES[base] || BASES.Udupi, used = new Set(), out = []
   const likeHidden = likes.includes('hidden'), holy = picked(opt)
-  const score = p => (p.must ? 3 : 0) + (likes.includes(p.cat) || p.worship ? 4 : 0) + (likeHidden && p.hidden ? 4 : 0) + (kids && p.cat === 'family' ? 2 : 0) - km(b, p) / 40
+  const score = p => (p.must ? 3 : 0) + (likes.includes(p.cat) || p.worship ? 4 : 0) + (likeHidden && p.hidden ? 4 : 0) + (kids && p.cat === 'family' ? 2 : 0) - km(b, p) / 40 + nudge(opt.seed, p.id)
   // Each kind of worship place that was picked gets at least one visit, however far it is.
   const met = new Set(), owed = p => p.worship && !met.has(p.worship) ? 9 : 0
   const wants = (opt.wants || []).filter(w => opt.extra?.[w.id])
@@ -125,6 +128,12 @@ export function asText(trip) {
     return `\nDay ${i + 1}, ${parse(d.date).toLocaleDateString('en-IN', { weekday: 'short', day: 'numeric', month: 'short' })}\n` +
       (tl.rows.map(r => label(r)).join('\n') || 'Free day')
   })].join('\n')
+}
+// Opens Google Calendar with the entry already filled in: one day, or the whole trip when no day is given.
+export function googleDay(trip, i) {
+  const all = i == null, d = s => s.replace(/-/g, ''), from = all ? trip.plan[0].date : trip.plan[i].date, last = all ? trip.plan.at(-1).date : from
+  const text = all ? asText(trip).split('\n').slice(1).join('\n').trim() : timeline(trip, i).rows.map(r => label(r)).join('\n') || 'Free day'
+  return 'https://calendar.google.com/calendar/render?' + new URLSearchParams({ action: 'TEMPLATE', text: all ? `Udupi trip, ${trip.plan.length} days` : `Udupi trip, day ${i + 1}`, dates: `${d(from)}/${d(addDays(last, 1))}`, details: text.slice(0, 1800), location: `${trip.base}, Karnataka` })
 }
 export function asIcs(trip) {
   const esc = s => s.replace(/[\\;,]/g, m => '\\' + m)

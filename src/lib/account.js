@@ -1,19 +1,40 @@
-// Login by e-mail code. Talks to our own small server (hosting/accounts.js), which keeps people and trips in SQL Server.
+// Login with Google, a mobile number or an email. Talks to our own small server (hosting/accounts.js), which keeps people and trips in SQL Server.
 import { store } from './backend.js'
 import { ACCOUNTS_URL } from '../config.js'
 const URL_ = import.meta.env.VITE_ACCOUNTS_URL || ACCOUNTS_URL
 export const possible = !!URL_ && import.meta.env.MODE !== 'preview'
-const SAY = { rate: 'Too many tries. Wait a minute, then try again.', code: 'That code is wrong or too old. Check it, or ask for a new one.', email: 'We could not send to that address. Check the spelling.', mail: 'The email could not be sent just now. Try again in a minute.' }
+const SAY = { rate: 'Too many tries. Wait a minute, then try again.', code: 'That code is wrong or too old. Check it, or ask for a new one.', phone: 'Enter a 10-digit Indian mobile number.', sms: 'The SMS could not be sent just now. Try again later, or log in another way.', google: 'Google could not confirm it. Please try again.', off: 'This way of logging in is not available now.', email: 'We could not send to that address. Check the spelling.', mail: 'The email could not be sent just now. Try again in a minute.' }
 const call = async (path, body, wait = 80000) => {
   const me = store.get('me', null); let r
   try { r = await fetch(new URL('api/' + path, URL_), { method: body ? 'POST' : 'GET', headers: { ...(body ? { 'content-type': 'application/json' } : {}), ...(me ? { authorization: 'Bearer ' + me.key } : {}) }, body: body ? JSON.stringify(body) : undefined, signal: AbortSignal.timeout(wait) }) } catch { throw new Error('No connection. Check your internet and try again.') }
   const j = await r.json().catch(() => ({})); if (!r.ok) throw Object.assign(new Error(SAY[j.code] || 'That did not work. Try again in a moment.'), { status: r.status }); return j
 }
 // Login shows only when the server says it is set up.
-export const loginOn = async () => { if (!possible) return false; try { return !!(await call('status', null, 15000)).login } catch { return !!store.get('me', null) || store.get('login-on', false) } }
+export const loginOn = async () => { if (!possible) return false; try { const s = await call('status', null, 15000); store.set('login-ways', { ways: s.ways || [], google: s.google || '' }); return !!s.login } catch { return !!store.get('me', null) || store.get('login-on', false) } }
 export const me = () => store.get('me', null)?.user || null
-export const sendCode = email => call('code', { email })
-export const enterCode = async (email, code) => { const { key, user } = await call('login', { email, code }); store.set('me', { key, user }); return user }
+export const startGuest = async () => { const { key, user } = await call('guest', {}); store.set('me', { key, user }); return user }
+// Apple allows Google login only beside Apple's own, so the iPhone app offers the other ways.
+export const loginWays = () => { const { ways, google } = store.get('login-ways', { ways: [], google: '' }); return { google, ways: ways.filter(w => w !== 'google' || (google && window.Capacitor?.getPlatform?.() !== 'ios')) } }
+const enter = async body => { const { key, user } = await call('login', body); store.set('me', { key, user }); return user }
+export const sendCode = to => call('code', to)
+export const enterCode = (to, code) => enter({ ...to, code })
+export const enterGoogle = ticket => enter({ google: ticket })
+// Google's own button. Its script loads only when a login page is open.
+let gsi
+export async function googleButton(el, onTicket) {
+  const { google } = loginWays()
+  gsi ||= new Promise((ok, no) => { const s = document.createElement('script'); s.src = 'https://accounts.google.com/gsi/client'; s.onload = ok; s.onerror = () => { gsi = null; s.remove(); no(new Error('Google did not open. Check your internet and try again.')) }; document.head.append(s) })
+  await gsi; const g = window.google.accounts.id
+  g.initialize({ client_id: google, callback: r => onTicket(r.credential), ux_mode: 'popup' }); g.renderButton(el, { theme: 'outline', size: 'large', text: 'continue_with', shape: 'pill', width: Math.min(360, el.clientWidth || 300) })
+}
+// In the phone app Google opens in the phone's browser. Only this app holds the matching secret, so nobody else can use the pass that comes back.
+const b64 = a => btoa(String.fromCharCode(...new Uint8Array(a))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '')
+export async function googleInBrowser() {
+  const verifier = b64(crypto.getRandomValues(new Uint8Array(32))), challenge = b64(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(verifier)))
+  store.set('google-secret', { verifier, at: Date.now() }); window.open(URL_ + '#applogin-' + challenge, '_blank')
+}
+export const handOff = async (ticket, challenge) => (await call('handoff', { google: ticket, challenge })).pass
+export async function finishGoogle(pass) { const s = store.get('google-secret', null); store.set('google-secret', null); if (!s || Date.now() - s.at > 9e5) throw new Error('That took too long. Please try again.'); return enter({ pass, verifier: s.verifier }) }
 export const sync = async changes => (await call('sync', { changes })).items
 export const logOut = async () => { await call('logout', {}, 10000).catch(() => {}); store.set('me', null) }
 export const forgetKey = () => store.set('me', null)

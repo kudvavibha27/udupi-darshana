@@ -1,5 +1,5 @@
 // Runs the website on ordinary Node.js hosting such as Hostinger, and keeps live events fresh by itself.
-// With the database and mail settings filled in, it also runs login and saved trips.
+// With the database settings filled in, it also runs login and saved trips.
 import { readFileSync, writeFileSync, mkdirSync, renameSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { homedir } from 'node:os'
@@ -28,7 +28,7 @@ export function refresh(run = collect) {
 const due = () => !data || (age(data) > HOUR && Date.now() - tried > HOUR / 6)
 export function site(pub = join(HERE, 'public'), run, people = null) {
   const app = express(); app.disable('x-powered-by'); app.set('trust proxy', 1)
-  app.use((q, r, next) => { r.set({ 'X-Content-Type-Options': 'nosniff', 'Referrer-Policy': 'strict-origin-when-cross-origin', 'X-Frame-Options': 'SAMEORIGIN', 'Strict-Transport-Security': 'max-age=31536000' }); next() })
+  app.use((q, r, next) => { r.set({ 'X-Content-Type-Options': 'nosniff', 'Referrer-Policy': 'strict-origin-when-cross-origin', 'Cross-Origin-Opener-Policy': 'same-origin-allow-popups', 'X-Frame-Options': 'SAMEORIGIN', 'Strict-Transport-Security': 'max-age=31536000' }); next() })
   app.get('/live.json', async (q, r) => {
     // A sleeping site wakes on the first visit; that visitor waits a few seconds at most for a fresh list.
     if (due()) await Promise.race([refresh(run), new Promise(f => setTimeout(f, 7000))])

@@ -39,10 +39,9 @@ const FIXED = [
   B('stay', 'resort', 'Swarna Green Valley Resort', 'Puthige bridge, Perdoor', 'Green riverside resort inland.', '9844179731', '', 'https://swarnagreenvalley.com/', 'T'),
   B('stay', 'resort', 'Kanasu Resort', 'Kukkehalli', 'Village resort north of Manipal.', '9481753689', '', 'https://kanasuresort.com/', 'T'),
   B('stay', 'resort', 'Tin Ton Resort', 'Thombattu, Goliyangadi', 'Forest-side resort near the Varahi river.', '9481672769', '', '', 'T'),
-  // The app owner's own homestays, marked as such on the card.
-  B('stay', 'homestay', 'Mahamaya Homestay, Kaipunjal', 'Ulliyaragoli Beach Road, Kaipunjal, Kaup', 'Two-bedroom house in a garden near the beach, for up to 6 guests. Vegetarian only.', '9448357347', '919448357347', '', 'O'),
-  B('stay', 'homestay', 'Mahamaya Homestay, Katapadi', 'Katapadi, Kaup', 'Homestay near Mattu and the Shankarapura jasmine fields.', '9448357347', '919448357347', '', 'O'),
-  B('stay', 'homestay', 'Mahamaya Homestay, Udupi', 'Udupi', 'Homestay in Udupi town.', '9448357347', '919448357347', '', 'O'),
+  B('stay', 'homestay', 'Mahamaya Homestay, Kaipunjal', 'Ulliyaragoli Beach Road, Kaipunjal, Kaup', 'Two-bedroom house in a garden near the beach, for up to 6 guests. Vegetarian only.', '9448357347', '919448357347', '', 'L'),
+  B('stay', 'homestay', 'Mahamaya Homestay, Katapadi', 'Katapadi, Kaup', 'Homestay near Mattu and the Shankarapura jasmine fields.', '9448357347', '919448357347', '', 'L'),
+  B('stay', 'homestay', 'Mahamaya Homestay, Udupi', 'Udupi', 'Homestay in Udupi town.', '9448357347', '919448357347', '', 'L'),
   B('stay', 'homestay', 'Greenland Waterfront', 'Chakra bridge, near Maravanthe', 'Riverside homestay with kayaks for guests.', '9449507266', '919449507266', 'https://www.greenlandwaterfront.in/'),
   B('stay', 'homestay', 'Oasis Beach House', 'Kodi Bengre', 'Beach house on the sandspit.', '9845230886', '', 'https://www.oasisbeachhouse.in/', 'T'),
   B('stay', 'homestay', 'Nilaya Stays', 'Yermal, Kaup', 'Stay near Yermal beach.', '9870601813', '', 'https://nilayastays.com/', 'T'),
@@ -289,9 +288,9 @@ let taluk = ''
 const homes = HOMES.split('\n').flatMap(l => { const [n, a, p, r] = l.split('|'); if (!a) { taluk = n.replace(' taluk', ''); return [] } return [{ ...B('stay', 'homestay', n, a, r > 0 ? `Registered homestay with ${r} ${r > 1 ? 'rooms' : 'room'}.` : 'Registered homestay.', p, '', '', 'T', +r), taluk }] })
 const guess = a => /Karkala|Nitte/.test(a) ? 'Karkala' : /Kundapura|Koteshwara|Beejadi|Trasi|Maravanthe|Gangolli/.test(a) ? 'Kundapura' : /Byndoor/.test(a) ? 'Byndoor' : /Kaup|Hejamady|Yermal|Katapadi/.test(a) ? 'Kaup' : /Brahmavar/.test(a) ? 'Brahmavara' : 'Udupi'
 const DIET = { 'Mitra Samaj': 'veg', Woodlands: 'veg', 'Thimmappa Fish Hotel': 'nonveg', 'Shetty Lunch Home': 'nonveg' }
-export const DIRECTORY = [...FIXED.map(x => ({ ...x, taluk: guess(x.area), ...(DIET[x.name] ? { diet: DIET[x.name] } : {}) })), ...homes].sort((a, b) => (b.src === 'O') - (a.src === 'O'))
+export const DIRECTORY = [...FIXED.map(x => ({ ...x, taluk: guess(x.area), ...(DIET[x.name] ? { diet: DIET[x.name] } : {}) })), ...homes]
 export const TALUK_GO = ['Udupi', 'Kaup', 'Brahmavara', 'Kundapura', 'Byndoor', 'Karkala', 'Hebri']
-export const SRC = { O: 'Run by the owner of this app', T: 'Listed by Udupi Tourism', W: 'From their own website', D: 'From a public listing', L: 'Checked by our team' }
+export const SRC = { T: 'Listed by Udupi Tourism', W: 'From their own website', D: 'From a public listing', L: 'Checked by our team' }
 // Entries added in the admin page join the same groups.
 const KIND = { stay: ['stay', 'hotel'], food: ['stay', 'food'], taxi: ['drive', 'taxi'], selfdrive: ['drive', 'selfdrive'], bike: ['drive', 'bike'], boat: ['play', 'boat'], guide: ['guide', 'walk'] }
 export const fromLive = l => l.filter(b => KIND[b.kind]).map(b => ({ id: b.id, group: KIND[b.kind][0], type: KIND[b.kind][1], name: b.name, area: b.area, about: b.about || '', phone: b.phone || '', wa: (b.whatsapp || '').replace(/\D/g, ''), web: b.website || '', src: 'L', rooms: 0, taluk: guess(b.area), price: b.price_from, sponsored: b.sponsored }))
