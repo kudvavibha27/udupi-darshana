@@ -63,7 +63,7 @@ Save it as text in the secret `ANDROID_KEY` (PowerShell: `[Convert]::ToBase64Str
 | Android and iPhone apps | Projects ready. First compiled on GitHub; the store steps need your accounts |
 | Login and saved trips | Built and tested; needs your database, mailbox and settings (above) |
 | Booking desk and control room | Optional, switched off. Sections 1 to 3 below, only for a team that will answer requests |
-| Photos | 494 real photographs from Wikimedia Commons, credited in the app under Photo credits. Keep that page: the licences require it |
+| Photos and films | 507 real photographs and four short films (`public/film`) from Wikimedia Commons, credited in the app under Photo credits. The lead photo of each page is 1600 px and the opening photos 2400 px. Keep that page: the licences require it |
 | Travel | `src/data/directory.js`: about 260 real stays, restaurants, rides, activities and guides with website, call and WhatsApp buttons. Homestays, resorts, kayaks and boats come from the public Udupi Tourism register (read 23 December 2026). Re-check numbers every few months;  |
 | Traditions | One mixed list, never sorted or filtered by religion or caste (`MIXED` in `src/data/culture.js`). Have members of each community check the pages about them before launch. |
 | Photo captions | `src/data/captions.js` marks photos taken outside the district and photos lent from a related place. |

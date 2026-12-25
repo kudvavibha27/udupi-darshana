@@ -3,6 +3,8 @@
   {
    "src": "./photos/aati-kalenja.webp",
    "small": "./photos/aati-kalenja-s.webp",
+   "w": 1600,
+   "h": 1071,
    "alt": "Aati Kalenja",
    "by": "Vishwanatha Badikana",
    "licence": "CC BY-SA 4.0",
@@ -11,6 +13,8 @@
   {
    "src": "./photos/aati-kalenja-2.webp",
    "small": "./photos/aati-kalenja-2-s.webp",
+   "w": 1064,
+   "h": 1600,
    "alt": "Aati Kalenja",
    "by": "Saroja MK",
    "licence": "CC BY-SA 4.0",
@@ -19,6 +23,8 @@
   {
    "src": "./photos/aati-kalenja-3.webp",
    "small": "./photos/aati-kalenja-3-s.webp",
+   "w": 1200,
+   "h": 803,
    "alt": "Aati Kalenja",
    "by": "Vishwanatha Badikana",
    "licence": "CC BY-SA 4.0",
@@ -29,6 +35,8 @@
   {
    "src": "./photos/agumbe.webp",
    "small": "./photos/agumbe-s.webp",
+   "w": 1600,
+   "h": 901,
    "alt": "Agumbe",
    "by": "Dinesh Valke from Thane, India",
    "licence": "CC BY-SA 2.0",
@@ -37,6 +45,8 @@
   {
    "src": "./photos/agumbe-2.webp",
    "small": "./photos/agumbe-2-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Agumbe",
    "by": "Tony D'Silva",
    "licence": "CC0",
@@ -45,6 +55,8 @@
   {
    "src": "./photos/agumbe-3.webp",
    "small": "./photos/agumbe-3-s.webp",
+   "w": 1200,
+   "h": 904,
    "alt": "Agumbe",
    "by": "Pradyumnakp",
    "licence": "CC0",
@@ -53,6 +65,8 @@
   {
    "src": "./photos/agumbe-4.webp",
    "small": "./photos/agumbe-4-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Agumbe",
    "by": "Shashidhara halady",
    "licence": "CC BY-SA 4.0",
@@ -61,6 +75,8 @@
   {
    "src": "./photos/agumbe-5.webp",
    "small": "./photos/agumbe-5-s.webp",
+   "w": 915,
+   "h": 1300,
    "alt": "Agumbe",
    "by": "Nativeplants garden",
    "licence": "CC BY-SA 4.0",
@@ -69,6 +85,8 @@
   {
    "src": "./photos/agumbe-6.webp",
    "small": "./photos/agumbe-6-s.webp",
+   "w": 731,
+   "h": 1300,
    "alt": "Agumbe",
    "by": "Nativeplants garden",
    "licence": "CC BY-SA 4.0",
@@ -79,6 +97,8 @@
   {
    "src": "./photos/anantheshwara.webp",
    "small": "./photos/anantheshwara-s.webp",
+   "w": 1600,
+   "h": 900,
    "alt": "Anantheshwara Temple",
    "by": "Sansshetty17",
    "licence": "CC BY-SA 4.0",
@@ -87,6 +107,8 @@
   {
    "src": "./photos/anantheshwara-2.webp",
    "small": "./photos/anantheshwara-2-s.webp",
+   "w": 1200,
+   "h": 885,
    "alt": "Anantheshwara Temple",
    "by": "Matrix Dharwad",
    "licence": "CC BY-SA 4.0",
@@ -95,6 +117,8 @@
   {
    "src": "./photos/anantheshwara-3.webp",
    "small": "./photos/anantheshwara-3-s.webp",
+   "w": 995,
+   "h": 1280,
    "alt": "Anantheshwara Temple",
    "by": "Matrix Dharwad",
    "licence": "CC BY-SA 4.0",
@@ -103,6 +127,8 @@
   {
    "src": "./photos/anantheshwara-4.webp",
    "small": "./photos/anantheshwara-4-s.webp",
+   "w": 1040,
+   "h": 1300,
    "alt": "Anantheshwara Temple",
    "by": "SamrudhKottary",
    "licence": "CC BY-SA 4.0",
@@ -113,6 +139,8 @@
   {
    "src": "./photos/anegudde.webp",
    "small": "./photos/anegudde-s.webp",
+   "w": 1600,
+   "h": 1200,
    "alt": "Anegudde Vinayaka",
    "by": "Yakshitha",
    "licence": "CC BY-SA 4.0",
@@ -121,6 +149,8 @@
   {
    "src": "./photos/anegudde-2.webp",
    "small": "./photos/anegudde-2-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Anegudde Vinayaka",
    "by": "Yakshitha",
    "licence": "CC BY-SA 4.0",
@@ -129,6 +159,8 @@
   {
    "src": "./photos/anegudde-3.webp",
    "small": "./photos/anegudde-3-s.webp",
+   "w": 1024,
+   "h": 768,
    "alt": "Anegudde Vinayaka",
    "by": "Raghavendra Nayak Muddur",
    "licence": "CC BY 3.0",
@@ -137,6 +169,8 @@
   {
    "src": "./photos/anegudde-4.webp",
    "small": "./photos/anegudde-4-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Anegudde Vinayaka",
    "by": "Yakshitha",
    "licence": "CC BY-SA 4.0",
@@ -145,6 +179,8 @@
   {
    "src": "./photos/anegudde-5.webp",
    "small": "./photos/anegudde-5-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Anegudde Vinayaka",
    "by": "Yakshitha",
    "licence": "CC BY-SA 4.0",
@@ -153,6 +189,8 @@
   {
    "src": "./photos/anegudde-6.webp",
    "small": "./photos/anegudde-6-s.webp",
+   "w": 979,
+   "h": 1300,
    "alt": "Anegudde Vinayaka",
    "by": "Apoorva poojay",
    "licence": "CC BY-SA 4.0",
@@ -163,6 +201,8 @@
   {
    "src": "./photos/attur.webp",
    "small": "./photos/attur-s.webp",
+   "w": 1600,
+   "h": 900,
    "alt": "St Lawrence Basilica, Attur",
    "by": "Yakshitha",
    "licence": "CC BY-SA 4.0",
@@ -171,6 +211,8 @@
   {
    "src": "./photos/attur-2.webp",
    "small": "./photos/attur-2-s.webp",
+   "w": 1200,
+   "h": 675,
    "alt": "St Lawrence Basilica, Attur",
    "by": "Yakshitha",
    "licence": "CC BY-SA 4.0",
@@ -179,6 +221,8 @@
   {
    "src": "./photos/attur-3.webp",
    "small": "./photos/attur-3-s.webp",
+   "w": 975,
+   "h": 1300,
    "alt": "St Lawrence Basilica, Attur",
    "by": "Orwinpinto890",
    "licence": "CC BY-SA 4.0",
@@ -187,6 +231,8 @@
   {
    "src": "./photos/attur-4.webp",
    "small": "./photos/attur-4-s.webp",
+   "w": 1200,
+   "h": 1058,
    "alt": "St Lawrence Basilica, Attur",
    "by": "SamrudhKottary",
    "licence": "CC BY-SA 4.0",
@@ -197,6 +243,8 @@
   {
    "src": "./photos/attur-feast.webp",
    "small": "./photos/attur-feast-s.webp",
+   "w": 1600,
+   "h": 900,
    "alt": "St Lawrence Feast, Attur",
    "by": "Yakshitha",
    "licence": "CC BY-SA 4.0",
@@ -205,6 +253,8 @@
   {
    "src": "./photos/attur-feast-2.webp",
    "small": "./photos/attur-feast-2-s.webp",
+   "w": 900,
+   "h": 1600,
    "alt": "St Lawrence Feast, Attur",
    "by": "Yakshitha",
    "licence": "CC BY-SA 4.0",
@@ -215,6 +265,8 @@
   {
    "src": "./photos/balindra.webp",
    "small": "./photos/balindra-s.webp",
+   "w": 1600,
+   "h": 1067,
    "alt": "Balindra and Tulu Deepavali",
    "by": "BHARATHESHA ALASANDEMAJALU",
    "licence": "CC BY-SA 4.0",
@@ -223,6 +275,8 @@
   {
    "src": "./photos/balindra-2.webp",
    "small": "./photos/balindra-2-s.webp",
+   "w": 975,
+   "h": 1300,
    "alt": "Balindra and Tulu Deepavali",
    "by": "Prajna Prabhu",
    "licence": "CC BY-SA 4.0",
@@ -231,6 +285,8 @@
   {
    "src": "./photos/balindra-3.webp",
    "small": "./photos/balindra-3-s.webp",
+   "w": 975,
+   "h": 1300,
    "alt": "Balindra and Tulu Deepavali",
    "by": "Vishwanatha Badikana",
    "licence": "CC BY-SA 3.0",
@@ -239,6 +295,8 @@
   {
    "src": "./photos/balindra-4.webp",
    "small": "./photos/balindra-4-s.webp",
+   "w": 975,
+   "h": 1300,
    "alt": "Balindra and Tulu Deepavali",
    "by": "Vishwanatha Badikana",
    "licence": "CC BY-SA 3.0",
@@ -247,6 +305,8 @@
   {
    "src": "./photos/balindra-5.webp",
    "small": "./photos/balindra-5-s.webp",
+   "w": 867,
+   "h": 1300,
    "alt": "Balindra and Tulu Deepavali",
    "by": "BHARATHESHA ALASANDEMAJALU",
    "licence": "CC BY-SA 4.0",
@@ -257,6 +317,8 @@
   {
    "src": "./photos/bappanadu.webp",
    "small": "./photos/bappanadu-s.webp",
+   "w": 867,
+   "h": 1156,
    "alt": "Bappanadu Temple, Mulki",
    "by": "Prathvi Acharya",
    "licence": "CC BY 4.0",
@@ -265,6 +327,8 @@
   {
    "src": "./photos/bappanadu-2.webp",
    "small": "./photos/bappanadu-2-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Bappanadu Temple, Mulki",
    "by": "Shaymmm",
    "licence": "CC0",
@@ -275,6 +339,8 @@
   {
    "src": "./photos/barkur.webp",
    "small": "./photos/barkur-s.webp",
+   "w": 1600,
+   "h": 1200,
    "alt": "Barkur",
    "by": "Abhijith sadanand",
    "licence": "CC BY-SA 3.0",
@@ -283,6 +349,8 @@
   {
    "src": "./photos/barkur-2.webp",
    "small": "./photos/barkur-2-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Barkur",
    "by": "Pavanaja",
    "licence": "CC BY-SA 4.0",
@@ -291,6 +359,8 @@
   {
    "src": "./photos/barkur-3.webp",
    "small": "./photos/barkur-3-s.webp",
+   "w": 975,
+   "h": 1300,
    "alt": "Barkur",
    "by": "Pavanaja",
    "licence": "CC BY-SA 4.0",
@@ -299,6 +369,8 @@
   {
    "src": "./photos/barkur-4.webp",
    "small": "./photos/barkur-4-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Barkur",
    "by": "Rudolph.A.furtado",
    "licence": "Public domain",
@@ -307,6 +379,8 @@
   {
    "src": "./photos/barkur-5.webp",
    "small": "./photos/barkur-5-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Barkur",
    "by": "Rudolph.A.furtado",
    "licence": "Public domain",
@@ -315,6 +389,8 @@
   {
    "src": "./photos/barkur-6.webp",
    "small": "./photos/barkur-6-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Barkur",
    "by": "Pavanaja",
    "licence": "CC BY-SA 4.0",
@@ -325,6 +401,8 @@
   {
    "src": "./photos/basrur.webp",
    "small": "./photos/basrur-s.webp",
+   "w": 1600,
+   "h": 1078,
    "alt": "Basrur",
    "by": "Carneiro, António de Mariz, 15---1642",
    "licence": "CC0",
@@ -333,6 +411,8 @@
   {
    "src": "./photos/basrur-2.webp",
    "small": "./photos/basrur-2-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Basrur",
    "by": "RNM",
    "licence": "CC BY-SA 3.0",
@@ -343,6 +423,8 @@
   {
    "src": "./photos/beary.webp",
    "small": "./photos/beary-s.webp",
+   "w": 1600,
+   "h": 1200,
    "alt": "The Bearys of the coast",
    "by": "Vaikoovery",
    "licence": "CC BY-SA 3.0",
@@ -351,6 +433,8 @@
   {
    "src": "./photos/beary-2.webp",
    "small": "./photos/beary-2-s.webp",
+   "w": 1200,
+   "h": 541,
    "alt": "The Bearys of the coast",
    "by": "Vivian Antony",
    "licence": "CC BY-SA 4.0",
@@ -359,6 +443,8 @@
   {
    "src": "./photos/beary-3.webp",
    "small": "./photos/beary-3-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "The Bearys of the coast",
    "by": "Vaikoovery",
    "licence": "CC BY 3.0",
@@ -367,6 +453,8 @@
   {
    "src": "./photos/beary-4.webp",
    "small": "./photos/beary-4-s.webp",
+   "w": 1200,
+   "h": 1039,
    "alt": "The Bearys of the coast",
    "by": "Krishna Mohan",
    "licence": "CC BY-SA 4.0",
@@ -377,6 +465,8 @@
   {
    "src": "./photos/belkal.webp",
    "small": "./photos/belkal-s.webp",
+   "w": 1600,
+   "h": 1067,
    "alt": "Belkal Theertha Falls",
    "by": "Samson Joseph",
    "licence": "CC BY-SA 4.0",
@@ -385,6 +475,8 @@
   {
    "src": "./photos/belkal-2.webp",
    "small": "./photos/belkal-2-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Belkal Theertha Falls",
    "by": "Frozenivy",
    "licence": "CC BY-SA 4.0",
@@ -395,6 +487,8 @@
   {
    "src": "./photos/bhuta-kola.webp",
    "small": "./photos/bhuta-kola-s.webp",
+   "w": 1600,
+   "h": 1083,
    "alt": "Bhuta Kola",
    "by": "Vishwanatha Badikana",
    "licence": "CC BY-SA 4.0",
@@ -403,6 +497,8 @@
   {
    "src": "./photos/bhuta-kola-2.webp",
    "small": "./photos/bhuta-kola-2-s.webp",
+   "w": 1200,
+   "h": 800,
    "alt": "Bhuta Kola",
    "by": "BHARATHESHA ALASANDEMAJALU",
    "licence": "CC BY-SA 4.0",
@@ -411,6 +507,8 @@
   {
    "src": "./photos/bhuta-kola-3.webp",
    "small": "./photos/bhuta-kola-3-s.webp",
+   "w": 900,
+   "h": 1600,
    "alt": "Bhuta Kola",
    "by": "Prajna gopal",
    "licence": "CC BY-SA 4.0",
@@ -419,6 +517,8 @@
   {
    "src": "./photos/bhuta-kola-4.webp",
    "small": "./photos/bhuta-kola-4-s.webp",
+   "w": 1200,
+   "h": 805,
    "alt": "Bhuta Kola",
    "by": "BHARATHESHA ALASANDEMAJALU",
    "licence": "CC BY-SA 4.0",
@@ -427,6 +527,8 @@
   {
    "src": "./photos/bhuta-kola-5.webp",
    "small": "./photos/bhuta-kola-5-s.webp",
+   "w": 870,
+   "h": 1300,
    "alt": "Bhuta Kola",
    "by": "BHARATHESHA ALASANDEMAJALU",
    "licence": "CC BY-SA 4.0",
@@ -435,6 +537,8 @@
   {
    "src": "./photos/bhuta-kola-6.webp",
    "small": "./photos/bhuta-kola-6-s.webp",
+   "w": 1200,
+   "h": 800,
    "alt": "Bhuta Kola",
    "by": "BiRuva buNny",
    "licence": "CC BY-SA 4.0",
@@ -445,6 +549,8 @@
   {
    "src": "./photos/billava.webp",
    "small": "./photos/billava-s.webp",
+   "w": 897,
+   "h": 1235,
    "alt": "Billava",
    "by": "Unknown photographer (Thurston wrote but is not known as a photographer)",
    "licence": "Public domain",
@@ -453,6 +559,8 @@
   {
    "src": "./photos/billava-2.webp",
    "small": "./photos/billava-2-s.webp",
+   "w": 1200,
+   "h": 675,
    "alt": "Billava",
    "by": "Yakshitha",
    "licence": "CC BY-SA 4.0",
@@ -461,6 +569,8 @@
   {
    "src": "./photos/billava-3.webp",
    "small": "./photos/billava-3-s.webp",
+   "w": 1200,
+   "h": 675,
    "alt": "Billava",
    "by": "Yakshitha",
    "licence": "CC BY-SA 4.0",
@@ -471,6 +581,8 @@
   {
    "src": "./photos/bisu.webp",
    "small": "./photos/bisu-s.webp",
+   "w": 1600,
+   "h": 1059,
    "alt": "Bisu Parba",
    "by": "Sanjeev ng",
    "licence": "CC BY-SA 4.0",
@@ -479,6 +591,8 @@
   {
    "src": "./photos/bisu-2.webp",
    "small": "./photos/bisu-2-s.webp",
+   "w": 1200,
+   "h": 800,
    "alt": "Bisu Parba",
    "by": "BHARATHESHA ALASANDEMAJALU",
    "licence": "CC BY-SA 4.0",
@@ -487,6 +601,8 @@
   {
    "src": "./photos/bisu-3.webp",
    "small": "./photos/bisu-3-s.webp",
+   "w": 1200,
+   "h": 800,
    "alt": "Bisu Parba",
    "by": "BHARATHESHA ALASANDEMAJALU",
    "licence": "CC BY-SA 4.0",
@@ -495,6 +611,8 @@
   {
    "src": "./photos/bisu-4.webp",
    "small": "./photos/bisu-4-s.webp",
+   "w": 1200,
+   "h": 803,
    "alt": "Bisu Parba",
    "by": "BHARATHESHA ALASANDEMAJALU",
    "licence": "CC BY-SA 4.0",
@@ -505,6 +623,8 @@
   {
    "src": "./photos/bobbarya.webp",
    "small": "./photos/bobbarya-s.webp",
+   "w": 1600,
+   "h": 1270,
    "alt": "Bobbarya",
    "by": "Bhutawalas",
    "licence": "CC BY-SA 4.0",
@@ -513,6 +633,8 @@
   {
    "src": "./photos/bobbarya-2.webp",
    "small": "./photos/bobbarya-2-s.webp",
+   "w": 1200,
+   "h": 824,
    "alt": "Bobbarya",
    "by": "Prathvi Acharya",
    "licence": "CC BY-SA 4.0",
@@ -521,6 +643,8 @@
   {
    "src": "./photos/bobbarya-3.webp",
    "small": "./photos/bobbarya-3-s.webp",
+   "w": 975,
+   "h": 1300,
    "alt": "Bobbarya",
    "by": "Ashwini Devadigha",
    "licence": "CC BY-SA 4.0",
@@ -529,6 +653,8 @@
   {
    "src": "./photos/bobbarya-4.webp",
    "small": "./photos/bobbarya-4-s.webp",
+   "w": 824,
+   "h": 1300,
    "alt": "Bobbarya",
    "by": "Ram Ajekar",
    "licence": "CC BY-SA 4.0",
@@ -539,6 +665,8 @@
   {
    "src": "./photos/brahmavar-cathedral.webp",
    "small": "./photos/brahmavar-cathedral-s.webp",
+   "w": 1600,
+   "h": 1200,
    "alt": "St Mary’s Orthodox Cathedral, Brahmavar",
    "by": "Navin Shetty Brahmavar",
    "licence": "CC BY-SA 3.0",
@@ -547,6 +675,8 @@
   {
    "src": "./photos/brahmavar-cathedral-2.webp",
    "small": "./photos/brahmavar-cathedral-2-s.webp",
+   "w": 979,
+   "h": 1300,
    "alt": "St Mary’s Orthodox Cathedral, Brahmavar",
    "by": "Acharya Manasa",
    "licence": "CC BY-SA 4.0",
@@ -555,6 +685,8 @@
   {
    "src": "./photos/brahmavar-cathedral-3.webp",
    "small": "./photos/brahmavar-cathedral-3-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "St Mary’s Orthodox Cathedral, Brahmavar",
    "by": "Rudolph.A.furtado",
    "licence": "Public domain",
@@ -565,6 +697,8 @@
   {
    "src": "./photos/bunt.webp",
    "small": "./photos/bunt-s.webp",
+   "w": 1600,
+   "h": 1067,
    "alt": "Bunts",
    "by": "Babitha Shetty",
    "licence": "CC0",
@@ -573,6 +707,8 @@
   {
    "src": "./photos/bunt-2.webp",
    "small": "./photos/bunt-2-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Bunts",
    "by": "Yakshitha",
    "licence": "CC BY-SA 4.0",
@@ -581,6 +717,8 @@
   {
    "src": "./photos/bunt-3.webp",
    "small": "./photos/bunt-3-s.webp",
+   "w": 867,
+   "h": 1300,
    "alt": "Bunts",
    "by": "Ashay vb",
    "licence": "CC BY-SA 4.0",
@@ -591,6 +729,8 @@
   {
    "src": "./photos/byndoor-someshwara.webp",
    "small": "./photos/byndoor-someshwara-s.webp",
+   "w": 1600,
+   "h": 1205,
    "alt": "Someshwara Beach, Byndoor",
    "by": "Raksha.1234",
    "licence": "CC BY-SA 4.0",
@@ -601,6 +741,8 @@
   {
    "src": "./photos/chaturmukha.webp",
    "small": "./photos/chaturmukha-s.webp",
+   "w": 1600,
+   "h": 1200,
    "alt": "Chaturmukha Basadi",
    "by": "Darshan Shetty12",
    "licence": "CC BY-SA 4.0",
@@ -609,6 +751,8 @@
   {
    "src": "./photos/chaturmukha-2.webp",
    "small": "./photos/chaturmukha-2-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Chaturmukha Basadi",
    "by": "Alende devasia",
    "licence": "CC BY-SA 3.0",
@@ -617,6 +761,8 @@
   {
    "src": "./photos/chaturmukha-3.webp",
    "small": "./photos/chaturmukha-3-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Chaturmukha Basadi",
    "by": "Tejeshmavinamar",
    "licence": "CC BY-SA 4.0",
@@ -627,6 +773,8 @@
   {
    "src": "./photos/christmas.webp",
    "small": "./photos/christmas-s.webp",
+   "w": 1600,
+   "h": 1200,
    "alt": "Christmas and kuswar",
    "by": "Kenneth John",
    "licence": "CC BY 3.0",
@@ -635,6 +783,8 @@
   {
    "src": "./photos/christmas-2.webp",
    "small": "./photos/christmas-2-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Christmas and kuswar",
    "by": "Kenneth John",
    "licence": "CC BY 3.0",
@@ -643,6 +793,8 @@
   {
    "src": "./photos/christmas-3.webp",
    "small": "./photos/christmas-3-s.webp",
+   "w": 1200,
+   "h": 675,
    "alt": "Christmas and kuswar",
    "by": "Josephdesouza",
    "licence": "CC BY-SA 4.0",
@@ -651,6 +803,8 @@
   {
    "src": "./photos/christmas-4.webp",
    "small": "./photos/christmas-4-s.webp",
+   "w": 1200,
+   "h": 719,
    "alt": "Christmas and kuswar",
    "by": "Vikram Rajashekar",
    "licence": "CC BY-SA 4.0",
@@ -659,6 +813,8 @@
   {
    "src": "./photos/christmas-5.webp",
    "small": "./photos/christmas-5-s.webp",
+   "w": 1200,
+   "h": 1200,
    "alt": "Christmas and kuswar",
    "by": "Sere bites",
    "licence": "CC BY-SA 4.0",
@@ -667,6 +823,8 @@
   {
    "src": "./photos/christmas-6.webp",
    "small": "./photos/christmas-6-s.webp",
+   "w": 979,
+   "h": 1300,
    "alt": "Christmas and kuswar",
    "by": "Navaneethpp",
    "licence": "CC BY-SA 4.0",
@@ -677,6 +835,8 @@
   {
    "src": "./photos/coin-museum.webp",
    "small": "./photos/coin-museum-s.webp",
+   "w": 1600,
+   "h": 1064,
    "alt": "Coin Museum",
    "by": "Mahaveer Indra",
    "licence": "CC BY-SA 4.0",
@@ -685,6 +845,8 @@
   {
    "src": "./photos/coin-museum-2.webp",
    "small": "./photos/coin-museum-2-s.webp",
+   "w": 644,
+   "h": 1300,
    "alt": "Coin Museum",
    "by": "Mahaveer Indra",
    "licence": "CC BY-SA 4.0",
@@ -693,6 +855,8 @@
   {
    "src": "./photos/coin-museum-3.webp",
    "small": "./photos/coin-museum-3-s.webp",
+   "w": 736,
+   "h": 1008,
    "alt": "Coin Museum",
    "by": "SpeakingArch",
    "licence": "CC BY-SA 4.0",
@@ -703,6 +867,8 @@
   {
    "src": "./photos/dakkebali.webp",
    "small": "./photos/dakkebali-s.webp",
+   "w": 1600,
+   "h": 1200,
    "alt": "Dakke Bali, Padubidri",
    "by": "Quantumquark (talk)",
    "licence": "CC BY 3.0",
@@ -711,6 +877,8 @@
   {
    "src": "./photos/dakkebali-2.webp",
    "small": "./photos/dakkebali-2-s.webp",
+   "w": 1200,
+   "h": 563,
    "alt": "Dakke Bali, Padubidri",
    "by": "Mr anchan",
    "licence": "CC BY-SA 4.0",
@@ -721,6 +889,8 @@
   {
    "src": "./photos/devadiga.webp",
    "small": "./photos/devadiga-s.webp",
+   "w": 1600,
+   "h": 1067,
    "alt": "Devadiga",
    "by": "Bharath chandra badavath",
    "licence": "CC BY-SA 4.0",
@@ -729,6 +899,8 @@
   {
    "src": "./photos/devadiga-2.webp",
    "small": "./photos/devadiga-2-s.webp",
+   "w": 1200,
+   "h": 803,
    "alt": "Devadiga",
    "by": "Paul Mannix",
    "licence": "CC BY 2.0",
@@ -739,6 +911,8 @@
   {
    "src": "./photos/dhare.webp",
    "small": "./photos/dhare-s.webp",
+   "w": 1600,
+   "h": 1542,
    "alt": "Dhare, the Tulu wedding",
    "by": "Sannidhishetty",
    "licence": "CC BY-SA 4.0",
@@ -747,6 +921,8 @@
   {
    "src": "./photos/dhare-2.webp",
    "small": "./photos/dhare-2-s.webp",
+   "w": 732,
+   "h": 1300,
    "alt": "Dhare, the Tulu wedding",
    "by": "Yakshitha",
    "licence": "CC BY-SA 4.0",
@@ -755,6 +931,8 @@
   {
    "src": "./photos/dhare-3.webp",
    "small": "./photos/dhare-3-s.webp",
+   "w": 1200,
+   "h": 676,
    "alt": "Dhare, the Tulu wedding",
    "by": "Roshani kulal",
    "licence": "CC BY-SA 4.0",
@@ -765,6 +943,8 @@
   {
    "src": "./photos/dharmasthala.webp",
    "small": "./photos/dharmasthala-s.webp",
+   "w": 1600,
+   "h": 1200,
    "alt": "Dharmasthala",
    "by": "Gpkp",
    "licence": "CC BY-SA 4.0",
@@ -773,6 +953,8 @@
   {
    "src": "./photos/dharmasthala-2.webp",
    "small": "./photos/dharmasthala-2-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Dharmasthala",
    "by": "Naveenbm at English Wikipedia",
    "licence": "CC BY-SA 3.0",
@@ -781,6 +963,8 @@
   {
    "src": "./photos/dharmasthala-3.webp",
    "small": "./photos/dharmasthala-3-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Dharmasthala",
    "by": "Vedamurthy J",
    "licence": "CC BY-SA 3.0",
@@ -789,6 +973,8 @@
   {
    "src": "./photos/dharmasthala-4.webp",
    "small": "./photos/dharmasthala-4-s.webp",
+   "w": 1200,
+   "h": 904,
    "alt": "Dharmasthala",
    "by": "Gpkp",
    "licence": "CC BY-SA 4.0",
@@ -797,6 +983,8 @@
   {
    "src": "./photos/dharmasthala-5.webp",
    "small": "./photos/dharmasthala-5-s.webp",
+   "w": 979,
+   "h": 1300,
    "alt": "Dharmasthala",
    "by": "Gpkp",
    "licence": "CC BY-SA 4.0",
@@ -807,6 +995,8 @@
   {
    "src": "./photos/duff.webp",
    "small": "./photos/duff-s.webp",
+   "w": 1600,
+   "h": 1067,
    "alt": "Duff and Kolkali",
    "by": "Irshad P",
    "licence": "CC BY-SA 4.0",
@@ -815,6 +1005,8 @@
   {
    "src": "./photos/duff-2.webp",
    "small": "./photos/duff-2-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Duff and Kolkali",
    "by": "Rudolph.A.furtado",
    "licence": "CC BY 4.0",
@@ -823,6 +1015,8 @@
   {
    "src": "./photos/duff-3.webp",
    "small": "./photos/duff-3-s.webp",
+   "w": 1200,
+   "h": 798,
    "alt": "Duff and Kolkali",
    "by": "Irshad P",
    "licence": "CC BY-SA 4.0",
@@ -831,6 +1025,8 @@
   {
    "src": "./photos/duff-4.webp",
    "small": "./photos/duff-4-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Duff and Kolkali",
    "by": "Subins2000",
    "licence": "CC0",
@@ -839,6 +1035,8 @@
   {
    "src": "./photos/duff-5.webp",
    "small": "./photos/duff-5-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Duff and Kolkali",
    "by": "Subin Siby",
    "licence": "CC BY-SA 4.0",
@@ -849,6 +1047,8 @@
   {
    "src": "./photos/durga-falls.webp",
    "small": "./photos/durga-falls-s.webp",
+   "w": 1600,
+   "h": 1067,
    "alt": "Durga Falls",
    "by": "Ks-iri",
    "licence": "CC BY-SA 4.0",
@@ -857,6 +1057,8 @@
   {
    "src": "./photos/durga-falls-2.webp",
    "small": "./photos/durga-falls-2-s.webp",
+   "w": 1200,
+   "h": 676,
    "alt": "Durga Falls",
    "by": "Dinesh Valke from Thane, India",
    "licence": "CC BY-SA 2.0",
@@ -865,6 +1067,8 @@
   {
    "src": "./photos/durga-falls-3.webp",
    "small": "./photos/durga-falls-3-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Durga Falls",
    "by": "Suriwiki13",
    "licence": "CC BY-SA 4.0",
@@ -875,6 +1079,8 @@
   {
    "src": "./photos/end-point.webp",
    "small": "./photos/end-point-s.webp",
+   "w": 1126,
+   "h": 750,
    "alt": "End Point, Manipal",
    "by": "SWE-Yaatrik",
    "licence": "CC BY-SA 4.0",
@@ -883,6 +1089,8 @@
   {
    "src": "./photos/end-point-2.webp",
    "small": "./photos/end-point-2-s.webp",
+   "w": 1200,
+   "h": 675,
    "alt": "End Point, Manipal",
    "by": "Microrao",
    "licence": "CC BY-SA 4.0",
@@ -891,6 +1099,8 @@
   {
    "src": "./photos/end-point-3.webp",
    "small": "./photos/end-point-3-s.webp",
+   "w": 1126,
+   "h": 750,
    "alt": "End Point, Manipal",
    "by": "by ISD, MAHE Manipal",
    "licence": "CC BY-SA 4.0",
@@ -899,6 +1109,8 @@
   {
    "src": "./photos/end-point-4.webp",
    "small": "./photos/end-point-4-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "End Point, Manipal",
    "by": "Suriwiki13",
    "licence": "CC BY-SA 4.0",
@@ -907,6 +1119,8 @@
   {
    "src": "./photos/end-point-5.webp",
    "small": "./photos/end-point-5-s.webp",
+   "w": 1200,
+   "h": 1200,
    "alt": "End Point, Manipal",
    "by": "SajjadF",
    "licence": "CC BY-SA 3.0",
@@ -917,6 +1131,8 @@
   {
    "src": "./photos/food-biryani.webp",
    "small": "./photos/food-biryani-s.webp",
+   "w": 1200,
+   "h": 1600,
    "alt": "Coastal biryani",
    "by": "Yakshitha",
    "licence": "CC BY-SA 4.0",
@@ -927,6 +1143,8 @@
   {
    "src": "./photos/food-buns.webp",
    "small": "./photos/food-buns-s.webp",
+   "w": 1600,
+   "h": 1202,
    "alt": "Mangalore buns",
    "by": "Sohom Datta",
    "licence": "CC0",
@@ -937,6 +1155,8 @@
   {
    "src": "./photos/food-coconut.webp",
    "small": "./photos/food-coconut-s.webp",
+   "w": 1600,
+   "h": 1067,
    "alt": "Tender coconut",
    "by": "Lianguanlun",
    "licence": "CC BY 4.0",
@@ -947,6 +1167,8 @@
   {
    "src": "./photos/food-coffee.webp",
    "small": "./photos/food-coffee-s.webp",
+   "w": 1200,
+   "h": 1600,
    "alt": "Filter coffee",
    "by": "Harikrishnan N",
    "licence": "CC BY-SA 4.0",
@@ -957,6 +1179,8 @@
   {
    "src": "./photos/food-dosa.webp",
    "small": "./photos/food-dosa-s.webp",
+   "w": 1600,
+   "h": 1200,
    "alt": "Masala dosa",
    "by": "Contrapunctus-1",
    "licence": "CC BY-SA 4.0",
@@ -967,6 +1191,8 @@
   {
    "src": "./photos/food-fishfry.webp",
    "small": "./photos/food-fishfry-s.webp",
+   "w": 1200,
+   "h": 1600,
    "alt": "Tawa fish fry",
    "by": "Yakshitha",
    "licence": "CC BY-SA 4.0",
@@ -977,6 +1203,8 @@
   {
    "src": "./photos/food-gadbad.webp",
    "small": "./photos/food-gadbad-s.webp",
+   "w": 845,
+   "h": 1600,
    "alt": "Gadbad",
    "by": "Yakshitha",
    "licence": "CC BY-SA 4.0",
@@ -987,6 +1215,8 @@
   {
    "src": "./photos/food-ghee.webp",
    "small": "./photos/food-ghee-s.webp",
+   "w": 1280,
+   "h": 719,
    "alt": "Kundapura chicken ghee roast",
    "by": "Hasna e",
    "licence": "CC BY-SA 4.0",
@@ -997,6 +1227,8 @@
   {
    "src": "./photos/food-golibaje.webp",
    "small": "./photos/food-golibaje-s.webp",
+   "w": 1600,
+   "h": 1200,
    "alt": "Goli baje",
    "by": "Rayabhari",
    "licence": "CC BY-SA 3.0",
@@ -1007,6 +1239,8 @@
   {
    "src": "./photos/food-holige.webp",
    "small": "./photos/food-holige-s.webp",
+   "w": 1600,
+   "h": 756,
    "alt": "Holige",
    "by": "Anantha Shayana",
    "licence": "CC BY-SA 4.0",
@@ -1017,6 +1251,8 @@
   {
    "src": "./photos/food-idli.webp",
    "small": "./photos/food-idli-s.webp",
+   "w": 1600,
+   "h": 1200,
    "alt": "Idli, vade and sambar",
    "by": "Saind147",
    "licence": "CC BY-SA 4.0",
@@ -1027,6 +1263,8 @@
   {
    "src": "./photos/food-jackchips.webp",
    "small": "./photos/food-jackchips-s.webp",
+   "w": 1580,
+   "h": 1600,
    "alt": "Jackfruit chips",
    "by": "Vis M",
    "licence": "CC BY-SA 4.0",
@@ -1037,6 +1275,8 @@
   {
    "src": "./photos/food-kokum.webp",
    "small": "./photos/food-kokum-s.webp",
+   "w": 960,
+   "h": 1280,
    "alt": "Punarpuli juice",
    "by": "Prajna Prabhu",
    "licence": "CC BY-SA 4.0",
@@ -1047,6 +1287,8 @@
   {
    "src": "./photos/food-kori.webp",
    "small": "./photos/food-kori-s.webp",
+   "w": 1600,
+   "h": 1200,
    "alt": "Kori rotti",
    "by": "Nishalns",
    "licence": "CC BY-SA 4.0",
@@ -1057,6 +1299,8 @@
   {
    "src": "./photos/food-marwai.webp",
    "small": "./photos/food-marwai-s.webp",
+   "w": 1200,
+   "h": 1599,
    "alt": "Marwai sukka",
    "by": "Cloud2225",
    "licence": "CC BY-SA 4.0",
@@ -1067,6 +1311,8 @@
   {
    "src": "./photos/food-neer.webp",
    "small": "./photos/food-neer-s.webp",
+   "w": 718,
+   "h": 1600,
    "alt": "Neer dosa",
    "by": "Yakshitha",
    "licence": "CC BY-SA 4.0",
@@ -1077,6 +1323,8 @@
   {
    "src": "./photos/food-pathrode.webp",
    "small": "./photos/food-pathrode-s.webp",
+   "w": 1200,
+   "h": 1600,
    "alt": "Pathrode",
    "by": "Divya Kudua",
    "licence": "CC BY 2.0",
@@ -1087,6 +1335,8 @@
   {
    "src": "./photos/food-temple.webp",
    "small": "./photos/food-temple-s.webp",
+   "w": 1600,
+   "h": 1200,
    "alt": "Temple meal",
    "by": "Melanie M",
    "licence": "CC BY 2.0",
@@ -1097,6 +1347,8 @@
   {
    "src": "./photos/food-thali.webp",
    "small": "./photos/food-thali-s.webp",
+   "w": 1600,
+   "h": 1200,
    "alt": "Fish thali",
    "by": "Kalesh",
    "licence": "CC BY-SA 4.0",
@@ -1107,6 +1359,8 @@
   {
    "src": "./photos/garodi.webp",
    "small": "./photos/garodi-s.webp",
+   "w": 1600,
+   "h": 1067,
    "alt": "Koti Chennaya and the garodi",
    "by": "BiRuva buNny",
    "licence": "CC BY-SA 4.0",
@@ -1115,6 +1369,8 @@
   {
    "src": "./photos/garodi-2.webp",
    "small": "./photos/garodi-2-s.webp",
+   "w": 1200,
+   "h": 800,
    "alt": "Koti Chennaya and the garodi",
    "by": "BiRuva buNny",
    "licence": "CC BY-SA 4.0",
@@ -1123,6 +1379,8 @@
   {
    "src": "./photos/garodi-3.webp",
    "small": "./photos/garodi-3-s.webp",
+   "w": 1200,
+   "h": 805,
    "alt": "Koti Chennaya and the garodi",
    "by": "BHARATHESHA ALASANDEMAJALU",
    "licence": "CC BY-SA 4.0",
@@ -1131,6 +1389,8 @@
   {
    "src": "./photos/garodi-4.webp",
    "small": "./photos/garodi-4-s.webp",
+   "w": 1200,
+   "h": 540,
    "alt": "Koti Chennaya and the garodi",
    "by": "Pavanaja",
    "licence": "CC BY-SA 4.0",
@@ -1139,6 +1399,8 @@
   {
    "src": "./photos/garodi-5.webp",
    "small": "./photos/garodi-5-s.webp",
+   "w": 817,
+   "h": 1300,
    "alt": "Koti Chennaya and the garodi",
    "by": "Athashree Poojary03",
    "licence": "CC BY-SA 4.0",
@@ -1149,6 +1411,8 @@
   {
    "src": "./photos/gavali.webp",
    "small": "./photos/gavali-s.webp",
+   "w": 1600,
+   "h": 1067,
    "alt": "Gavali rock engravings",
    "by": "Nijgoykar",
    "licence": "CC BY-SA 3.0",
@@ -1157,6 +1421,8 @@
   {
    "src": "./photos/gavali-2.webp",
    "small": "./photos/gavali-2-s.webp",
+   "w": 1200,
+   "h": 800,
    "alt": "Gavali rock engravings",
    "by": "Nijgoykar",
    "licence": "CC BY-SA 3.0",
@@ -1165,6 +1431,8 @@
   {
    "src": "./photos/gavali-3.webp",
    "small": "./photos/gavali-3-s.webp",
+   "w": 1200,
+   "h": 675,
    "alt": "Gavali rock engravings",
    "by": "Thombattu",
    "licence": "CC BY-SA 4.0",
@@ -1175,6 +1443,8 @@
   {
    "src": "./photos/gokarna.webp",
    "small": "./photos/gokarna-s.webp",
+   "w": 1600,
+   "h": 900,
    "alt": "Gokarna",
    "by": "Sourabh.biswas003",
    "licence": "CC BY-SA 4.0",
@@ -1183,6 +1453,8 @@
   {
    "src": "./photos/gokarna-2.webp",
    "small": "./photos/gokarna-2-s.webp",
+   "w": 731,
+   "h": 1300,
    "alt": "Gokarna",
    "by": "Sourabh.biswas003",
    "licence": "CC BY-SA 4.0",
@@ -1191,6 +1463,8 @@
   {
    "src": "./photos/gokarna-3.webp",
    "small": "./photos/gokarna-3-s.webp",
+   "w": 975,
+   "h": 1300,
    "alt": "Gokarna",
    "by": "Nvvchar",
    "licence": "CC BY-SA 3.0",
@@ -1199,6 +1473,8 @@
   {
    "src": "./photos/gokarna-4.webp",
    "small": "./photos/gokarna-4-s.webp",
+   "w": 1024,
+   "h": 768,
    "alt": "Gokarna",
    "by": "Deepak Patil",
    "licence": "CC BY-SA 3.0",
@@ -1207,6 +1483,8 @@
   {
    "src": "./photos/gokarna-5.webp",
    "small": "./photos/gokarna-5-s.webp",
+   "w": 975,
+   "h": 1300,
    "alt": "Gokarna",
    "by": "Nvvchar",
    "licence": "CC BY-SA 3.0",
@@ -1217,6 +1495,8 @@
   {
    "src": "./photos/gommateshwara.webp",
    "small": "./photos/gommateshwara-s.webp",
+   "w": 1600,
+   "h": 1200,
    "alt": "Gommateshwara, Karkala",
    "by": "Alende Devasia",
    "licence": "CC BY-SA 3.0",
@@ -1225,6 +1505,8 @@
   {
    "src": "./photos/gommateshwara-2.webp",
    "small": "./photos/gommateshwara-2-s.webp",
+   "w": 1200,
+   "h": 1600,
    "alt": "Gommateshwara, Karkala",
    "by": "Vaikoovery",
    "licence": "CC BY-SA 3.0",
@@ -1233,6 +1515,8 @@
   {
    "src": "./photos/gommateshwara-3.webp",
    "small": "./photos/gommateshwara-3-s.webp",
+   "w": 1200,
+   "h": 675,
    "alt": "Gommateshwara, Karkala",
    "by": "Thejeshgn",
    "licence": "CC BY-SA 4.0",
@@ -1241,6 +1525,8 @@
   {
    "src": "./photos/gommateshwara-4.webp",
    "small": "./photos/gommateshwara-4-s.webp",
+   "w": 1200,
+   "h": 896,
    "alt": "Gommateshwara, Karkala",
    "by": "Subhashish Panigrahi",
    "licence": "CC BY-SA 3.0",
@@ -1249,6 +1535,8 @@
   {
    "src": "./photos/gommateshwara-5.webp",
    "small": "./photos/gommateshwara-5-s.webp",
+   "w": 975,
+   "h": 1300,
    "alt": "Gommateshwara, Karkala",
    "by": "Orwinpinto890",
    "licence": "CC BY-SA 4.0",
@@ -1259,6 +1547,8 @@
   {
    "src": "./photos/guliga.webp",
    "small": "./photos/guliga-s.webp",
+   "w": 1600,
+   "h": 1200,
    "alt": "Guliga",
    "by": "Vishwanatha Badikana",
    "licence": "CC BY-SA 4.0",
@@ -1267,6 +1557,8 @@
   {
    "src": "./photos/guliga-2.webp",
    "small": "./photos/guliga-2-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Guliga",
    "by": "Vishwanatha Badikana",
    "licence": "CC BY-SA 4.0",
@@ -1275,6 +1567,8 @@
   {
    "src": "./photos/guliga-3.webp",
    "small": "./photos/guliga-3-s.webp",
+   "w": 1200,
+   "h": 1600,
    "alt": "Guliga",
    "by": "Yakshitha",
    "licence": "CC BY-SA 4.0",
@@ -1283,6 +1577,8 @@
   {
    "src": "./photos/guliga-4.webp",
    "small": "./photos/guliga-4-s.webp",
+   "w": 975,
+   "h": 1300,
    "alt": "Guliga",
    "by": "Yakshitha",
    "licence": "CC BY-SA 4.0",
@@ -1291,6 +1587,8 @@
   {
    "src": "./photos/guliga-5.webp",
    "small": "./photos/guliga-5-s.webp",
+   "w": 975,
+   "h": 1300,
    "alt": "Guliga",
    "by": "Yakshitha",
    "licence": "CC BY-SA 4.0",
@@ -1301,6 +1599,8 @@
   {
    "src": "./photos/hasta-shilpa.webp",
    "small": "./photos/hasta-shilpa-s.webp",
+   "w": 1600,
+   "h": 900,
    "alt": "Hasta Shilpa Heritage Village",
    "by": "Arun Katiyar from Bangalore, India",
    "licence": "CC BY-SA 2.0",
@@ -1309,6 +1609,8 @@
   {
    "src": "./photos/hasta-shilpa-2.webp",
    "small": "./photos/hasta-shilpa-2-s.webp",
+   "w": 1200,
+   "h": 554,
    "alt": "Hasta Shilpa Heritage Village",
    "by": "Vismaya U",
    "licence": "CC BY-SA 4.0",
@@ -1317,6 +1619,8 @@
   {
    "src": "./photos/hasta-shilpa-3.webp",
    "small": "./photos/hasta-shilpa-3-s.webp",
+   "w": 1200,
+   "h": 675,
    "alt": "Hasta Shilpa Heritage Village",
    "by": "Arun Katiyar from Bangalore, India",
    "licence": "CC BY-SA 2.0",
@@ -1327,6 +1631,8 @@
   {
    "src": "./photos/hebri-padmanabha.webp",
    "small": "./photos/hebri-padmanabha-s.webp",
+   "w": 1600,
+   "h": 901,
    "alt": "Ananthapadmanabha, Hebri",
    "by": "Dinesh Valke from Thane, India",
    "licence": "CC BY-SA 2.0",
@@ -1335,6 +1641,8 @@
   {
    "src": "./photos/hebri-padmanabha-2.webp",
    "small": "./photos/hebri-padmanabha-2-s.webp",
+   "w": 1200,
+   "h": 800,
    "alt": "Ananthapadmanabha, Hebri",
    "by": "Dinesh Valke from Thane, India",
    "licence": "CC BY-SA 2.0",
@@ -1345,48 +1653,130 @@
   {
    "src": "./photos/hero-1.webp",
    "small": "./photos/hero-1-s.webp",
+   "w": 2400,
+   "h": 1606,
    "alt": "Kaup lighthouse at dusk",
-   "by": "Vinay bhat",
-   "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Light_House_at_Kaup_Bech.jpg"
+   "by": "Arun Keerthi K. Barboza from Bangalore, India",
+   "licence": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kaup_beach_light_house_(2146232846).jpg"
   },
   {
    "src": "./photos/hero-2.webp",
    "small": "./photos/hero-2-s.webp",
-   "alt": "Brahma ratha at Udupi",
-   "by": "Paul Mannix",
-   "licence": "CC BY 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:The_Brahma_ratha_(chariot)_towering_above_the_crowd%2C_Udupi_Krishna_temple%2C_Karnataka%2C_India_(464064838).jpg"
+   "w": 2400,
+   "h": 1350,
+   "alt": "Temple chariots at Udupi",
+   "by": "Sridhar Rao",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Udupi_Krishna_Mutt_chariots.jpg"
   },
   {
    "src": "./photos/hero-3.webp",
    "small": "./photos/hero-3-s.webp",
-   "alt": "Kambala buffalo race",
-   "by": "Naveen Kumar Manne",
+   "w": 2400,
+   "h": 1600,
+   "alt": "A Kambala buffalo race",
+   "by": "Aila d snapshot",
    "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Kambala_panning.jpg"
+   "source": "https://commons.wikimedia.org/wiki/File:%E0%B2%95%E0%B2%82%E0%B2%AC%E0%B2%B3_%E0%B2%A8%E0%B2%82%E0%B2%A6%E0%B2%B3%E0%B2%BF%E0%B2%95%E0%B3%86.jpg"
   },
   {
    "src": "./photos/hero-4.webp",
    "small": "./photos/hero-4-s.webp",
-   "alt": "Varanga lake temple",
-   "by": "Chetankumar K R",
-   "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Kere_Basadi_-_Varanga.jpg"
+   "w": 2400,
+   "h": 1800,
+   "alt": "The lake temple at Varanga",
+   "by": "Aseemalways",
+   "licence": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Varanga_Lake_Jain_Temple_Varanga._Karnataka.jpg"
   },
   {
    "src": "./photos/hero-5.webp",
    "small": "./photos/hero-5-s.webp",
-   "alt": "Panjurli daiva",
-   "by": "Vaishakh Mijar",
+   "w": 2400,
+   "h": 1596,
+   "alt": "Yakshagana artists",
+   "by": "Vandana bhat kaustubha",
    "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Panjurli_daiva.jpg"
+   "source": "https://commons.wikimedia.org/wiki/File:Yakshagana_in_South_Canara,_Karnataka_(2022)_21.jpg"
+  },
+  {
+   "src": "./photos/hero-6.webp",
+   "small": "./photos/hero-6-s.webp",
+   "w": 2400,
+   "h": 1523,
+   "alt": "Sunset at Maravanthe beach",
+   "by": "Bharath Badakere",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Maravanthe_Beach.jpg"
+  },
+  {
+   "src": "./photos/hero-7.webp",
+   "small": "./photos/hero-7-s.webp",
+   "w": 2400,
+   "h": 1800,
+   "alt": "St Mary’s Islands",
+   "by": "Subhashish Panigrahi",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:St._Mary%27s_Islands,_Malpe_beach,_Karnataka_03.jpg"
+  },
+  {
+   "src": "./photos/hero-8.webp",
+   "small": "./photos/hero-8-s.webp",
+   "w": 2400,
+   "h": 1589,
+   "alt": "The sea road at Maravanthe",
+   "by": "Ashwin Kumar from Bangalore, India",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Maravanthe_Beach_(8321056203).jpg"
+  },
+  {
+   "src": "./photos/hero-9.webp",
+   "small": "./photos/hero-9-s.webp",
+   "w": 2400,
+   "h": 1350,
+   "alt": "Palms beside Malpe beach",
+   "by": "Sridhar Rao",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Beach_Malpe.jpg"
+  },
+  {
+   "src": "./photos/hero-10.webp",
+   "small": "./photos/hero-10-s.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "The holy pond of Krishna Matha",
+   "by": "Outlander07",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Udupi_Sri_krishna_matha_Temple_pond.jpg"
+  },
+  {
+   "src": "./photos/hero-11.webp",
+   "small": "./photos/hero-11-s.webp",
+   "w": 2400,
+   "h": 1600,
+   "alt": "A Yakshagana scene",
+   "by": "Shivaprasad Haluvalli",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:%E0%B2%A4%E0%B3%86%E0%B2%82%E0%B2%95%E0%B3%81%E0%B2%A4%E0%B2%BF%E0%B2%9F%E0%B3%8D%E0%B2%9F%E0%B3%81_%E0%B2%AF%E0%B2%95%E0%B3%8D%E0%B2%B7%E0%B2%97%E0%B2%BE%E0%B2%A8%E0%B2%A6_%E0%B2%AC%E0%B2%A3%E0%B3%8D%E0%B2%A3%E0%B2%A6_%E0%B2%B5%E0%B3%87%E0%B2%B7.jpg"
+  },
+  {
+   "src": "./photos/hero-12.webp",
+   "small": "./photos/hero-12-s.webp",
+   "w": 2400,
+   "h": 1600,
+   "alt": "Kambala buffaloes in the spray",
+   "by": "Naveen Kumar Manne",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kambala,_Kene_Halage.jpg"
   }
  ],
  "hiriyangadi": [
   {
    "src": "./photos/hiriyangadi.webp",
    "small": "./photos/hiriyangadi-s.webp",
+   "w": 1600,
+   "h": 720,
    "alt": "Neminatha Basadi, Hiriyangadi",
    "by": "Pavanaja",
    "licence": "CC BY-SA 4.0",
@@ -1395,6 +1785,8 @@
   {
    "src": "./photos/hiriyangadi-2.webp",
    "small": "./photos/hiriyangadi-2-s.webp",
+   "w": 1200,
+   "h": 867,
    "alt": "Neminatha Basadi, Hiriyangadi",
    "by": "Shravan Nayak k",
    "licence": "CC BY-SA 4.0",
@@ -1403,6 +1795,8 @@
   {
    "src": "./photos/hiriyangadi-3.webp",
    "small": "./photos/hiriyangadi-3-s.webp",
+   "w": 1200,
+   "h": 540,
    "alt": "Neminatha Basadi, Hiriyangadi",
    "by": "Pavanaja",
    "licence": "CC BY-SA 4.0",
@@ -1413,6 +1807,8 @@
   {
    "src": "./photos/horanadu.webp",
    "small": "./photos/horanadu-s.webp",
+   "w": 1600,
+   "h": 1067,
    "alt": "Horanadu",
    "by": "Hari K Patibanda",
    "licence": "CC BY 2.0",
@@ -1421,6 +1817,8 @@
   {
    "src": "./photos/horanadu-2.webp",
    "small": "./photos/horanadu-2-s.webp",
+   "w": 975,
+   "h": 1300,
    "alt": "Horanadu",
    "by": "Chaitra. B. H.",
    "licence": "CC BY-SA 4.0",
@@ -1429,6 +1827,8 @@
   {
    "src": "./photos/horanadu-3.webp",
    "small": "./photos/horanadu-3-s.webp",
+   "w": 1200,
+   "h": 800,
    "alt": "Horanadu",
    "by": "Hari K Patibanda",
    "licence": "CC BY 2.0",
@@ -1439,6 +1839,8 @@
   {
    "src": "./photos/hulivesha.webp",
    "small": "./photos/hulivesha-s.webp",
+   "w": 1600,
+   "h": 1067,
    "alt": "Hulivesha, the tiger dance",
    "by": "Ashay vb",
    "licence": "CC BY-SA 4.0",
@@ -1447,6 +1849,8 @@
   {
    "src": "./photos/hulivesha-2.webp",
    "small": "./photos/hulivesha-2-s.webp",
+   "w": 1200,
+   "h": 800,
    "alt": "Hulivesha, the tiger dance",
    "by": "Ashay vb",
    "licence": "CC BY-SA 4.0",
@@ -1455,6 +1859,8 @@
   {
    "src": "./photos/hulivesha-3.webp",
    "small": "./photos/hulivesha-3-s.webp",
+   "w": 1200,
+   "h": 800,
    "alt": "Hulivesha, the tiger dance",
    "by": "Ashay vb",
    "licence": "CC BY-SA 4.0",
@@ -1463,6 +1869,8 @@
   {
    "src": "./photos/hulivesha-4.webp",
    "small": "./photos/hulivesha-4-s.webp",
+   "w": 867,
+   "h": 1300,
    "alt": "Hulivesha, the tiger dance",
    "by": "Sangeetha N shet",
    "licence": "CC BY-SA 4.0",
@@ -1471,6 +1879,8 @@
   {
    "src": "./photos/hulivesha-5.webp",
    "small": "./photos/hulivesha-5-s.webp",
+   "w": 1200,
+   "h": 674,
    "alt": "Hulivesha, the tiger dance",
    "by": "Krishnaprashanthav",
    "licence": "CC BY-SA 4.0",
@@ -1481,6 +1891,8 @@
   {
    "src": "./photos/jain-coast.webp",
    "small": "./photos/jain-coast-s.webp",
+   "w": 1600,
+   "h": 1200,
    "alt": "Jain rulers and families",
    "by": "Darshan Shetty12",
    "licence": "CC BY-SA 4.0",
@@ -1489,6 +1901,8 @@
   {
    "src": "./photos/jain-coast-2.webp",
    "small": "./photos/jain-coast-2-s.webp",
+   "w": 975,
+   "h": 1300,
    "alt": "Jain rulers and families",
    "by": "Darshan Shetty12",
    "licence": "CC BY-SA 4.0",
@@ -1497,6 +1911,8 @@
   {
    "src": "./photos/jain-coast-3.webp",
    "small": "./photos/jain-coast-3-s.webp",
+   "w": 979,
+   "h": 1300,
    "alt": "Jain rulers and families",
    "by": "आर्या जोशी",
    "licence": "CC BY-SA 4.0",
@@ -1505,6 +1921,8 @@
   {
    "src": "./photos/jain-coast-4.webp",
    "small": "./photos/jain-coast-4-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Jain rulers and families",
    "by": "Vaikoovery",
    "licence": "CC BY 3.0",
@@ -1513,8 +1931,20 @@
  ],
  "jog": [
   {
+   "src": "./photos/jog-9.webp",
+   "small": "./photos/jog-9-s.webp",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Jog Falls",
+   "by": "Blazing Fiery",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Jog_Falls_-_September_2024_20.jpg"
+  },
+  {
    "src": "./photos/jog.webp",
    "small": "./photos/jog-s.webp",
+   "w": 1200,
+   "h": 1231,
    "alt": "Jog Falls",
    "by": "Nikhilb239",
    "licence": "CC BY 3.0",
@@ -1523,6 +1953,8 @@
   {
    "src": "./photos/jog-2.webp",
    "small": "./photos/jog-2-s.webp",
+   "w": 1200,
+   "h": 443,
    "alt": "Jog Falls",
    "by": "Prasanaik (talk)",
    "licence": "CC BY-SA 3.0",
@@ -1531,6 +1963,8 @@
   {
    "src": "./photos/jog-3.webp",
    "small": "./photos/jog-3-s.webp",
+   "w": 975,
+   "h": 1300,
    "alt": "Jog Falls",
    "by": "Prajwalgowda.24",
    "licence": "CC BY-SA 4.0",
@@ -1539,6 +1973,8 @@
   {
    "src": "./photos/jog-4.webp",
    "small": "./photos/jog-4-s.webp",
+   "w": 867,
+   "h": 1300,
    "alt": "Jog Falls",
    "by": "Blazing Fiery",
    "licence": "CC0",
@@ -1547,6 +1983,8 @@
   {
    "src": "./photos/jog-5.webp",
    "small": "./photos/jog-5-s.webp",
+   "w": 867,
+   "h": 1300,
    "alt": "Jog Falls",
    "by": "Blazing Fiery",
    "licence": "CC0",
@@ -1557,6 +1995,8 @@
   {
    "src": "./photos/kaipunjalu.webp",
    "small": "./photos/kaipunjalu-s.webp",
+   "w": 1600,
+   "h": 1195,
    "alt": "Kaipunjalu Dargah, Kapu",
    "by": "Subhashish Panigrahi",
    "licence": "CC BY-SA 3.0",
@@ -1565,6 +2005,8 @@
   {
    "src": "./photos/kaipunjalu-2.webp",
    "small": "./photos/kaipunjalu-2-s.webp",
+   "w": 975,
+   "h": 1300,
    "alt": "Kaipunjalu Dargah, Kapu",
    "by": "Rakshitha b kulal",
    "licence": "CC0",
@@ -1573,6 +2015,8 @@
   {
    "src": "./photos/kaipunjalu-3.webp",
    "small": "./photos/kaipunjalu-3-s.webp",
+   "w": 1200,
+   "h": 896,
    "alt": "Kaipunjalu Dargah, Kapu",
    "by": "Subhashish Panigrahi",
    "licence": "CC BY-SA 3.0",
@@ -1581,6 +2025,8 @@
   {
    "src": "./photos/kaipunjalu-4.webp",
    "small": "./photos/kaipunjalu-4-s.webp",
+   "w": 1200,
+   "h": 896,
    "alt": "Kaipunjalu Dargah, Kapu",
    "by": "Subhashish Panigrahi",
    "licence": "CC BY-SA 3.0",
@@ -1591,6 +2037,8 @@
   {
    "src": "./photos/kairampani.webp",
    "small": "./photos/kairampani-s.webp",
+   "w": 1600,
+   "h": 1200,
    "alt": "Kairampani fishing",
    "by": "Amdadphoto",
    "licence": "CC BY-SA 4.0",
@@ -1599,6 +2047,8 @@
   {
    "src": "./photos/kairampani-2.webp",
    "small": "./photos/kairampani-2-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Kairampani fishing",
    "by": "Amdadphoto",
    "licence": "CC BY-SA 4.0",
@@ -1609,6 +2059,8 @@
   {
    "src": "./photos/kamalashile.webp",
    "small": "./photos/kamalashile-s.webp",
+   "w": 1233,
+   "h": 1600,
    "alt": "Kamalashile Brahmi Durgaparameshwari",
    "by": "Chaithra C Nayak",
    "licence": "CC BY-SA 4.0",
@@ -1617,6 +2069,8 @@
   {
    "src": "./photos/kamalashile-2.webp",
    "small": "./photos/kamalashile-2-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Kamalashile Brahmi Durgaparameshwari",
    "by": "Chaithra C Nayak",
    "licence": "CC BY-SA 4.0",
@@ -1625,6 +2079,8 @@
   {
    "src": "./photos/kamalashile-3.webp",
    "small": "./photos/kamalashile-3-s.webp",
+   "w": 1200,
+   "h": 904,
    "alt": "Kamalashile Brahmi Durgaparameshwari",
    "by": "Chaithra C Nayak",
    "licence": "CC BY-SA 4.0",
@@ -1635,6 +2091,8 @@
   {
    "src": "./photos/kambala.webp",
    "small": "./photos/kambala-s.webp",
+   "w": 1600,
+   "h": 995,
    "alt": "Kambala",
    "by": "Anoop Kumar",
    "licence": "CC BY 2.0",
@@ -1643,6 +2101,8 @@
   {
    "src": "./photos/kambala-2.webp",
    "small": "./photos/kambala-2-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Kambala",
    "by": "Sajith mv parappally",
    "licence": "CC BY-SA 4.0",
@@ -1651,6 +2111,8 @@
   {
    "src": "./photos/kambala-3.webp",
    "small": "./photos/kambala-3-s.webp",
+   "w": 1200,
+   "h": 799,
    "alt": "Kambala",
    "by": "SamrudhKottary",
    "licence": "CC BY-SA 4.0",
@@ -1659,6 +2121,8 @@
   {
    "src": "./photos/kambala-4.webp",
    "small": "./photos/kambala-4-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Kambala",
    "by": "Rayabhari",
    "licence": "CC BY-SA 3.0",
@@ -1669,6 +2133,8 @@
   {
    "src": "./photos/kangilu.webp",
    "small": "./photos/kangilu-s.webp",
+   "w": 1600,
+   "h": 1200,
    "alt": "Kangilu of the Mundala community",
    "by": "Yakshitha",
    "licence": "CC BY-SA 4.0",
@@ -1677,6 +2143,8 @@
   {
    "src": "./photos/kangilu-2.webp",
    "small": "./photos/kangilu-2-s.webp",
+   "w": 1200,
+   "h": 801,
    "alt": "Kangilu of the Mundala community",
    "by": "Lokesha kunchadka",
    "licence": "CC BY-SA 4.0",
@@ -1687,6 +2155,8 @@
   {
    "src": "./photos/karkala-venkataramana.webp",
    "small": "./photos/karkala-venkataramana-s.webp",
+   "w": 1552,
+   "h": 1600,
    "alt": "Venkataramana Temple, Karkala",
    "by": "Vikramkkl",
    "licence": "Public domain",
@@ -1695,6 +2165,8 @@
   {
    "src": "./photos/karkala-venkataramana-2.webp",
    "small": "./photos/karkala-venkataramana-2-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Venkataramana Temple, Karkala",
    "by": "Dvellakat",
    "licence": "CC BY-SA 4.0",
@@ -1703,6 +2175,8 @@
   {
    "src": "./photos/karkala-venkataramana-3.webp",
    "small": "./photos/karkala-venkataramana-3-s.webp",
+   "w": 975,
+   "h": 1300,
    "alt": "Venkataramana Temple, Karkala",
    "by": "Dvellakat",
    "licence": "CC BY-SA 4.0",
@@ -1711,6 +2185,8 @@
   {
    "src": "./photos/karkala-venkataramana-4.webp",
    "small": "./photos/karkala-venkataramana-4-s.webp",
+   "w": 975,
+   "h": 1300,
    "alt": "Venkataramana Temple, Karkala",
    "by": "Dvellakat",
    "licence": "CC BY-SA 4.0",
@@ -1721,6 +2197,8 @@
   {
    "src": "./photos/kateel.webp",
    "small": "./photos/kateel-s.webp",
+   "w": 1200,
+   "h": 1600,
    "alt": "Kateel Durgaparameshwari",
    "by": "A.Murali",
    "licence": "CC0",
@@ -1729,6 +2207,8 @@
   {
    "src": "./photos/kateel-2.webp",
    "small": "./photos/kateel-2-s.webp",
+   "w": 975,
+   "h": 1300,
    "alt": "Kateel Durgaparameshwari",
    "by": "A.Murali",
    "licence": "CC0",
@@ -1737,6 +2217,8 @@
   {
    "src": "./photos/kateel-3.webp",
    "small": "./photos/kateel-3-s.webp",
+   "w": 975,
+   "h": 1300,
    "alt": "Kateel Durgaparameshwari",
    "by": "A.Murali",
    "licence": "CC0",
@@ -1747,6 +2229,8 @@
   {
    "src": "./photos/kaup-lighthouse.webp",
    "small": "./photos/kaup-lighthouse-s.webp",
+   "w": 1280,
+   "h": 956,
    "alt": "Kaup Beach and Lighthouse",
    "by": "Subhashish Panigrahi",
    "licence": "CC BY-SA 3.0",
@@ -1755,6 +2239,8 @@
   {
    "src": "./photos/kaup-lighthouse-2.webp",
    "small": "./photos/kaup-lighthouse-2-s.webp",
+   "w": 1200,
+   "h": 747,
    "alt": "Kaup Beach and Lighthouse",
    "by": "Arun Keerthi K. Barboza from Bangalore, India",
    "licence": "CC BY 2.0",
@@ -1763,6 +2249,8 @@
   {
    "src": "./photos/kaup-lighthouse-3.webp",
    "small": "./photos/kaup-lighthouse-3-s.webp",
+   "w": 1200,
+   "h": 899,
    "alt": "Kaup Beach and Lighthouse",
    "by": "KshitizBathwal / Skyscape Photography",
    "licence": "CC BY-SA 4.0",
@@ -1773,6 +2261,8 @@
   {
    "src": "./photos/kaup-marigudi.webp",
    "small": "./photos/kaup-marigudi-s.webp",
+   "w": 1600,
+   "h": 1205,
    "alt": "Kaup Marigudi Temples",
    "by": "AlvaKedak",
    "licence": "CC BY 4.0",
@@ -1781,6 +2271,8 @@
   {
    "src": "./photos/kaup-marigudi-2.webp",
    "small": "./photos/kaup-marigudi-2-s.webp",
+   "w": 980,
+   "h": 1280,
    "alt": "Kaup Marigudi Temples",
    "by": "AmanAgrahari01",
    "licence": "CC BY-SA 4.0",
@@ -1791,6 +2283,8 @@
   {
    "src": "./photos/keddasa.webp",
    "small": "./photos/keddasa-s.webp",
+   "w": 1600,
+   "h": 1068,
    "alt": "Keddasa",
    "by": "BHARATHESHA ALASANDEMAJALU",
    "licence": "CC BY-SA 4.0",
@@ -1799,6 +2293,8 @@
   {
    "src": "./photos/keddasa-2.webp",
    "small": "./photos/keddasa-2-s.webp",
+   "w": 1200,
+   "h": 801,
    "alt": "Keddasa",
    "by": "BHARATHESHA ALASANDEMAJALU",
    "licence": "CC BY-SA 4.0",
@@ -1807,6 +2303,8 @@
   {
    "src": "./photos/keddasa-3.webp",
    "small": "./photos/keddasa-3-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Keddasa",
    "by": "Yakshitha",
    "licence": "CC BY-SA 4.0",
@@ -1815,6 +2313,8 @@
   {
    "src": "./photos/keddasa-4.webp",
    "small": "./photos/keddasa-4-s.webp",
+   "w": 1200,
+   "h": 795,
    "alt": "Keddasa",
    "by": "Sanjeev ng",
    "licence": "CC BY-SA 4.0",
@@ -1825,6 +2325,8 @@
   {
    "src": "./photos/kesaru.webp",
    "small": "./photos/kesaru-s.webp",
+   "w": 1600,
+   "h": 1200,
    "alt": "Kesaru Gadde games",
    "by": "Rudolph.A.furtado",
    "licence": "Public domain",
@@ -1833,6 +2335,8 @@
   {
    "src": "./photos/kesaru-2.webp",
    "small": "./photos/kesaru-2-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Kesaru Gadde games",
    "by": "Yakshitha",
    "licence": "CC BY-SA 4.0",
@@ -1841,6 +2345,8 @@
   {
    "src": "./photos/kesaru-3.webp",
    "small": "./photos/kesaru-3-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Kesaru Gadde games",
    "by": "Yakshitha",
    "licence": "CC BY-SA 4.0",
@@ -1849,8 +2355,20 @@
  ],
  "kodachadri": [
   {
+   "src": "./photos/kodachadri-9.webp",
+   "small": "./photos/kodachadri-9-s.webp",
+   "w": 1600,
+   "h": 900,
+   "alt": "Kodachadri",
+   "by": "solarisgirl",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kodachadri!_(49006184447).jpg"
+  },
+  {
    "src": "./photos/kodachadri.webp",
    "small": "./photos/kodachadri-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Kodachadri",
    "by": "Akshaya govindasamy",
    "licence": "CC BY-SA 4.0",
@@ -1859,6 +2377,8 @@
   {
    "src": "./photos/kodachadri-2.webp",
    "small": "./photos/kodachadri-2-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Kodachadri",
    "by": "Chetan Annaji Gowda",
    "licence": "CC BY-SA 4.0",
@@ -1867,6 +2387,8 @@
   {
    "src": "./photos/kodachadri-3.webp",
    "small": "./photos/kodachadri-3-s.webp",
+   "w": 1200,
+   "h": 677,
    "alt": "Kodachadri",
    "by": "Shajinss",
    "licence": "CC BY-SA 3.0",
@@ -1875,6 +2397,8 @@
   {
    "src": "./photos/kodachadri-4.webp",
    "small": "./photos/kodachadri-4-s.webp",
+   "w": 733,
+   "h": 1300,
    "alt": "Kodachadri",
    "by": "Shajinss",
    "licence": "CC BY-SA 3.0",
@@ -1883,6 +2407,8 @@
   {
    "src": "./photos/kodachadri-5.webp",
    "small": "./photos/kodachadri-5-s.webp",
+   "w": 960,
+   "h": 1280,
    "alt": "Kodachadri",
    "by": "George Muttathil Pulikurumba",
    "licence": "CC BY-SA 4.0",
@@ -1891,6 +2417,8 @@
   {
    "src": "./photos/kodachadri-6.webp",
    "small": "./photos/kodachadri-6-s.webp",
+   "w": 1200,
+   "h": 803,
    "alt": "Kodachadri",
    "by": "Mridulcp",
    "licence": "CC BY-SA 3.0",
@@ -1899,6 +2427,8 @@
   {
    "src": "./photos/kodachadri-7.webp",
    "small": "./photos/kodachadri-7-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Kodachadri",
    "by": "Rayabhari",
    "licence": "CC BY-SA 3.0",
@@ -1909,6 +2439,8 @@
   {
    "src": "./photos/kodi-beach.webp",
    "small": "./photos/kodi-beach-s.webp",
+   "w": 1024,
+   "h": 768,
    "alt": "Kodi Beach, Kundapura",
    "by": "Raghavendra Nayak Muddur",
    "licence": "CC BY 3.0",
@@ -1917,6 +2449,8 @@
   {
    "src": "./photos/kodi-beach-2.webp",
    "small": "./photos/kodi-beach-2-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Kodi Beach, Kundapura",
    "by": "Nithin kusumakara shetty",
    "licence": "CC BY-SA 4.0",
@@ -1925,6 +2459,8 @@
   {
    "src": "./photos/kodi-beach-3.webp",
    "small": "./photos/kodi-beach-3-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Kodi Beach, Kundapura",
    "by": "Raghavendra Nayak Muddur",
    "licence": "CC BY 3.0",
@@ -1935,6 +2471,8 @@
   {
    "src": "./photos/kodi-bengre.webp",
    "small": "./photos/kodi-bengre-s.webp",
+   "w": 1600,
+   "h": 1200,
    "alt": "Kodi Bengre",
    "by": "Mytonse",
    "licence": "CC BY-SA 3.0",
@@ -1943,6 +2481,8 @@
   {
    "src": "./photos/kodi-bengre-2.webp",
    "small": "./photos/kodi-bengre-2-s.webp",
+   "w": 1200,
+   "h": 675,
    "alt": "Kodi Bengre",
    "by": "Dhruv Agarwal",
    "licence": "CC BY-SA 4.0",
@@ -1951,6 +2491,8 @@
   {
    "src": "./photos/kodi-bengre-3.webp",
    "small": "./photos/kodi-bengre-3-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Kodi Bengre",
    "by": "Prajna gopal",
    "licence": "CC BY-SA 4.0",
@@ -1961,6 +2503,8 @@
   {
    "src": "./photos/kola-artists.webp",
    "small": "./photos/kola-artists-s.webp",
+   "w": 1200,
+   "h": 1600,
    "alt": "The daiva’s voice: Nalike, Pambada, Parava and Panara",
    "by": "Vishwanatha Badikana",
    "licence": "CC BY-SA 4.0",
@@ -1969,6 +2513,8 @@
   {
    "src": "./photos/kola-artists-2.webp",
    "small": "./photos/kola-artists-2-s.webp",
+   "w": 1200,
+   "h": 800,
    "alt": "The daiva’s voice: Nalike, Pambada, Parava and Panara",
    "by": "BHARATHESHA ALASANDEMAJALU",
    "licence": "CC BY-SA 4.0",
@@ -1977,6 +2523,8 @@
   {
    "src": "./photos/kola-artists-3.webp",
    "small": "./photos/kola-artists-3-s.webp",
+   "w": 1200,
+   "h": 800,
    "alt": "The daiva’s voice: Nalike, Pambada, Parava and Panara",
    "by": "Krishnamoorthy Sudhakar",
    "licence": "CC BY-SA 4.0",
@@ -1985,6 +2533,8 @@
   {
    "src": "./photos/kola-artists-4.webp",
    "small": "./photos/kola-artists-4-s.webp",
+   "w": 979,
+   "h": 1300,
    "alt": "The daiva’s voice: Nalike, Pambada, Parava and Panara",
    "by": "आर्या जोशी",
    "licence": "CC BY-SA 4.0",
@@ -1993,6 +2543,8 @@
   {
    "src": "./photos/kola-artists-5.webp",
    "small": "./photos/kola-artists-5-s.webp",
+   "w": 1200,
+   "h": 799,
    "alt": "The daiva’s voice: Nalike, Pambada, Parava and Panara",
    "by": "Sribiogem5984",
    "licence": "CC BY-SA 4.0",
@@ -2003,6 +2555,8 @@
   {
    "src": "./photos/kollur.webp",
    "small": "./photos/kollur-s.webp",
+   "w": 1600,
+   "h": 739,
    "alt": "Kollur Mookambika",
    "by": "Starstuffseyyon",
    "licence": "CC BY-SA 4.0",
@@ -2011,6 +2565,8 @@
   {
    "src": "./photos/kollur-2.webp",
    "small": "./photos/kollur-2-s.webp",
+   "w": 1200,
+   "h": 350,
    "alt": "Kollur Mookambika",
    "by": "Premkudva",
    "licence": "CC BY-SA 3.0",
@@ -2019,6 +2575,8 @@
   {
    "src": "./photos/kollur-3.webp",
    "small": "./photos/kollur-3-s.webp",
+   "w": 1200,
+   "h": 554,
    "alt": "Kollur Mookambika",
    "by": "Starstuffseyyon",
    "licence": "CC BY-SA 4.0",
@@ -2027,6 +2585,8 @@
   {
    "src": "./photos/kollur-4.webp",
    "small": "./photos/kollur-4-s.webp",
+   "w": 975,
+   "h": 1300,
    "alt": "Kollur Mookambika",
    "by": "A.Murali",
    "licence": "CC0",
@@ -2035,6 +2595,8 @@
   {
    "src": "./photos/kollur-5.webp",
    "small": "./photos/kollur-5-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Kollur Mookambika",
    "by": "GaneshSB",
    "licence": "CC BY-SA 3.0",
@@ -2045,6 +2607,8 @@
   {
    "src": "./photos/konkani.webp",
    "small": "./photos/konkani-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Konkani families",
    "by": "Ajithpshenoyp",
    "licence": "CC BY-SA 4.0",
@@ -2053,6 +2617,8 @@
   {
    "src": "./photos/konkani-2.webp",
    "small": "./photos/konkani-2-s.webp",
+   "w": 1200,
+   "h": 605,
    "alt": "Konkani families",
    "by": "Rohan Pinto",
    "licence": "CC BY-SA 4.0",
@@ -2061,6 +2627,8 @@
   {
    "src": "./photos/konkani-3.webp",
    "small": "./photos/konkani-3-s.webp",
+   "w": 1200,
+   "h": 1242,
    "alt": "Konkani families",
    "by": "Rohan Pinto",
    "licence": "CC BY-SA 4.0",
@@ -2069,6 +2637,8 @@
   {
    "src": "./photos/konkani-4.webp",
    "small": "./photos/konkani-4-s.webp",
+   "w": 975,
+   "h": 1300,
    "alt": "Konkani families",
    "by": "Dvellakat",
    "licence": "CC BY-SA 4.0",
@@ -2077,6 +2647,8 @@
   {
    "src": "./photos/konkani-5.webp",
    "small": "./photos/konkani-5-s.webp",
+   "w": 1200,
+   "h": 674,
    "alt": "Konkani families",
    "by": "Vaikoovery",
    "licence": "CC BY 3.0",
@@ -2087,6 +2659,8 @@
   {
    "src": "./photos/koosalli.webp",
    "small": "./photos/koosalli-s.webp",
+   "w": 1600,
+   "h": 1200,
    "alt": "Koosalli Falls",
    "by": "Avinash shettigar",
    "licence": "CC BY-SA 4.0",
@@ -2095,6 +2669,8 @@
   {
    "src": "./photos/koosalli-2.webp",
    "small": "./photos/koosalli-2-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Koosalli Falls",
    "by": "Avinash shettigar",
    "licence": "CC BY-SA 4.0",
@@ -2103,6 +2679,8 @@
   {
    "src": "./photos/koosalli-3.webp",
    "small": "./photos/koosalli-3-s.webp",
+   "w": 1200,
+   "h": 675,
    "alt": "Koosalli Falls",
    "by": "Thombattu",
    "licence": "CC BY-SA 4.0",
@@ -2113,6 +2691,8 @@
   {
    "src": "./photos/koraga.webp",
    "small": "./photos/koraga-s.webp",
+   "w": 856,
+   "h": 1600,
    "alt": "The Koraga people",
    "by": "Soorya Hebbar",
    "licence": "CC BY-SA 4.0",
@@ -2121,6 +2701,8 @@
   {
    "src": "./photos/koraga-2.webp",
    "small": "./photos/koraga-2-s.webp",
+   "w": 975,
+   "h": 1300,
    "alt": "The Koraga people",
    "by": "Lokesha kunchadka",
    "licence": "CC BY-SA 4.0",
@@ -2129,6 +2711,8 @@
   {
    "src": "./photos/koraga-3.webp",
    "small": "./photos/koraga-3-s.webp",
+   "w": 863,
+   "h": 1300,
    "alt": "The Koraga people",
    "by": "Lokesha kunchadka",
    "licence": "CC BY-SA 4.0",
@@ -2139,6 +2723,8 @@
   {
    "src": "./photos/kota.webp",
    "small": "./photos/kota-s.webp",
+   "w": 1200,
+   "h": 1600,
    "alt": "Kota Brahmins",
    "by": "Prof tpms",
    "licence": "CC BY-SA 4.0",
@@ -2147,6 +2733,8 @@
   {
    "src": "./photos/kota-2.webp",
    "small": "./photos/kota-2-s.webp",
+   "w": 975,
+   "h": 1300,
    "alt": "Kota Brahmins",
    "by": "Prakrathi shettigar",
    "licence": "CC BY-SA 4.0",
@@ -2155,6 +2743,8 @@
   {
    "src": "./photos/kota-3.webp",
    "small": "./photos/kota-3-s.webp",
+   "w": 975,
+   "h": 1300,
    "alt": "Kota Brahmins",
    "by": "Prakrathi shettigar",
    "licence": "CC BY-SA 4.0",
@@ -2165,6 +2755,8 @@
   {
    "src": "./photos/koteshwara.webp",
    "small": "./photos/koteshwara-s.webp",
+   "w": 1200,
+   "h": 1600,
    "alt": "Kotilingeshwara, Koteshwara",
    "by": "Ashwini Devadigha",
    "licence": "CC BY-SA 4.0",
@@ -2173,6 +2765,8 @@
   {
    "src": "./photos/koteshwara-2.webp",
    "small": "./photos/koteshwara-2-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Kotilingeshwara, Koteshwara",
    "by": "Ashwini Devadigha",
    "licence": "CC BY-SA 4.0",
@@ -2181,6 +2775,8 @@
   {
    "src": "./photos/koteshwara-3.webp",
    "small": "./photos/koteshwara-3-s.webp",
+   "w": 1200,
+   "h": 1115,
    "alt": "Kotilingeshwara, Koteshwara",
    "by": "Ashwini Devadigha",
    "licence": "CC BY-SA 4.0",
@@ -2189,6 +2785,8 @@
   {
    "src": "./photos/koteshwara-4.webp",
    "small": "./photos/koteshwara-4-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Kotilingeshwara, Koteshwara",
    "by": "Ashwini Devadigha",
    "licence": "CC BY-SA 4.0",
@@ -2197,6 +2795,8 @@
   {
    "src": "./photos/koteshwara-5.webp",
    "small": "./photos/koteshwara-5-s.webp",
+   "w": 971,
+   "h": 1300,
    "alt": "Kotilingeshwara, Koteshwara",
    "by": "Nischitha H S",
    "licence": "CC BY-SA 4.0",
@@ -2207,6 +2807,8 @@
   {
    "src": "./photos/koti-chennaya.webp",
    "small": "./photos/koti-chennaya-s.webp",
+   "w": 1600,
+   "h": 1200,
    "alt": "Koti Chennaya Theme Park",
    "by": "Ananya Rao Katpadi",
    "licence": "CC BY-SA 4.0",
@@ -2215,6 +2817,8 @@
   {
    "src": "./photos/koti-chennaya-2.webp",
    "small": "./photos/koti-chennaya-2-s.webp",
+   "w": 1200,
+   "h": 540,
    "alt": "Koti Chennaya Theme Park",
    "by": "Pavanaja",
    "licence": "CC BY-SA 4.0",
@@ -2223,6 +2827,8 @@
   {
    "src": "./photos/koti-chennaya-3.webp",
    "small": "./photos/koti-chennaya-3-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Koti Chennaya Theme Park",
    "by": "Rakshitha b kulal",
    "licence": "CC0",
@@ -2231,6 +2837,8 @@
   {
    "src": "./photos/koti-chennaya-4.webp",
    "small": "./photos/koti-chennaya-4-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Koti Chennaya Theme Park",
    "by": "Rakshitha b kulal",
    "licence": "CC0",
@@ -2239,6 +2847,8 @@
   {
    "src": "./photos/koti-chennaya-5.webp",
    "small": "./photos/koti-chennaya-5-s.webp",
+   "w": 600,
+   "h": 1300,
    "alt": "Koti Chennaya Theme Park",
    "by": "Vismaya U",
    "licence": "CC BY-SA 4.0",
@@ -2249,6 +2859,8 @@
   {
    "src": "./photos/krishna-matha-2.webp",
    "small": "./photos/krishna-matha-2-s.webp",
+   "w": 1600,
+   "h": 903,
    "alt": "Sri Krishna Matha",
    "by": "Shajinss",
    "licence": "CC BY-SA 3.0",
@@ -2257,6 +2869,8 @@
   {
    "src": "./photos/krishna-matha.webp",
    "small": "./photos/krishna-matha-s.webp",
+   "w": 1200,
+   "h": 675,
    "alt": "Sri Krishna Matha",
    "by": "Outlander07",
    "licence": "CC BY-SA 4.0",
@@ -2265,6 +2879,8 @@
   {
    "src": "./photos/krishna-matha-3.webp",
    "small": "./photos/krishna-matha-3-s.webp",
+   "w": 1200,
+   "h": 677,
    "alt": "Sri Krishna Matha",
    "by": "Shajinss",
    "licence": "CC BY-SA 3.0",
@@ -2273,6 +2889,8 @@
   {
    "src": "./photos/krishna-matha-4.webp",
    "small": "./photos/krishna-matha-4-s.webp",
+   "w": 1200,
+   "h": 553,
    "alt": "Sri Krishna Matha",
    "by": "Starstuffseyyon",
    "licence": "CC BY-SA 4.0",
@@ -2281,6 +2899,8 @@
   {
    "src": "./photos/krishna-matha-5.webp",
    "small": "./photos/krishna-matha-5-s.webp",
+   "w": 600,
+   "h": 1300,
    "alt": "Sri Krishna Matha",
    "by": "Starstuffseyyon",
    "licence": "CC BY-SA 4.0",
@@ -2289,6 +2909,8 @@
   {
    "src": "./photos/krishna-matha-6.webp",
    "small": "./photos/krishna-matha-6-s.webp",
+   "w": 1200,
+   "h": 1060,
    "alt": "Sri Krishna Matha",
    "by": "Shajinss",
    "licence": "CC BY-SA 3.0",
@@ -2299,6 +2921,8 @@
   {
    "src": "./photos/kudlu.webp",
    "small": "./photos/kudlu-s.webp",
+   "w": 1600,
+   "h": 1200,
    "alt": "Kudlu Theertha Falls",
    "by": "Vinayaraj",
    "licence": "CC BY-SA 4.0",
@@ -2307,6 +2931,8 @@
   {
    "src": "./photos/kudlu-2.webp",
    "small": "./photos/kudlu-2-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Kudlu Theertha Falls",
    "by": "Vinayaraj",
    "licence": "CC BY-SA 4.0",
@@ -2315,6 +2941,8 @@
   {
    "src": "./photos/kudlu-3.webp",
    "small": "./photos/kudlu-3-s.webp",
+   "w": 610,
+   "h": 1300,
    "alt": "Kudlu Theertha Falls",
    "by": "Sushmitha.S Poojari",
    "licence": "CC BY-SA 4.0",
@@ -2323,6 +2951,8 @@
   {
    "src": "./photos/kudlu-4.webp",
    "small": "./photos/kudlu-4-s.webp",
+   "w": 975,
+   "h": 1300,
    "alt": "Kudlu Theertha Falls",
    "by": "Vinayaraj",
    "licence": "CC BY-SA 4.0",
@@ -2331,6 +2961,8 @@
   {
    "src": "./photos/kudlu-5.webp",
    "small": "./photos/kudlu-5-s.webp",
+   "w": 975,
+   "h": 1300,
    "alt": "Kudlu Theertha Falls",
    "by": "Vinayaraj",
    "licence": "CC BY-SA 4.0",
@@ -2339,8 +2971,20 @@
  ],
  "kudremukh": [
   {
+   "src": "./photos/kudremukh-9.webp",
+   "small": "./photos/kudremukh-9-s.webp",
+   "w": 1600,
+   "h": 1065,
+   "alt": "Kudremukh National Park",
+   "by": "Dhruvaraj S from India",
+   "licence": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kudremukh_(24523383780).jpg"
+  },
+  {
    "src": "./photos/kudremukh.webp",
    "small": "./photos/kudremukh-s.webp",
+   "w": 1200,
+   "h": 712,
    "alt": "Kudremukh National Park",
    "by": "Ramesh Desai",
    "licence": "CC BY-SA 4.0",
@@ -2349,6 +2993,8 @@
   {
    "src": "./photos/kudremukh-2.webp",
    "small": "./photos/kudremukh-2-s.webp",
+   "w": 1200,
+   "h": 676,
    "alt": "Kudremukh National Park",
    "by": "Gvarma.biomed",
    "licence": "Public domain",
@@ -2357,6 +3003,8 @@
   {
    "src": "./photos/kudremukh-3.webp",
    "small": "./photos/kudremukh-3-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Kudremukh National Park",
    "by": "Navi guy",
    "licence": "CC BY-SA 4.0",
@@ -2365,6 +3013,8 @@
   {
    "src": "./photos/kudremukh-4.webp",
    "small": "./photos/kudremukh-4-s.webp",
+   "w": 1200,
+   "h": 855,
    "alt": "Kudremukh National Park",
    "by": "solarisgirl",
    "licence": "CC BY-SA 2.0",
@@ -2373,6 +3023,8 @@
   {
    "src": "./photos/kudremukh-5.webp",
    "small": "./photos/kudremukh-5-s.webp",
+   "w": 1145,
+   "h": 1300,
    "alt": "Kudremukh National Park",
    "by": "solarisgirl",
    "licence": "CC BY-SA 2.0",
@@ -2383,6 +3035,8 @@
   {
    "src": "./photos/kudubi.webp",
    "small": "./photos/kudubi-s.webp",
+   "w": 1024,
+   "h": 576,
    "alt": "Kudubi and Marathi Naik Holi",
    "by": "Harriet Vidyasagar",
    "licence": "CC BY-SA 4.0",
@@ -2391,6 +3045,8 @@
   {
    "src": "./photos/kudubi-2.webp",
    "small": "./photos/kudubi-2-s.webp",
+   "w": 1024,
+   "h": 576,
    "alt": "Kudubi and Marathi Naik Holi",
    "by": "Harriet Vidyasagar",
    "licence": "CC BY-SA 4.0",
@@ -2399,6 +3055,8 @@
   {
    "src": "./photos/kudubi-3.webp",
    "small": "./photos/kudubi-3-s.webp",
+   "w": 1024,
+   "h": 576,
    "alt": "Kudubi and Marathi Naik Holi",
    "by": "Harriet Vidyasagar",
    "licence": "CC BY-SA 4.0",
@@ -2409,6 +3067,8 @@
   {
    "src": "./photos/kukke.webp",
    "small": "./photos/kukke-s.webp",
+   "w": 1600,
+   "h": 1067,
    "alt": "Kukke Subrahmanya",
    "by": "BHARATHESHA ALASANDEMAJALU",
    "licence": "CC BY-SA 4.0",
@@ -2417,6 +3077,8 @@
   {
    "src": "./photos/kukke-2.webp",
    "small": "./photos/kukke-2-s.webp",
+   "w": 975,
+   "h": 1300,
    "alt": "Kukke Subrahmanya",
    "by": "A.Murali",
    "licence": "CC0",
@@ -2425,6 +3087,8 @@
   {
    "src": "./photos/kukke-3.webp",
    "small": "./photos/kukke-3-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Kukke Subrahmanya",
    "by": "Prashanth bhat",
    "licence": "CC BY-SA 4.0",
@@ -2435,6 +3099,8 @@
   {
    "src": "./photos/kulala.webp",
    "small": "./photos/kulala-s.webp",
+   "w": 1204,
+   "h": 1600,
    "alt": "Kulala, the potters",
    "by": "Sannidhishetty",
    "licence": "CC BY-SA 4.0",
@@ -2443,6 +3109,8 @@
   {
    "src": "./photos/kulala-2.webp",
    "small": "./photos/kulala-2-s.webp",
+   "w": 1200,
+   "h": 799,
    "alt": "Kulala, the potters",
    "by": "BHARATHESHA ALASANDEMAJALU",
    "licence": "CC BY-SA 4.0",
@@ -2451,6 +3119,8 @@
   {
    "src": "./photos/kulala-3.webp",
    "small": "./photos/kulala-3-s.webp",
+   "w": 1200,
+   "h": 800,
    "alt": "Kulala, the potters",
    "by": "Gannu03",
    "licence": "CC BY-SA 4.0",
@@ -2461,6 +3131,8 @@
   {
    "src": "./photos/kunjarugiri.webp",
    "small": "./photos/kunjarugiri-s.webp",
+   "w": 1600,
+   "h": 1200,
    "alt": "Kunjarugiri",
    "by": "Arpitha05",
    "licence": "CC BY-SA 4.0",
@@ -2469,6 +3141,8 @@
   {
    "src": "./photos/kunjarugiri-2.webp",
    "small": "./photos/kunjarugiri-2-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Kunjarugiri",
    "by": "Arpitha05",
    "licence": "CC BY-SA 4.0",
@@ -2477,6 +3151,8 @@
   {
    "src": "./photos/kunjarugiri-3.webp",
    "small": "./photos/kunjarugiri-3-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Kunjarugiri",
    "by": "Arpitha05",
    "licence": "CC BY-SA 4.0",
@@ -2487,6 +3163,8 @@
   {
    "src": "./photos/lakshadeepotsava.webp",
    "small": "./photos/lakshadeepotsava-s.webp",
+   "w": 900,
+   "h": 1600,
    "alt": "Lakshadeepotsava",
    "by": "Sansshetty17",
    "licence": "CC BY-SA 4.0",
@@ -2495,6 +3173,8 @@
   {
    "src": "./photos/lakshadeepotsava-2.webp",
    "small": "./photos/lakshadeepotsava-2-s.webp",
+   "w": 1200,
+   "h": 890,
    "alt": "Lakshadeepotsava",
    "by": "Shravan Kamath94",
    "licence": "CC BY-SA 4.0",
@@ -2503,6 +3183,8 @@
   {
    "src": "./photos/lakshadeepotsava-3.webp",
    "small": "./photos/lakshadeepotsava-3-s.webp",
+   "w": 1200,
+   "h": 675,
    "alt": "Lakshadeepotsava",
    "by": "Outlander07",
    "licence": "CC BY-SA 4.0",
@@ -2513,6 +3195,8 @@
   {
    "src": "./photos/mahamastaka-2.webp",
    "small": "./photos/mahamastaka-2-s.webp",
+   "w": 1200,
+   "h": 1600,
    "alt": "Mahamastakabhisheka",
    "by": "Vinayaraj",
    "licence": "CC BY-SA 4.0",
@@ -2521,6 +3205,8 @@
   {
    "src": "./photos/mahamastaka.webp",
    "small": "./photos/mahamastaka-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Mahamastakabhisheka",
    "by": "Dr Murali Mohan Gurram",
    "licence": "CC BY-SA 3.0",
@@ -2529,6 +3215,8 @@
   {
    "src": "./photos/mahamastaka-3.webp",
    "small": "./photos/mahamastaka-3-s.webp",
+   "w": 1200,
+   "h": 800,
    "alt": "Mahamastakabhisheka",
    "by": "Sudipta Maulik",
    "licence": "CC BY-SA 4.0",
@@ -2537,6 +3225,8 @@
   {
    "src": "./photos/mahamastaka-4.webp",
    "small": "./photos/mahamastaka-4-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Mahamastakabhisheka",
    "by": "Pratyk321",
    "licence": "CC BY-SA 4.0",
@@ -2545,6 +3235,8 @@
   {
    "src": "./photos/mahamastaka-5.webp",
    "small": "./photos/mahamastaka-5-s.webp",
+   "w": 1200,
+   "h": 1272,
    "alt": "Mahamastakabhisheka",
    "by": "Pratyk321",
    "licence": "CC BY-SA 4.0",
@@ -2553,6 +3245,8 @@
   {
    "src": "./photos/mahamastaka-6.webp",
    "small": "./photos/mahamastaka-6-s.webp",
+   "w": 867,
+   "h": 1300,
    "alt": "Mahamastakabhisheka",
    "by": "Florian Maier",
    "licence": "CC BY-SA 4.0",
@@ -2563,6 +3257,8 @@
   {
    "src": "./photos/mahavir-jayanti.webp",
    "small": "./photos/mahavir-jayanti-s.webp",
+   "w": 905,
+   "h": 1600,
    "alt": "Mahavir Jayanti",
    "by": "Darshan Shetty16",
    "licence": "CC BY-SA 4.0",
@@ -2571,6 +3267,8 @@
   {
    "src": "./photos/mahavir-jayanti-2.webp",
    "small": "./photos/mahavir-jayanti-2-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Mahavir Jayanti",
    "by": "Darshan Shetty12",
    "licence": "CC BY-SA 4.0",
@@ -2579,6 +3277,8 @@
   {
    "src": "./photos/mahavir-jayanti-3.webp",
    "small": "./photos/mahavir-jayanti-3-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Mahavir Jayanti",
    "by": "Darshan Shetty12",
    "licence": "CC BY-SA 4.0",
@@ -2587,6 +3287,8 @@
   {
    "src": "./photos/mahavir-jayanti-4.webp",
    "small": "./photos/mahavir-jayanti-4-s.webp",
+   "w": 1200,
+   "h": 557,
    "alt": "Mahavir Jayanti",
    "by": "Unknown artistUnknown artist",
    "licence": "Public domain",
@@ -2597,6 +3299,8 @@
   {
    "src": "./photos/malpe-beach.webp",
    "small": "./photos/malpe-beach-s.webp",
+   "w": 1600,
+   "h": 1200,
    "alt": "Malpe Beach",
    "by": "en:User:Neinsun",
    "licence": "CC BY-SA 3.0",
@@ -2605,6 +3309,8 @@
   {
    "src": "./photos/malpe-beach-2.webp",
    "small": "./photos/malpe-beach-2-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Malpe Beach",
    "by": "Nativeplants garden",
    "licence": "CC BY-SA 4.0",
@@ -2613,6 +3319,8 @@
   {
    "src": "./photos/malpe-beach-3.webp",
    "small": "./photos/malpe-beach-3-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Malpe Beach",
    "by": "Nativeplants garden",
    "licence": "CC BY-SA 4.0",
@@ -2621,6 +3329,8 @@
   {
    "src": "./photos/malpe-beach-4.webp",
    "small": "./photos/malpe-beach-4-s.webp",
+   "w": 1039,
+   "h": 1300,
    "alt": "Malpe Beach",
    "by": "KshitizBathwal",
    "licence": "CC BY-SA 4.0",
@@ -2629,6 +3339,8 @@
   {
    "src": "./photos/malpe-beach-5.webp",
    "small": "./photos/malpe-beach-5-s.webp",
+   "w": 1200,
+   "h": 899,
    "alt": "Malpe Beach",
    "by": "KshitizBathwal / Skyscape Photography",
    "licence": "CC BY-SA 4.0",
@@ -2637,16 +3349,30 @@
   {
    "src": "./photos/malpe-beach-6.webp",
    "small": "./photos/malpe-beach-6-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Malpe Beach",
    "by": "KR Sanjana Hebbar",
    "licence": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Malpe_Port.jpg"
+  },
+  {
+   "src": "./photos/malpe-beach-9.webp",
+   "small": "./photos/malpe-beach-9-s.webp",
+   "w": 1200,
+   "h": 675,
+   "alt": "Malpe Beach",
+   "by": "Akshatha prabhu",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Malpe-beach.jpg"
   }
  ],
  "malpe-seawalk": [
   {
    "src": "./photos/malpe-seawalk.webp",
    "small": "./photos/malpe-seawalk-s.webp",
+   "w": 1600,
+   "h": 1200,
    "alt": "Malpe Sea Walk",
    "by": "KshitizBathwal",
    "licence": "CC BY-SA 4.0",
@@ -2655,6 +3381,8 @@
   {
    "src": "./photos/malpe-seawalk-2.webp",
    "small": "./photos/malpe-seawalk-2-s.webp",
+   "w": 975,
+   "h": 1300,
    "alt": "Malpe Sea Walk",
    "by": "KR Sanjana Hebbar",
    "licence": "CC BY-SA 4.0",
@@ -2663,6 +3391,8 @@
   {
    "src": "./photos/malpe-seawalk-3.webp",
    "small": "./photos/malpe-seawalk-3-s.webp",
+   "w": 975,
+   "h": 1300,
    "alt": "Malpe Sea Walk",
    "by": "Ananya Rao Katpadi",
    "licence": "CC BY-SA 4.0",
@@ -2671,6 +3401,8 @@
   {
    "src": "./photos/malpe-seawalk-4.webp",
    "small": "./photos/malpe-seawalk-4-s.webp",
+   "w": 1041,
+   "h": 1300,
    "alt": "Malpe Sea Walk",
    "by": "KshitizBathwal",
    "licence": "CC BY-SA 4.0",
@@ -2679,6 +3411,8 @@
   {
    "src": "./photos/malpe-seawalk-5.webp",
    "small": "./photos/malpe-seawalk-5-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Malpe Sea Walk",
    "by": "Rudolph.A.furtado",
    "licence": "Public domain",
@@ -2689,6 +3423,8 @@
   {
    "src": "./photos/manasthambha.webp",
    "small": "./photos/manasthambha-s.webp",
+   "w": 720,
+   "h": 1600,
    "alt": "Manasthambha, the pillar of humility",
    "by": "Pavanaja",
    "licence": "CC BY-SA 4.0",
@@ -2697,6 +3433,8 @@
   {
    "src": "./photos/manasthambha-2.webp",
    "small": "./photos/manasthambha-2-s.webp",
+   "w": 975,
+   "h": 1300,
    "alt": "Manasthambha, the pillar of humility",
    "by": "Rakshitha b kulal",
    "licence": "CC0",
@@ -2705,6 +3443,8 @@
   {
    "src": "./photos/manasthambha-3.webp",
    "small": "./photos/manasthambha-3-s.webp",
+   "w": 737,
+   "h": 1300,
    "alt": "Manasthambha, the pillar of humility",
    "by": "Vaikoovery",
    "licence": "CC BY 3.0",
@@ -2713,6 +3453,8 @@
   {
    "src": "./photos/manasthambha-4.webp",
    "small": "./photos/manasthambha-4-s.webp",
+   "w": 1200,
+   "h": 867,
    "alt": "Manasthambha, the pillar of humility",
    "by": "Shravan Nayak k",
    "licence": "CC BY-SA 4.0",
@@ -2723,6 +3465,8 @@
   {
    "src": "./photos/mandarthi.webp",
    "small": "./photos/mandarthi-s.webp",
+   "w": 1600,
+   "h": 1303,
    "alt": "Mandarthi Durgaparameshwari",
    "by": "Chaithra C Nayak",
    "licence": "CC BY-SA 4.0",
@@ -2731,6 +3475,8 @@
   {
    "src": "./photos/mandarthi-2.webp",
    "small": "./photos/mandarthi-2-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Mandarthi Durgaparameshwari",
    "by": "Chaithra C Nayak",
    "licence": "CC BY-SA 4.0",
@@ -2739,6 +3485,8 @@
   {
    "src": "./photos/mandarthi-3.webp",
    "small": "./photos/mandarthi-3-s.webp",
+   "w": 975,
+   "h": 1300,
    "alt": "Mandarthi Durgaparameshwari",
    "by": "Chaithra C Nayak",
    "licence": "CC BY-SA 4.0",
@@ -2747,6 +3495,8 @@
   {
    "src": "./photos/mandarthi-4.webp",
    "small": "./photos/mandarthi-4-s.webp",
+   "w": 975,
+   "h": 1300,
    "alt": "Mandarthi Durgaparameshwari",
    "by": "Chaithra C Nayak",
    "licence": "CC BY-SA 4.0",
@@ -2757,6 +3507,8 @@
   {
    "src": "./photos/mangaluru.webp",
    "small": "./photos/mangaluru-s.webp",
+   "w": 1600,
+   "h": 1067,
    "alt": "Mangaluru",
    "by": "Hari K Patibanda",
    "licence": "CC BY 2.0",
@@ -2765,6 +3517,8 @@
   {
    "src": "./photos/mangaluru-2.webp",
    "small": "./photos/mangaluru-2-s.webp",
+   "w": 1200,
+   "h": 690,
    "alt": "Mangaluru",
    "by": "Lpp3535",
    "licence": "CC BY-SA 4.0",
@@ -2773,6 +3527,8 @@
   {
    "src": "./photos/mangaluru-3.webp",
    "small": "./photos/mangaluru-3-s.webp",
+   "w": 975,
+   "h": 1300,
    "alt": "Mangaluru",
    "by": "Disha Gangadhara",
    "licence": "CC BY-SA 4.0",
@@ -2781,6 +3537,8 @@
   {
    "src": "./photos/mangaluru-4.webp",
    "small": "./photos/mangaluru-4-s.webp",
+   "w": 975,
+   "h": 1300,
    "alt": "Mangaluru",
    "by": "Reema Jalihal",
    "licence": "CC0",
@@ -2789,6 +3547,8 @@
   {
    "src": "./photos/mangaluru-5.webp",
    "small": "./photos/mangaluru-5-s.webp",
+   "w": 1200,
+   "h": 800,
    "alt": "Mangaluru",
    "by": "Ananth subray",
    "licence": "CC BY-SA 4.0",
@@ -2797,6 +3557,8 @@
   {
    "src": "./photos/mangaluru-6.webp",
    "small": "./photos/mangaluru-6-s.webp",
+   "w": 1200,
+   "h": 798,
    "alt": "Mangaluru",
    "by": "Kiran Vati K",
    "licence": "CC BY-SA 4.0",
@@ -2805,6 +3567,8 @@
   {
    "src": "./photos/mangaluru-7.webp",
    "small": "./photos/mangaluru-7-s.webp",
+   "w": 1024,
+   "h": 683,
    "alt": "Mangaluru",
    "by": "Tanuja R Y",
    "licence": "CC BY-SA 3.0",
@@ -2815,6 +3579,8 @@
   {
    "src": "./photos/mannapalla.webp",
    "small": "./photos/mannapalla-s.webp",
+   "w": 1014,
+   "h": 493,
    "alt": "Mannapalla Lake",
    "by": "shantheri",
    "licence": "CC BY-SA 4.0",
@@ -2823,6 +3589,8 @@
   {
    "src": "./photos/mannapalla-2.webp",
    "small": "./photos/mannapalla-2-s.webp",
+   "w": 1200,
+   "h": 675,
    "alt": "Mannapalla Lake",
    "by": "AnshumanKumar 97",
    "licence": "CC BY-SA 4.0",
@@ -2831,6 +3599,8 @@
   {
    "src": "./photos/mannapalla-3.webp",
    "small": "./photos/mannapalla-3-s.webp",
+   "w": 1144,
+   "h": 668,
    "alt": "Mannapalla Lake",
    "by": "SWE-Yaatrik",
    "licence": "CC BY-SA 4.0",
@@ -2841,6 +3611,8 @@
   {
    "src": "./photos/maravanthe.webp",
    "small": "./photos/maravanthe-s.webp",
+   "w": 1600,
+   "h": 398,
    "alt": "Maravanthe",
    "by": "Ashwin Kumar from Bangalore, India",
    "licence": "CC BY-SA 2.0",
@@ -2849,6 +3621,8 @@
   {
    "src": "./photos/maravanthe-2.webp",
    "small": "./photos/maravanthe-2-s.webp",
+   "w": 1200,
+   "h": 561,
    "alt": "Maravanthe",
    "by": "JosephAssisFernandes",
    "licence": "CC BY-SA 4.0",
@@ -2857,6 +3631,8 @@
   {
    "src": "./photos/maravanthe-3.webp",
    "small": "./photos/maravanthe-3-s.webp",
+   "w": 1200,
+   "h": 561,
    "alt": "Maravanthe",
    "by": "JosephAssisFernandes",
    "licence": "CC BY-SA 4.0",
@@ -2867,6 +3643,8 @@
   {
    "src": "./photos/mattu.webp",
    "small": "./photos/mattu-s.webp",
+   "w": 1200,
+   "h": 1600,
    "alt": "Mattu Gulla huli",
    "by": "ShruthiGauravAlva",
    "licence": "CC BY-SA 4.0",
@@ -2875,6 +3653,8 @@
   {
    "src": "./photos/mattu-2.webp",
    "small": "./photos/mattu-2-s.webp",
+   "w": 1200,
+   "h": 800,
    "alt": "Mattu Gulla huli",
    "by": "Ashwin Bhat Kemthuru",
    "licence": "CC BY-SA 4.0",
@@ -2883,6 +3663,8 @@
   {
    "src": "./photos/mattu-3.webp",
    "small": "./photos/mattu-3-s.webp",
+   "w": 1200,
+   "h": 904,
    "alt": "Mattu Gulla huli",
    "by": "Akshitha achar",
    "licence": "CC BY-SA 4.0",
@@ -2891,6 +3673,8 @@
   {
    "src": "./photos/mattu-4.webp",
    "small": "./photos/mattu-4-s.webp",
+   "w": 1200,
+   "h": 800,
    "alt": "Mattu Gulla huli",
    "by": "Ashwin Bhat Kemthuru",
    "licence": "CC BY-SA 4.0",
@@ -2901,6 +3685,8 @@
   {
    "src": "./photos/mekkekattu.webp",
    "small": "./photos/mekkekattu-s.webp",
+   "w": 897,
+   "h": 1600,
    "alt": "Mekkekattu Nandikeshwara",
    "by": "Spacetime29",
    "licence": "CC BY-SA 3.0",
@@ -2909,6 +3695,8 @@
   {
    "src": "./photos/mekkekattu-2.webp",
    "small": "./photos/mekkekattu-2-s.webp",
+   "w": 1200,
+   "h": 797,
    "alt": "Mekkekattu Nandikeshwara",
    "by": "Anilbhardwajnoida",
    "licence": "CC BY-SA 3.0",
@@ -2919,6 +3707,8 @@
   {
    "src": "./photos/metkalgudde-3.webp",
    "small": "./photos/metkalgudde-3-s.webp",
+   "w": 1600,
+   "h": 1200,
    "alt": "Metkalgudde",
    "by": "Frozenivy",
    "licence": "CC BY-SA 4.0",
@@ -2927,6 +3717,8 @@
   {
    "src": "./photos/metkalgudde.webp",
    "small": "./photos/metkalgudde-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Metkalgudde",
    "by": "Avinash shettigar",
    "licence": "CC BY-SA 4.0",
@@ -2935,6 +3727,8 @@
   {
    "src": "./photos/metkalgudde-2.webp",
    "small": "./photos/metkalgudde-2-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Metkalgudde",
    "by": "Frozenivy",
    "licence": "CC BY-SA 4.0",
@@ -2945,6 +3739,8 @@
   {
    "src": "./photos/milagres.webp",
    "small": "./photos/milagres-s.webp",
+   "w": 1600,
+   "h": 1429,
    "alt": "Milagres Cathedral, Kallianpur",
    "by": "Rohan Pinto",
    "licence": "CC BY-SA 4.0",
@@ -2953,6 +3749,8 @@
   {
    "src": "./photos/milagres-2.webp",
    "small": "./photos/milagres-2-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Milagres Cathedral, Kallianpur",
    "by": "Bailbeedu at English Wikipedia",
    "licence": "Public domain",
@@ -2961,6 +3759,8 @@
   {
    "src": "./photos/milagres-3.webp",
    "small": "./photos/milagres-3-s.webp",
+   "w": 1200,
+   "h": 901,
    "alt": "Milagres Cathedral, Kallianpur",
    "by": "Owenrodrigues",
    "licence": "CC BY-SA 4.0",
@@ -2969,6 +3769,8 @@
   {
    "src": "./photos/milagres-4.webp",
    "small": "./photos/milagres-4-s.webp",
+   "w": 1002,
+   "h": 1300,
    "alt": "Milagres Cathedral, Kallianpur",
    "by": "Owenrodrigues",
    "licence": "CC BY-SA 4.0",
@@ -2977,6 +3779,8 @@
   {
    "src": "./photos/milagres-5.webp",
    "small": "./photos/milagres-5-s.webp",
+   "w": 730,
+   "h": 1300,
    "alt": "Milagres Cathedral, Kallianpur",
    "by": "Owenrodrigues",
    "licence": "CC BY-SA 4.0",
@@ -2987,6 +3791,8 @@
   {
    "src": "./photos/mogaveera.webp",
    "small": "./photos/mogaveera-s.webp",
+   "w": 1600,
+   "h": 1200,
    "alt": "Mogaveera, people of the sea",
    "by": "Lusi Lindwurm",
    "licence": "CC BY-SA 4.0",
@@ -2995,6 +3801,8 @@
   {
    "src": "./photos/mogaveera-2.webp",
    "small": "./photos/mogaveera-2-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Mogaveera, people of the sea",
    "by": "Rudolph.A.furtado",
    "licence": "Public domain",
@@ -3003,6 +3811,8 @@
   {
    "src": "./photos/mogaveera-3.webp",
    "small": "./photos/mogaveera-3-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Mogaveera, people of the sea",
    "by": "Rudolph.A.furtado",
    "licence": "Public domain",
@@ -3011,6 +3821,8 @@
   {
    "src": "./photos/mogaveera-4.webp",
    "small": "./photos/mogaveera-4-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Mogaveera, people of the sea",
    "by": "Rudolph.A.furtado",
    "licence": "CC0",
@@ -3019,6 +3831,8 @@
   {
    "src": "./photos/mogaveera-5.webp",
    "small": "./photos/mogaveera-5-s.webp",
+   "w": 1200,
+   "h": 568,
    "alt": "Mogaveera, people of the sea",
    "by": "Rudolph.A.furtado",
    "licence": "CC BY 4.0",
@@ -3027,6 +3841,8 @@
   {
    "src": "./photos/mogaveera-6.webp",
    "small": "./photos/mogaveera-6-s.webp",
+   "w": 1200,
+   "h": 605,
    "alt": "Mogaveera, people of the sea",
    "by": "Rohan Pinto",
    "licence": "CC BY-SA 4.0",
@@ -3037,6 +3853,8 @@
   {
    "src": "./photos/monti-fest.webp",
    "small": "./photos/monti-fest-s.webp",
+   "w": 899,
+   "h": 1600,
    "alt": "Monti Fest",
    "by": "Owenrodrigues",
    "licence": "CC BY-SA 4.0",
@@ -3045,6 +3863,8 @@
   {
    "src": "./photos/monti-fest-2.webp",
    "small": "./photos/monti-fest-2-s.webp",
+   "w": 1200,
+   "h": 747,
    "alt": "Monti Fest",
    "by": "Vaikoovery",
    "licence": "CC BY 3.0",
@@ -3053,6 +3873,8 @@
   {
    "src": "./photos/monti-fest-3.webp",
    "small": "./photos/monti-fest-3-s.webp",
+   "w": 1200,
+   "h": 857,
    "alt": "Monti Fest",
    "by": "Robjersey",
    "licence": "CC BY-SA 4.0",
@@ -3063,6 +3885,8 @@
   {
    "src": "./photos/moodbidri.webp",
    "small": "./photos/moodbidri-s.webp",
+   "w": 1600,
+   "h": 1200,
    "alt": "Moodbidri",
    "by": "Dvellakat",
    "licence": "CC BY-SA 4.0",
@@ -3071,6 +3895,8 @@
   {
    "src": "./photos/moodbidri-2.webp",
    "small": "./photos/moodbidri-2-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Moodbidri",
    "by": "Dvellakat",
    "licence": "CC BY-SA 4.0",
@@ -3079,6 +3905,8 @@
   {
    "src": "./photos/moodbidri-3.webp",
    "small": "./photos/moodbidri-3-s.webp",
+   "w": 1200,
+   "h": 675,
    "alt": "Moodbidri",
    "by": "Orwinpinto890",
    "licence": "CC BY-SA 4.0",
@@ -3087,6 +3915,8 @@
   {
    "src": "./photos/moodbidri-4.webp",
    "small": "./photos/moodbidri-4-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Moodbidri",
    "by": "Dvellakat",
    "licence": "CC BY-SA 4.0",
@@ -3095,6 +3925,8 @@
   {
    "src": "./photos/moodbidri-5.webp",
    "small": "./photos/moodbidri-5-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Moodbidri",
    "by": "Piyush1154",
    "licence": "CC BY-SA 3.0",
@@ -3105,6 +3937,8 @@
   {
    "src": "./photos/mulki-surf.webp",
    "small": "./photos/mulki-surf-s.webp",
+   "w": 1200,
+   "h": 1600,
    "alt": "Mulki Surfing",
    "by": "Avinash N kulal",
    "licence": "CC BY-SA 4.0",
@@ -3113,6 +3947,8 @@
   {
    "src": "./photos/mulki-surf-2.webp",
    "small": "./photos/mulki-surf-2-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Mulki Surfing",
    "by": "Glany Saldanha",
    "licence": "CC BY 3.0",
@@ -3121,6 +3957,8 @@
   {
    "src": "./photos/mulki-surf-3.webp",
    "small": "./photos/mulki-surf-3-s.webp",
+   "w": 975,
+   "h": 1300,
    "alt": "Mulki Surfing",
    "by": "Yuvaraj Puthran",
    "licence": "CC BY-SA 4.0",
@@ -3129,6 +3967,8 @@
   {
    "src": "./photos/mulki-surf-4.webp",
    "small": "./photos/mulki-surf-4-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Mulki Surfing",
    "by": "Hithesh Karkera",
    "licence": "CC BY-SA 4.0",
@@ -3137,6 +3977,8 @@
   {
    "src": "./photos/mulki-surf-5.webp",
    "small": "./photos/mulki-surf-5-s.webp",
+   "w": 780,
+   "h": 1040,
    "alt": "Mulki Surfing",
    "by": "Meghana venugopal",
    "licence": "CC BY-SA 4.0",
@@ -3147,6 +3989,8 @@
   {
    "src": "./photos/murudeshwar.webp",
    "small": "./photos/murudeshwar-s.webp",
+   "w": 1600,
+   "h": 1200,
    "alt": "Murudeshwar",
    "by": "Vinayaraj",
    "licence": "CC BY-SA 4.0",
@@ -3155,6 +3999,8 @@
   {
    "src": "./photos/murudeshwar-2.webp",
    "small": "./photos/murudeshwar-2-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Murudeshwar",
    "by": "Vinodtiwari2608",
    "licence": "CC BY-SA 4.0",
@@ -3163,6 +4009,8 @@
   {
    "src": "./photos/murudeshwar-3.webp",
    "small": "./photos/murudeshwar-3-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Murudeshwar",
    "by": "Venkatakrishna.K",
    "licence": "CC BY-SA 4.0",
@@ -3173,6 +4021,8 @@
   {
    "src": "./photos/nagamandala.webp",
    "small": "./photos/nagamandala-s.webp",
+   "w": 1600,
+   "h": 1200,
    "alt": "Nagamandala",
    "by": "Quantumquark (talk)",
    "licence": "CC BY 3.0",
@@ -3181,6 +4031,8 @@
   {
    "src": "./photos/nagamandala-2.webp",
    "small": "./photos/nagamandala-2-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Nagamandala",
    "by": "Muskeeter8",
    "licence": "Public domain",
@@ -3191,6 +4043,8 @@
   {
    "src": "./photos/nagaradhane.webp",
    "small": "./photos/nagaradhane-s.webp",
+   "w": 1152,
+   "h": 864,
    "alt": "Nagaradhane and Ashlesha Bali",
    "by": "Princeofdark07 at English Wikipedia",
    "licence": "Public domain",
@@ -3199,6 +4053,8 @@
   {
    "src": "./photos/nagaradhane-2.webp",
    "small": "./photos/nagaradhane-2-s.webp",
+   "w": 1200,
+   "h": 797,
    "alt": "Nagaradhane and Ashlesha Bali",
    "by": "Manjeshpv",
    "licence": "CC BY-SA 3.0",
@@ -3207,6 +4063,8 @@
   {
    "src": "./photos/nagaradhane-3.webp",
    "small": "./photos/nagaradhane-3-s.webp",
+   "w": 975,
+   "h": 1300,
    "alt": "Nagaradhane and Ashlesha Bali",
    "by": "VIBHORSHARM",
    "licence": "CC BY-SA 4.0",
@@ -3215,6 +4073,8 @@
   {
    "src": "./photos/nagaradhane-4.webp",
    "small": "./photos/nagaradhane-4-s.webp",
+   "w": 1200,
+   "h": 563,
    "alt": "Nagaradhane and Ashlesha Bali",
    "by": "Mr anchan",
    "licence": "CC BY-SA 4.0",
@@ -3225,6 +4085,8 @@
   {
    "src": "./photos/navaratri.webp",
    "small": "./photos/navaratri-s.webp",
+   "w": 1200,
+   "h": 1600,
    "alt": "Navaratri and Uchila Dasara",
    "by": "Yakshitha",
    "licence": "CC BY-SA 4.0",
@@ -3233,6 +4095,8 @@
   {
    "src": "./photos/navaratri-2.webp",
    "small": "./photos/navaratri-2-s.webp",
+   "w": 1200,
+   "h": 798,
    "alt": "Navaratri and Uchila Dasara",
    "by": "Kiran Vati K",
    "licence": "CC BY-SA 4.0",
@@ -3241,6 +4105,8 @@
   {
    "src": "./photos/navaratri-3.webp",
    "small": "./photos/navaratri-3-s.webp",
+   "w": 864,
+   "h": 1300,
    "alt": "Navaratri and Uchila Dasara",
    "by": "Kiran Vati K",
    "licence": "CC BY-SA 4.0",
@@ -3249,6 +4115,8 @@
   {
    "src": "./photos/navaratri-4.webp",
    "small": "./photos/navaratri-4-s.webp",
+   "w": 1024,
+   "h": 683,
    "alt": "Navaratri and Uchila Dasara",
    "by": "Tanuja R Y",
    "licence": "CC BY-SA 3.0",
@@ -3257,6 +4125,8 @@
   {
    "src": "./photos/navaratri-5.webp",
    "small": "./photos/navaratri-5-s.webp",
+   "w": 864,
+   "h": 1300,
    "alt": "Navaratri and Uchila Dasara",
    "by": "Kiran Vati K",
    "licence": "CC BY-SA 4.0",
@@ -3267,6 +4137,8 @@
   {
    "src": "./photos/ottinene.webp",
    "small": "./photos/ottinene-s.webp",
+   "w": 1080,
+   "h": 810,
    "alt": "Ottinene viewpoint",
    "by": "Stanyserra",
    "licence": "CC BY-SA 4.0",
@@ -3275,6 +4147,8 @@
   {
    "src": "./photos/ottinene-2.webp",
    "small": "./photos/ottinene-2-s.webp",
+   "w": 1200,
+   "h": 274,
    "alt": "Ottinene viewpoint",
    "by": "Jackson",
    "licence": "CC BY 3.0",
@@ -3285,6 +4159,8 @@
   {
    "src": "./photos/padmashali.webp",
    "small": "./photos/padmashali-s.webp",
+   "w": 1600,
+   "h": 1200,
    "alt": "Padmashali weavers",
    "by": "Suyash.dwivedi",
    "licence": "CC BY-SA 4.0",
@@ -3293,6 +4169,8 @@
   {
    "src": "./photos/padmashali-2.webp",
    "small": "./photos/padmashali-2-s.webp",
+   "w": 1200,
+   "h": 795,
    "alt": "Padmashali weavers",
    "by": "Eskay001",
    "licence": "CC BY-SA 4.0",
@@ -3303,6 +4181,8 @@
   {
    "src": "./photos/padubidri.webp",
    "small": "./photos/padubidri-s.webp",
+   "w": 1200,
+   "h": 1600,
    "alt": "Padubidri Blue Flag Beach",
    "by": "Pallaviv123",
    "licence": "CC BY-SA 4.0",
@@ -3311,6 +4191,8 @@
   {
    "src": "./photos/padubidri-2.webp",
    "small": "./photos/padubidri-2-s.webp",
+   "w": 1200,
+   "h": 1600,
    "alt": "Padubidri Blue Flag Beach",
    "by": "KR Sanjana Hebbar",
    "licence": "CC0",
@@ -3319,6 +4201,8 @@
   {
    "src": "./photos/padubidri-3.webp",
    "small": "./photos/padubidri-3-s.webp",
+   "w": 731,
+   "h": 1300,
    "alt": "Padubidri Blue Flag Beach",
    "by": "Sathyaprasad Pai",
    "licence": "CC0",
@@ -3327,6 +4211,8 @@
   {
    "src": "./photos/padubidri-4.webp",
    "small": "./photos/padubidri-4-s.webp",
+   "w": 731,
+   "h": 1300,
    "alt": "Padubidri Blue Flag Beach",
    "by": "Sangeetha N shet",
    "licence": "CC0",
@@ -3337,6 +4223,8 @@
   {
    "src": "./photos/padukere.webp",
    "small": "./photos/padukere-s.webp",
+   "w": 1600,
+   "h": 1200,
    "alt": "Padukere Beach",
    "by": "Arpitha05",
    "licence": "CC BY-SA 4.0",
@@ -3345,6 +4233,8 @@
   {
    "src": "./photos/padukere-2.webp",
    "small": "./photos/padukere-2-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Padukere Beach",
    "by": "Arpitha05",
    "licence": "CC BY-SA 4.0",
@@ -3353,6 +4243,8 @@
   {
    "src": "./photos/padukere-3.webp",
    "small": "./photos/padukere-3-s.webp",
+   "w": 1200,
+   "h": 1600,
    "alt": "Padukere Beach",
    "by": "Arpitha05",
    "licence": "CC BY-SA 4.0",
@@ -3363,6 +4255,8 @@
   {
    "src": "./photos/pajaka.webp",
    "small": "./photos/pajaka-s.webp",
+   "w": 1600,
+   "h": 1200,
    "alt": "Pajaka Kshetra",
    "by": "Bgadicha",
    "licence": "CC BY-SA 3.0",
@@ -3371,6 +4265,8 @@
   {
    "src": "./photos/pajaka-2.webp",
    "small": "./photos/pajaka-2-s.webp",
+   "w": 1024,
+   "h": 1280,
    "alt": "Pajaka Kshetra",
    "by": "Nharipra",
    "licence": "Public domain",
@@ -3381,6 +4277,8 @@
   {
    "src": "./photos/panjurli-2.webp",
    "small": "./photos/panjurli-2-s.webp",
+   "w": 1600,
+   "h": 1067,
    "alt": "Panjurli",
    "by": "Vaishakh Mijar",
    "licence": "CC BY-SA 4.0",
@@ -3389,6 +4287,8 @@
   {
    "src": "./photos/panjurli.webp",
    "small": "./photos/panjurli-s.webp",
+   "w": 1067,
+   "h": 1600,
    "alt": "Panjurli",
    "by": "Vivekms557",
    "licence": "CC BY-SA 4.0",
@@ -3397,6 +4297,8 @@
   {
    "src": "./photos/panjurli-3.webp",
    "small": "./photos/panjurli-3-s.webp",
+   "w": 1200,
+   "h": 807,
    "alt": "Panjurli",
    "by": "Nagaraj Bhat Bantwal",
    "licence": "CC BY-SA 4.0",
@@ -3405,6 +4307,8 @@
   {
    "src": "./photos/panjurli-4.webp",
    "small": "./photos/panjurli-4-s.webp",
+   "w": 867,
+   "h": 1300,
    "alt": "Panjurli",
    "by": "Krishnamoorthy Sudhakar",
    "licence": "CC BY-SA 4.0",
@@ -3413,6 +4317,8 @@
   {
    "src": "./photos/panjurli-5.webp",
    "small": "./photos/panjurli-5-s.webp",
+   "w": 1200,
+   "h": 800,
    "alt": "Panjurli",
    "by": "Krishnamoorthy Sudhakar",
    "licence": "CC BY-SA 4.0",
@@ -3423,6 +4329,8 @@
   {
    "src": "./photos/paryaya.webp",
    "small": "./photos/paryaya-s.webp",
+   "w": 1600,
+   "h": 900,
    "alt": "Paryaya",
    "by": "Sridhar Rao",
    "licence": "CC BY-SA 4.0",
@@ -3431,6 +4339,8 @@
   {
    "src": "./photos/paryaya-2.webp",
    "small": "./photos/paryaya-2-s.webp",
+   "w": 1080,
+   "h": 486,
    "alt": "Paryaya",
    "by": "MatrixInDWD",
    "licence": "CC BY-SA 4.0",
@@ -3439,6 +4349,8 @@
   {
    "src": "./photos/paryaya-3.webp",
    "small": "./photos/paryaya-3-s.webp",
+   "w": 1000,
+   "h": 450,
    "alt": "Paryaya",
    "by": "MatrixInDWD",
    "licence": "CC BY-SA 4.0",
@@ -3449,6 +4361,8 @@
   {
    "src": "./photos/paryushana.webp",
    "small": "./photos/paryushana-s.webp",
+   "w": 1575,
+   "h": 1177,
    "alt": "Paryushana and Dashalakshana",
    "by": "Jean-Pierre Dalbéra from Paris, France",
    "licence": "CC BY 2.0",
@@ -3457,6 +4371,8 @@
   {
    "src": "./photos/paryushana-2.webp",
    "small": "./photos/paryushana-2-s.webp",
+   "w": 1014,
+   "h": 760,
    "alt": "Paryushana and Dashalakshana",
    "by": "Kuldeep S",
    "licence": "CC BY-SA 4.0",
@@ -3465,6 +4381,8 @@
   {
    "src": "./photos/paryushana-3.webp",
    "small": "./photos/paryushana-3-s.webp",
+   "w": 681,
+   "h": 1024,
    "alt": "Paryushana and Dashalakshana",
    "by": "No machine-readable author provided. Shivanayak assumed (based on copyright clai",
    "licence": "CC BY-SA 2.5",
@@ -3473,6 +4391,8 @@
   {
    "src": "./photos/paryushana-4.webp",
    "small": "./photos/paryushana-4-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Paryushana and Dashalakshana",
    "by": "Vaikoovery",
    "licence": "CC BY 3.0",
@@ -3483,6 +4403,8 @@
   {
    "src": "./photos/play-kayak.webp",
    "small": "./photos/play-kayak-s.webp",
+   "w": 1600,
+   "h": 1067,
    "alt": "Kayaking on a river",
    "by": "Deeps2200",
    "licence": "CC BY-SA 4.0",
@@ -3493,6 +4415,8 @@
   {
    "src": "./photos/play-para.webp",
    "small": "./photos/play-para-s.webp",
+   "w": 1600,
+   "h": 1067,
    "alt": "Parasailing at Malpe",
    "by": "Ashwin06k",
    "licence": "CC BY-SA 4.0",
@@ -3503,6 +4427,8 @@
   {
    "src": "./photos/puddar.webp",
    "small": "./photos/puddar-s.webp",
+   "w": 1600,
+   "h": 1200,
    "alt": "Puddar, the new rice",
    "by": "Yakshitha",
    "licence": "CC BY-SA 4.0",
@@ -3511,6 +4437,8 @@
   {
    "src": "./photos/puddar-2.webp",
    "small": "./photos/puddar-2-s.webp",
+   "w": 1200,
+   "h": 801,
    "alt": "Puddar, the new rice",
    "by": "BHARATHESHA ALASANDEMAJALU",
    "licence": "CC BY-SA 4.0",
@@ -3521,6 +4449,8 @@
   {
    "src": "./photos/ramzan.webp",
    "small": "./photos/ramzan-s.webp",
+   "w": 1600,
+   "h": 1065,
    "alt": "Ramzan, Eid and Milad",
    "by": "Roshan B Shetty",
    "licence": "CC BY-SA 4.0",
@@ -3529,6 +4459,8 @@
   {
    "src": "./photos/ramzan-2.webp",
    "small": "./photos/ramzan-2-s.webp",
+   "w": 1200,
+   "h": 799,
    "alt": "Ramzan, Eid and Milad",
    "by": "Roshan B Shetty",
    "licence": "CC BY-SA 4.0",
@@ -3537,6 +4469,8 @@
   {
    "src": "./photos/ramzan-3.webp",
    "small": "./photos/ramzan-3-s.webp",
+   "w": 1200,
+   "h": 629,
    "alt": "Ramzan, Eid and Milad",
    "by": "Flickr user raasiel",
    "licence": "CC BY 2.0",
@@ -3545,6 +4479,8 @@
   {
    "src": "./photos/ramzan-4.webp",
    "small": "./photos/ramzan-4-s.webp",
+   "w": 1200,
+   "h": 550,
    "alt": "Ramzan, Eid and Milad",
    "by": "Zafeerrais",
    "licence": "CC BY-SA 4.0",
@@ -3553,6 +4489,8 @@
   {
    "src": "./photos/ramzan-5.webp",
    "small": "./photos/ramzan-5-s.webp",
+   "w": 1200,
+   "h": 862,
    "alt": "Ramzan, Eid and Milad",
    "by": "Akbarali",
    "licence": "CC BY-SA 4.0",
@@ -3563,6 +4501,8 @@
   {
    "src": "./photos/rathotsava.webp",
    "small": "./photos/rathotsava-s.webp",
+   "w": 1600,
+   "h": 1071,
    "alt": "Rathotsava, the car festivals",
    "by": "Paul Mannix",
    "licence": "CC BY 2.0",
@@ -3571,6 +4511,8 @@
   {
    "src": "./photos/rathotsava-2.webp",
    "small": "./photos/rathotsava-2-s.webp",
+   "w": 1200,
+   "h": 721,
    "alt": "Rathotsava, the car festivals",
    "by": "(WT-en) Ravikiran Rao",
    "licence": "CC BY-SA 4.0",
@@ -3579,6 +4521,8 @@
   {
    "src": "./photos/rathotsava-3.webp",
    "small": "./photos/rathotsava-3-s.webp",
+   "w": 1200,
+   "h": 803,
    "alt": "Rathotsava, the car festivals",
    "by": "Paul Mannix",
    "licence": "CC BY 2.0",
@@ -3587,6 +4531,8 @@
   {
    "src": "./photos/rathotsava-4.webp",
    "small": "./photos/rathotsava-4-s.webp",
+   "w": 1200,
+   "h": 803,
    "alt": "Rathotsava, the car festivals",
    "by": "Paul Mannix",
    "licence": "CC BY 2.0",
@@ -3595,6 +4541,8 @@
   {
    "src": "./photos/rathotsava-5.webp",
    "small": "./photos/rathotsava-5-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Rathotsava, the car festivals",
    "by": "Rajaramraok (talk) (Uploads)",
    "licence": "Public domain",
@@ -3605,6 +4553,8 @@
   {
    "src": "./photos/ride-auto.webp",
    "small": "./photos/ride-auto-s.webp",
+   "w": 1600,
+   "h": 1067,
    "alt": "Auto rickshaw in Mangaluru",
    "by": "Haydn Blackey",
    "licence": "CC BY-SA 2.0",
@@ -3615,6 +4565,8 @@
   {
    "src": "./photos/ride-bike.webp",
    "small": "./photos/ride-bike-s.webp",
+   "w": 1600,
+   "h": 1200,
    "alt": "A rental scooter",
    "by": "Bssasidhar",
    "licence": "CC0",
@@ -3625,6 +4577,8 @@
   {
    "src": "./photos/ride-taxi.webp",
    "small": "./photos/ride-taxi-s.webp",
+   "w": 1600,
+   "h": 1043,
    "alt": "Toyota Innova, a common taxi here",
    "by": "Premnath Kudva",
    "licence": "CC BY-SA 4.0",
@@ -3635,6 +4589,8 @@
   {
    "src": "./photos/roce.webp",
    "small": "./photos/roce-s.webp",
+   "w": 1600,
+   "h": 1100,
    "alt": "Roce, before the wedding",
    "by": "User:kensplanet",
    "licence": "Public domain",
@@ -3643,6 +4599,8 @@
   {
    "src": "./photos/roce-2.webp",
    "small": "./photos/roce-2-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Roce, before the wedding",
    "by": "Kenneth John",
    "licence": "CC BY 3.0",
@@ -3653,6 +4611,8 @@
   {
    "src": "./photos/saligrama-kayak.webp",
    "small": "./photos/saligrama-kayak-s.webp",
+   "w": 1600,
+   "h": 1200,
    "alt": "Saligrama Mangrove Kayaking",
    "by": "Prajna gopal",
    "licence": "CC BY-SA 4.0",
@@ -3661,6 +4621,8 @@
   {
    "src": "./photos/saligrama-kayak-2.webp",
    "small": "./photos/saligrama-kayak-2-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Saligrama Mangrove Kayaking",
    "by": "Prajna gopal",
    "licence": "CC BY-SA 4.0",
@@ -3669,6 +4631,8 @@
   {
    "src": "./photos/saligrama-kayak-3.webp",
    "small": "./photos/saligrama-kayak-3-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Saligrama Mangrove Kayaking",
    "by": "Prajna gopal",
    "licence": "CC BY-SA 4.0",
@@ -3679,6 +4643,8 @@
   {
    "src": "./photos/saptotsava.webp",
    "small": "./photos/saptotsava-s.webp",
+   "w": 1600,
+   "h": 1072,
    "alt": "Saptotsava and Makara Sankranti",
    "by": "(WT-en) Ravikiran Rao",
    "licence": "CC BY-SA 4.0",
@@ -3687,6 +4653,8 @@
   {
    "src": "./photos/saptotsava-2.webp",
    "small": "./photos/saptotsava-2-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Saptotsava and Makara Sankranti",
    "by": "Rajaramraok (talk) (Uploads)",
    "licence": "Public domain",
@@ -3695,6 +4663,8 @@
   {
    "src": "./photos/saptotsava-3.webp",
    "small": "./photos/saptotsava-3-s.webp",
+   "w": 1200,
+   "h": 803,
    "alt": "Saptotsava and Makara Sankranti",
    "by": "Paul Mannix",
    "licence": "CC BY 2.0",
@@ -3705,6 +4675,8 @@
   {
    "src": "./photos/seethanadi.webp",
    "small": "./photos/seethanadi-s.webp",
+   "w": 1200,
+   "h": 1600,
    "alt": "Seethanadi Nature Camp",
    "by": "Maneesha Shetty",
    "licence": "CC BY-SA 4.0",
@@ -3713,6 +4685,8 @@
   {
    "src": "./photos/seethanadi-2.webp",
    "small": "./photos/seethanadi-2-s.webp",
+   "w": 1200,
+   "h": 676,
    "alt": "Seethanadi Nature Camp",
    "by": "Dinesh Valke from Thane, India",
    "licence": "CC BY-SA 2.0",
@@ -3721,6 +4695,8 @@
   {
    "src": "./photos/seethanadi-3.webp",
    "small": "./photos/seethanadi-3-s.webp",
+   "w": 1200,
+   "h": 676,
    "alt": "Seethanadi Nature Camp",
    "by": "Dinesh Valke from Thane, India",
    "licence": "CC BY-SA 2.0",
@@ -3729,6 +4705,8 @@
   {
    "src": "./photos/seethanadi-4.webp",
    "small": "./photos/seethanadi-4-s.webp",
+   "w": 1200,
+   "h": 676,
    "alt": "Seethanadi Nature Camp",
    "by": "Dinesh Valke from Thane, India",
    "licence": "CC BY-SA 2.0",
@@ -3737,6 +4715,8 @@
   {
    "src": "./photos/seethanadi-5.webp",
    "small": "./photos/seethanadi-5-s.webp",
+   "w": 1200,
+   "h": 676,
    "alt": "Seethanadi Nature Camp",
    "by": "Dinesh Valke from Thane, India",
    "licence": "CC BY-SA 2.0",
@@ -3747,6 +4727,8 @@
   {
    "src": "./photos/shankarapura.webp",
    "small": "./photos/shankarapura-s.webp",
+   "w": 841,
+   "h": 1141,
    "alt": "Shankarapura Mallige",
    "by": "Government of Karantaka",
    "licence": "CC BY-SA 3.0",
@@ -3755,6 +4737,8 @@
   {
    "src": "./photos/shankarapura-2.webp",
    "small": "./photos/shankarapura-2-s.webp",
+   "w": 1054,
+   "h": 1027,
    "alt": "Shankarapura Mallige",
    "by": "Elavarasi.v",
    "licence": "CC BY-SA 4.0",
@@ -3763,6 +4747,8 @@
   {
    "src": "./photos/shankarapura-3.webp",
    "small": "./photos/shankarapura-3-s.webp",
+   "w": 768,
+   "h": 1024,
    "alt": "Shankarapura Mallige",
    "by": "Jun's World",
    "licence": "CC BY 2.0",
@@ -3771,6 +4757,8 @@
   {
    "src": "./photos/shankarapura-4.webp",
    "small": "./photos/shankarapura-4-s.webp",
+   "w": 1200,
+   "h": 675,
    "alt": "Shankarapura Mallige",
    "by": "Mohanapourani Hort",
    "licence": "CC BY-SA 4.0",
@@ -3781,6 +4769,8 @@
   {
    "src": "./photos/shivalli.webp",
    "small": "./photos/shivalli-s.webp",
+   "w": 1600,
+   "h": 1064,
    "alt": "Shivalli Brahmins",
    "by": "Mahaveer Indra",
    "licence": "CC BY 4.0",
@@ -3789,6 +4779,8 @@
   {
    "src": "./photos/shivalli-2.webp",
    "small": "./photos/shivalli-2-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Shivalli Brahmins",
    "by": "Ashok Prabhakaran from Chennai, India",
    "licence": "CC BY-SA 2.0",
@@ -3797,6 +4789,8 @@
   {
    "src": "./photos/shivalli-3.webp",
    "small": "./photos/shivalli-3-s.webp",
+   "w": 1080,
+   "h": 486,
    "alt": "Shivalli Brahmins",
    "by": "MatrixInDWD",
    "licence": "CC BY-SA 4.0",
@@ -3807,6 +4801,8 @@
   {
    "src": "./photos/someshwara-wls.webp",
    "small": "./photos/someshwara-wls-s.webp",
+   "w": 1600,
+   "h": 901,
    "alt": "Someshwara Wildlife Sanctuary",
    "by": "Dinesh Valke from Thane, India",
    "licence": "CC BY-SA 2.0",
@@ -3815,6 +4811,8 @@
   {
    "src": "./photos/someshwara-wls-2.webp",
    "small": "./photos/someshwara-wls-2-s.webp",
+   "w": 731,
+   "h": 1300,
    "alt": "Someshwara Wildlife Sanctuary",
    "by": "Nativeplants garden",
    "licence": "CC BY-SA 4.0",
@@ -3823,6 +4821,8 @@
   {
    "src": "./photos/someshwara-wls-3.webp",
    "small": "./photos/someshwara-wls-3-s.webp",
+   "w": 1200,
+   "h": 800,
    "alt": "Someshwara Wildlife Sanctuary",
    "by": "Dinesh Valke from Thane, India",
    "licence": "CC BY-SA 2.0",
@@ -3833,6 +4833,8 @@
   {
    "src": "./photos/sringeri.webp",
    "small": "./photos/sringeri-s.webp",
+   "w": 1600,
+   "h": 1200,
    "alt": "Sringeri",
    "by": "Vinayaraj",
    "licence": "CC BY-SA 4.0",
@@ -3841,6 +4843,8 @@
   {
    "src": "./photos/sringeri-2.webp",
    "small": "./photos/sringeri-2-s.webp",
+   "w": 1200,
+   "h": 797,
    "alt": "Sringeri",
    "by": "Vikas149r",
    "licence": "CC BY-SA 3.0",
@@ -3849,6 +4853,8 @@
   {
    "src": "./photos/sringeri-3.webp",
    "small": "./photos/sringeri-3-s.webp",
+   "w": 731,
+   "h": 1300,
    "alt": "Sringeri",
    "by": "Nativeplants garden",
    "licence": "CC BY-SA 4.0",
@@ -3857,6 +4863,8 @@
   {
    "src": "./photos/sringeri-4.webp",
    "small": "./photos/sringeri-4-s.webp",
+   "w": 1200,
+   "h": 675,
    "alt": "Sringeri",
    "by": "Nativeplants garden",
    "licence": "CC BY-SA 4.0",
@@ -3865,6 +4873,8 @@
   {
    "src": "./photos/sringeri-5.webp",
    "small": "./photos/sringeri-5-s.webp",
+   "w": 600,
+   "h": 1300,
    "alt": "Sringeri",
    "by": "Starstuffseyyon",
    "licence": "CC BY-SA 4.0",
@@ -3873,6 +4883,8 @@
   {
    "src": "./photos/sringeri-6.webp",
    "small": "./photos/sringeri-6-s.webp",
+   "w": 1200,
+   "h": 884,
    "alt": "Sringeri",
    "by": "Calvinkrishy",
    "licence": "CC BY-SA 2.5",
@@ -3881,8 +4893,20 @@
  ],
  "st-marys-island": [
   {
+   "src": "./photos/st-marys-island-9.webp",
+   "small": "./photos/st-marys-island-9-s.webp",
+   "w": 1600,
+   "h": 1200,
+   "alt": "St Mary’s Islands",
+   "by": "Nativeplants garden",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:St._Mary%27s_island,_Udupi.jpg"
+  },
+  {
    "src": "./photos/st-marys-island.webp",
    "small": "./photos/st-marys-island-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "St Mary’s Islands",
    "by": "Subhashish Panigrahi",
    "licence": "CC BY-SA 3.0",
@@ -3891,6 +4915,8 @@
   {
    "src": "./photos/st-marys-island-2.webp",
    "small": "./photos/st-marys-island-2-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "St Mary’s Islands",
    "by": "Subhashish Panigrahi",
    "licence": "CC BY-SA 3.0",
@@ -3899,6 +4925,8 @@
   {
    "src": "./photos/st-marys-island-3.webp",
    "small": "./photos/st-marys-island-3-s.webp",
+   "w": 1200,
+   "h": 484,
    "alt": "St Mary’s Islands",
    "by": "Subhashish Panigrahi",
    "licence": "CC BY-SA 3.0",
@@ -3909,6 +4937,8 @@
   {
    "src": "./photos/suralu-2.webp",
    "small": "./photos/suralu-2-s.webp",
+   "w": 1600,
+   "h": 900,
    "alt": "Suralu Mud Palace",
    "by": "Kavyashri hebbar",
    "licence": "CC BY-SA 4.0",
@@ -3917,6 +4947,8 @@
   {
    "src": "./photos/suralu.webp",
    "small": "./photos/suralu-s.webp",
+   "w": 1200,
+   "h": 675,
    "alt": "Suralu Mud Palace",
    "by": "Kavyashri hebbar",
    "licence": "CC BY-SA 4.0",
@@ -3925,6 +4957,8 @@
   {
    "src": "./photos/suralu-3.webp",
    "small": "./photos/suralu-3-s.webp",
+   "w": 1200,
+   "h": 675,
    "alt": "Suralu Mud Palace",
    "by": "Kavyashri hebbar",
    "licence": "CC BY-SA 4.0",
@@ -3935,6 +4969,8 @@
   {
    "src": "./photos/talamaddale.webp",
    "small": "./photos/talamaddale-s.webp",
+   "w": 960,
+   "h": 1343,
    "alt": "Talamaddale",
    "by": "Raguks at English Wikipedia",
    "licence": "Public domain",
@@ -3943,6 +4979,8 @@
   {
    "src": "./photos/talamaddale-2.webp",
    "small": "./photos/talamaddale-2-s.webp",
+   "w": 1200,
+   "h": 790,
    "alt": "Talamaddale",
    "by": "Ashay vb",
    "licence": "CC BY-SA 4.0",
@@ -3953,6 +4991,8 @@
   {
    "src": "./photos/tuluva.webp",
    "small": "./photos/tuluva-s.webp",
+   "w": 1600,
+   "h": 1068,
    "alt": "Tulu people, Tulu language",
    "by": "Lokesha kunchadka",
    "licence": "CC BY-SA 4.0",
@@ -3961,6 +5001,8 @@
   {
    "src": "./photos/tuluva-2.webp",
    "small": "./photos/tuluva-2-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Tulu people, Tulu language",
    "by": "Yakshitha",
    "licence": "CC BY-SA 4.0",
@@ -3969,6 +5011,8 @@
   {
    "src": "./photos/tuluva-3.webp",
    "small": "./photos/tuluva-3-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Tulu people, Tulu language",
    "by": "Yakshitha",
    "licence": "CC BY-SA 4.0",
@@ -3979,6 +5023,8 @@
   {
    "src": "./photos/uchila.webp",
    "small": "./photos/uchila-s.webp",
+   "w": 1600,
+   "h": 1200,
    "alt": "Uchila Mahalakshmi Temple",
    "by": "A Vinith Kumar",
    "licence": "CC BY-SA 4.0",
@@ -3987,6 +5033,8 @@
   {
    "src": "./photos/uchila-2.webp",
    "small": "./photos/uchila-2-s.webp",
+   "w": 810,
+   "h": 1080,
    "alt": "Uchila Mahalakshmi Temple",
    "by": "Prathvi Acharya",
    "licence": "CC0",
@@ -3995,6 +5043,8 @@
   {
    "src": "./photos/uchila-3.webp",
    "small": "./photos/uchila-3-s.webp",
+   "w": 1200,
+   "h": 554,
    "alt": "Uchila Mahalakshmi Temple",
    "by": "Dr Chandra Shekhara Shetty",
    "licence": "CC BY-SA 4.0",
@@ -4003,6 +5053,8 @@
   {
    "src": "./photos/uchila-4.webp",
    "small": "./photos/uchila-4-s.webp",
+   "w": 975,
+   "h": 1300,
    "alt": "Uchila Mahalakshmi Temple",
    "by": "Yakshitha",
    "licence": "CC BY-SA 4.0",
@@ -4013,6 +5065,8 @@
   {
    "src": "./photos/udupi-saree.webp",
    "small": "./photos/udupi-saree-s.webp",
+   "w": 1600,
+   "h": 1060,
    "alt": "Udupi saree",
    "by": "Mecheri prabhagaran weavers",
    "licence": "CC BY-SA 4.0",
@@ -4021,6 +5075,8 @@
   {
    "src": "./photos/udupi-saree-2.webp",
    "small": "./photos/udupi-saree-2-s.webp",
+   "w": 1101,
+   "h": 1300,
    "alt": "Udupi saree",
    "by": "Rishikachauhan1",
    "licence": "CC BY-SA 4.0",
@@ -4031,6 +5087,8 @@
   {
    "src": "./photos/ullal-dargah.webp",
    "small": "./photos/ullal-dargah-s.webp",
+   "w": 1600,
+   "h": 722,
    "alt": "Sayyid Madani Dargah, Ullal",
    "by": "ಗಣೇಶ್ ಎಂ",
    "licence": "CC BY-SA 4.0",
@@ -4039,6 +5097,8 @@
   {
    "src": "./photos/ullal-dargah-2.webp",
    "small": "./photos/ullal-dargah-2-s.webp",
+   "w": 1067,
+   "h": 1600,
    "alt": "Sayyid Madani Dargah, Ullal",
    "by": "Alok Saldanha",
    "licence": "CC BY-SA 4.0",
@@ -4047,6 +5107,8 @@
   {
    "src": "./photos/ullal-dargah-3.webp",
    "small": "./photos/ullal-dargah-3-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Sayyid Madani Dargah, Ullal",
    "by": "ಗಣೇಶ್ ಎಂ",
    "licence": "CC BY-SA 4.0",
@@ -4057,6 +5119,8 @@
   {
    "src": "./photos/urus.webp",
    "small": "./photos/urus-s.webp",
+   "w": 1067,
+   "h": 1600,
    "alt": "Urus at the dargahs",
    "by": "Alok Saldanha",
    "licence": "CC BY-SA 4.0",
@@ -4065,6 +5129,8 @@
   {
    "src": "./photos/urus-2.webp",
    "small": "./photos/urus-2-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Urus at the dargahs",
    "by": "Gopika T",
    "licence": "CC BY-SA 4.0",
@@ -4073,6 +5139,8 @@
   {
    "src": "./photos/urus-3.webp",
    "small": "./photos/urus-3-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Urus at the dargahs",
    "by": "Gopika T",
    "licence": "CC BY-SA 4.0",
@@ -4081,6 +5149,8 @@
   {
    "src": "./photos/urus-4.webp",
    "small": "./photos/urus-4-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Urus at the dargahs",
    "by": "ಗಣೇಶ್ ಎಂ",
    "licence": "CC BY-SA 4.0",
@@ -4091,6 +5161,8 @@
   {
    "src": "./photos/varanga-2.webp",
    "small": "./photos/varanga-2-s.webp",
+   "w": 1600,
+   "h": 997,
    "alt": "Varanga Kere Basadi",
    "by": "Chetankumar K R",
    "licence": "CC BY-SA 4.0",
@@ -4099,6 +5171,8 @@
   {
    "src": "./photos/varanga.webp",
    "small": "./photos/varanga-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Varanga Kere Basadi",
    "by": "Aseemalways",
    "licence": "CC BY 4.0",
@@ -4107,6 +5181,8 @@
   {
    "src": "./photos/varanga-3.webp",
    "small": "./photos/varanga-3-s.webp",
+   "w": 1006,
+   "h": 1300,
    "alt": "Varanga Kere Basadi",
    "by": "Prathvi Acharya",
    "licence": "CC BY-SA 4.0",
@@ -4115,6 +5191,8 @@
   {
    "src": "./photos/varanga-4.webp",
    "small": "./photos/varanga-4-s.webp",
+   "w": 1200,
+   "h": 795,
    "alt": "Varanga Kere Basadi",
    "by": "Kiran Vati K",
    "licence": "CC BY-SA 4.0",
@@ -4123,6 +5201,8 @@
   {
    "src": "./photos/varanga-5.webp",
    "small": "./photos/varanga-5-s.webp",
+   "w": 867,
+   "h": 1300,
    "alt": "Varanga Kere Basadi",
    "by": "Vasuki2rao",
    "licence": "CC BY-SA 4.0",
@@ -4133,6 +5213,8 @@
   {
    "src": "./photos/vishwakarma.webp",
    "small": "./photos/vishwakarma-s.webp",
+   "w": 1600,
+   "h": 900,
    "alt": "Vishwakarma artisans",
    "by": "SerChevalerie",
    "licence": "CC0",
@@ -4141,6 +5223,8 @@
   {
    "src": "./photos/vishwakarma-2.webp",
    "small": "./photos/vishwakarma-2-s.webp",
+   "w": 1200,
+   "h": 675,
    "alt": "Vishwakarma artisans",
    "by": "SerChevalerie",
    "licence": "CC0",
@@ -4149,6 +5233,8 @@
   {
    "src": "./photos/vishwakarma-3.webp",
    "small": "./photos/vishwakarma-3-s.webp",
+   "w": 975,
+   "h": 1300,
    "alt": "Vishwakarma artisans",
    "by": "Rajaramraok at English Wikipedia",
    "licence": "CC BY 3.0",
@@ -4157,6 +5243,8 @@
   {
    "src": "./photos/vishwakarma-4.webp",
    "small": "./photos/vishwakarma-4-s.webp",
+   "w": 1200,
+   "h": 803,
    "alt": "Vishwakarma artisans",
    "by": "Paul Mannix",
    "licence": "CC BY 2.0",
@@ -4165,6 +5253,8 @@
   {
    "src": "./photos/vishwakarma-5.webp",
    "small": "./photos/vishwakarma-5-s.webp",
+   "w": 1200,
+   "h": 795,
    "alt": "Vishwakarma artisans",
    "by": "Dineshkannambadi (talk) 16:40, 26 May 2008 (UTC)",
    "licence": "CC BY-SA 3.0",
@@ -4175,6 +5265,8 @@
   {
    "src": "./photos/vitlapindi.webp",
    "small": "./photos/vitlapindi-s.webp",
+   "w": 1600,
+   "h": 721,
    "alt": "Krishna Janmashtami and Vitla Pindi",
    "by": "KrishnaKumarKarthik (Dharwad)",
    "licence": "CC BY-SA 4.0",
@@ -4183,6 +5275,8 @@
   {
    "src": "./photos/vitlapindi-2.webp",
    "small": "./photos/vitlapindi-2-s.webp",
+   "w": 774,
+   "h": 1032,
    "alt": "Krishna Janmashtami and Vitla Pindi",
    "by": "Masruby123",
    "licence": "CC BY-SA 4.0",
@@ -4191,8 +5285,20 @@
  ],
  "yakshagana": [
   {
+   "src": "./photos/yakshagana-9.webp",
+   "small": "./photos/yakshagana-9-s.webp",
+   "w": 1600,
+   "h": 1064,
+   "alt": "Yakshagana",
+   "by": "Vandana bhat kaustubha",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Yakshagana_in_South_Canara,_Karnataka_(2022).jpg"
+  },
+  {
    "src": "./photos/yakshagana.webp",
    "small": "./photos/yakshagana-s.webp",
+   "w": 1200,
+   "h": 900,
    "alt": "Yakshagana",
    "by": "Hegades",
    "licence": "CC BY-SA 4.0",
@@ -4201,6 +5307,8 @@
   {
    "src": "./photos/yakshagana-2.webp",
    "small": "./photos/yakshagana-2-s.webp",
+   "w": 1064,
+   "h": 1600,
    "alt": "Yakshagana",
    "by": "Vandana bhat kaustubha",
    "licence": "CC BY-SA 4.0",
@@ -4209,6 +5317,8 @@
   {
    "src": "./photos/yakshagana-3.webp",
    "small": "./photos/yakshagana-3-s.webp",
+   "w": 1067,
+   "h": 1600,
    "alt": "Yakshagana",
    "by": "SKR808 Captures",
    "licence": "CC BY-SA 4.0",
@@ -4217,6 +5327,8 @@
   {
    "src": "./photos/yakshagana-4.webp",
    "small": "./photos/yakshagana-4-s.webp",
+   "w": 1200,
+   "h": 800,
    "alt": "Yakshagana",
    "by": "Hegades",
    "licence": "CC BY-SA 4.0",
@@ -4227,6 +5339,8 @@
   {
    "src": "./photos/zeenath-baksh.webp",
    "small": "./photos/zeenath-baksh-s.webp",
+   "w": 1600,
+   "h": 1385,
    "alt": "Zeenath Baksh Jumma Masjid, Mangaluru",
    "by": "Krishna Mohan",
    "licence": "CC BY-SA 4.0",
@@ -4235,6 +5349,8 @@
   {
    "src": "./photos/zeenath-baksh-2.webp",
    "small": "./photos/zeenath-baksh-2-s.webp",
+   "w": 1200,
+   "h": 800,
    "alt": "Zeenath Baksh Jumma Masjid, Mangaluru",
    "by": "Krishna Mohan",
    "licence": "CC BY-SA 4.0",
@@ -4243,6 +5359,8 @@
   {
    "src": "./photos/zeenath-baksh-3.webp",
    "small": "./photos/zeenath-baksh-3-s.webp",
+   "w": 997,
+   "h": 1300,
    "alt": "Zeenath Baksh Jumma Masjid, Mangaluru",
    "by": "Krishna Mohan",
    "licence": "CC BY-SA 4.0",
