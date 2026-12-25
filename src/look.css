@@ -155,3 +155,9 @@ footer{background:#1c2333;color:#e8ebf2}footer .wrap{padding-block:44px}footer h
 .logo .lgo{width:69px;height:62px;flex:none}.fmark .lgo{width:110px;height:99px;flex:none}
 @media(max-width:680px){.logo{gap:7px}.logo .lgo{width:64px;height:58px}}
 @media(max-width:359px){.logo{gap:4px}.logo .lgo{width:52px;height:47px}}
+@media(min-width:681px) and (max-width:1300px){.tbar{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}.twhen .tcell{grid-template-columns:minmax(0,1fr)}.twhen .tcell>svg{display:none}.field .dt em,.twhen .dt em{left:0}.twhen .btn{padding-inline:20px}}@media(min-width:681px) and (max-width:980px){.tbar{grid-template-columns:minmax(0,1fr)}}
+
+/* front page: one full-width photo that slides by itself */
+.show{height:clamp(480px,calc(100svh - 72px - 70px),820px)}.show .slide .shot,.show .slide img{width:100%;height:100%;object-fit:cover}.show+.tripbar{margin-top:-46px}
+@media(max-width:680px){.show{height:clamp(400px,62svh,540px);min-height:0}}
+@media(prefers-reduced-motion:reduce){.show .slide.in{animation:fadein .6s both!important}}
