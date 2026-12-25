@@ -3,7 +3,9 @@
 IF OBJECT_ID('dbo.users') IS NULL CREATE TABLE dbo.users (
   id uniqueidentifier NOT NULL CONSTRAINT pk_users PRIMARY KEY,
   email nvarchar(254) NOT NULL CONSTRAINT uq_users_email UNIQUE,
+  name nvarchar(60) NULL,
   created_at datetime2 NOT NULL CONSTRAINT df_users_created DEFAULT sysutcdatetime());
+IF COL_LENGTH('dbo.users', 'name') IS NULL ALTER TABLE dbo.users ADD name nvarchar(60) NULL;
 IF OBJECT_ID('dbo.login_codes') IS NULL CREATE TABLE dbo.login_codes (
   email nvarchar(254) NOT NULL CONSTRAINT pk_login_codes PRIMARY KEY,
   code_hash char(64) NOT NULL, sent_at bigint NOT NULL, tries int NOT NULL, hour_start bigint NOT NULL, hour_count int NOT NULL);

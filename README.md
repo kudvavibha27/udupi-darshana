@@ -1,6 +1,6 @@
 # Udupi Darshana, a travel app for Udupi
 
-Darshana is Sanskrit for seeing, or a holy sight. The symbol is a shankha, both a sea shell and a temple conch, before the setting sun and the waves, in two colours: maroon #7a0c20 and gold #e2b04a. It lives in `src/mark.js`; app icons and splash screens are in `assets/`. Check the name with a trademark search before launch. The internal app id is `in.udupidarshana.app`; it can never change after the first store upload.
+Darshana is Sanskrit for seeing, or a holy sight. The logo is `public/logo.webp`, made from the photos listed in `src/data/emblem.json` and shared under CC BY-SA 4.0. App icons and splash screens are in `assets/`. Check the name with a trademark search before launch. The internal app id is `in.udupidarshana.app`; it can never change after the first store upload.
 
 One codebase for the website, the Android app and the iOS app, with a database and a staff "control room".
 

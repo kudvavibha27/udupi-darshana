@@ -63,6 +63,10 @@ for (const [kind, make] of kinds) describe(kind, () => {
     let last; for (let i = 0; i < 9; i++) last = await call('/code', { phone: '98' + String(10000000 + i) }); expect(last.code).toBe('sms')
     expect((await call('/delete', {}, r.key)).s).toBe(200)
   })
+  test('signing up greets a new person by name, logging in later greets them again', async () => {
+    const email = mail('newbie'), go2 = async body => { clock += 61000; await call('/code', { email }); return (await call('/login', { email, code: box[email], ...body })).user }
+    expect(await go2({ name: '  Asha <b> ಶೆಟ್ಟಿ ' })).toMatchObject({ name: 'Asha b ಶೆಟ್ಟಿ', fresh: true }); expect(await go2({})).toMatchObject({ name: 'Asha b ಶೆಟ್ಟಿ', fresh: false }); expect((await go2({ name: 'Someone else' })).name).toBe('Asha b ಶೆಟ್ಟಿ')
+  })
   test('Google login opens the same account as the email, and a false ticket opens nothing', async () => {
     const e = await join('goog'); await go({ l: put([], 'trip:g', trip('g')) }, e); const r = await call('/login', { google: 'ok:' + mail('goog') }); expect(r.s).toBe(200); expect((await call('/sync', {}, r.key)).items.length).toBe(1); expect((await call('/login', { google: 'no' })).code).toBe('google')
   })

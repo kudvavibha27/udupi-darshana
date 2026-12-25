@@ -1,16 +1,9 @@
-// Honest captions. BORROW lends a related photo to a subject that has none of its own yet: [subject, photo number, caption].
-export const BORROW = {
-  'christmas': ['milagres', 1, 'Milagres Church, Kallianpur, lit for a feast'],
-  'beary': ['zeenath-baksh', 1, 'Tank of the Zeenath Baksh mosque, Mangaluru'],
-  'mahavir-jayanti': ['gommateshwara', 1, 'Bahubali of Karkala'],
-  'paryushana': ['chaturmukha', 1, 'Chaturmukha Basadi, Karkala'],
-  'jain-coast': ['varanga', 1, 'Lake temple at Varanga'],
-  'billava': ['koti-chennaya', 0, 'Koti Chennaya theme park, Karkala'],
-  'bunt': ['kambala', 1, 'A Kambala race'],
-  'shivalli': ['krishna-matha', 1, 'Sri Krishna Matha, Udupi'],
-  'kola-artists': ['bhuta-kola', 1, 'A performer at a bhuta kola'],
-  'vishwakarma': ['rathotsava', 1, 'Temple chariot, Udupi'],
-  'puddar': ['kesaru', 1, 'Paddy field in the rains'],
+// Every subject now has its own photo, so nothing is borrowed. Kept for a future subject: [subject, photo number, caption].
+export const BORROW = {}
+// Places with no free photo of their own yet. The card says what the picture really shows.
+export const NEARVIEW = {
+  belkal: 'Photo: forest in the Western Ghats', koosalli: 'Photo: Thombattu falls, in the same forests', metkalgudde: 'Photo: hills near Kollur', 'durga-falls': 'Photo: Yennehole river, near Karkala',
+  gavali: 'Photo: similar rock art in Goa', 'hebri-padmanabha': 'Photo: Sita river, near Hebri', 'byndoor-someshwara': 'Photo: Trasi beach, a short drive south', kaipunjalu: 'Photo: the shore near the dargah', basrur: 'Photo: Basrur on a map of 1639',
 }
 // Photos taken outside Udupi district, or that need a word of explanation.
 export const NOTE = {
@@ -23,5 +16,5 @@ export const NOTE = {
   'ramzan': 'Inside the Kutch Memon mosque, Mangaluru', 'ramzan-2': 'Prayer at the Kutch Memon mosque, Mangaluru', 'urus': 'The dargah at Ullal, near Mangaluru',
   'monti-fest': 'The statue of Our Lady at Milagres, Kallianpur', 'manasthambha': 'The pillar at Hiriyangadi, Karkala', 'konkani': 'Worship at the Venkataramana Temple, Karkala',
   'mogaveera': 'Malpe fishing harbour', 'mogaveera-2': 'Unloading the catch at Malpe', 'mogaveera-3': 'Trawlers at Malpe', 'kulala': 'A water pot of Tulu Nadu',
-  'mattu': 'Mattu gulla, the green brinjal of the village, and its sambar', 'vitlapindi': 'Krishna Janmashtami in Udupi', 'pajaka': 'Temple of Madhvacharya’s footprints',
+  'food-mattu': 'Mattu gulla, the green brinjal of the village, and its sambar', 'vitlapindi': 'Krishna Janmashtami in Udupi', 'pajaka': 'Temple of Madhvacharya’s footprints',
 }

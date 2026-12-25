@@ -105,6 +105,8 @@ export const same = (a, b) => { if (a.kind !== b.kind || Math.abs(Date.parse(a.f
 export function merge(own, off, news, offs, today) {
   const out = own.map(e => ({ ...e }))
   for (const o of off) { const e = out.find(x => same(x, o)); if (!e) { out.push(o); continue }
+    // firm: the organiser's own dates, which the district page has wrong
+    if (e.firm) { e.src = o.src; continue }
     if (!(o.from >= e.from && (o.to || o.from) <= (e.to || e.from))) { e.from = o.from; if (o.to) e.to = o.to; else delete e.to; delete e.confirm } else if (o.from === e.from) delete e.confirm
     e.src = o.src }
   for (const n of news) { const e = out.find(x => same(x, n)); if (!e) out.push(n); else if (!e.src) e.src = n.src }

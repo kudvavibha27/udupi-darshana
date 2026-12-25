@@ -81,16 +81,6 @@
    "by": "Nativeplants garden",
    "licence": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Agumbe_ghat_(85793).jpg"
-  },
-  {
-   "src": "./photos/agumbe-6.webp",
-   "small": "./photos/agumbe-6-s.webp",
-   "w": 731,
-   "h": 1300,
-   "alt": "Agumbe",
-   "by": "Nativeplants garden",
-   "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Agumbe_ghat_(10633).jpg"
   }
  ],
  "anantheshwara": [
@@ -167,16 +157,6 @@
    "source": "https://commons.wikimedia.org/wiki/File:Anegudde.jpg"
   },
   {
-   "src": "./photos/anegudde-4.webp",
-   "small": "./photos/anegudde-4-s.webp",
-   "w": 1200,
-   "h": 900,
-   "alt": "Anegudde Vinayaka",
-   "by": "Yakshitha",
-   "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Anegudde_Sri_Vinayaka_Temple.jpeg"
-  },
-  {
    "src": "./photos/anegudde-5.webp",
    "small": "./photos/anegudde-5-s.webp",
    "w": 1200,
@@ -241,10 +221,20 @@
  ],
  "attur-feast": [
   {
-   "src": "./photos/attur-feast.webp",
-   "small": "./photos/attur-feast-s.webp",
+   "src": "./photos/attur-feast-3.webp",
+   "small": "./photos/attur-feast-3-s.webp",
    "w": 1600,
    "h": 900,
+   "alt": "St Lawrence Feast, Attur",
+   "by": "Yakshitha",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Attur_Church_Karkala.jpg"
+  },
+  {
+   "src": "./photos/attur-feast.webp",
+   "small": "./photos/attur-feast-s.webp",
+   "w": 1200,
+   "h": 675,
    "alt": "St Lawrence Feast, Attur",
    "by": "Yakshitha",
    "licence": "CC BY-SA 4.0",
@@ -367,26 +357,6 @@
    "source": "https://commons.wikimedia.org/wiki/File:Barkur_Fort_02.jpg"
   },
   {
-   "src": "./photos/barkur-4.webp",
-   "small": "./photos/barkur-4-s.webp",
-   "w": 1200,
-   "h": 900,
-   "alt": "Barkur",
-   "by": "Rudolph.A.furtado",
-   "licence": "Public domain",
-   "source": "https://commons.wikimedia.org/wiki/File:Cultivated_paddy_fields(Barkur).JPG"
-  },
-  {
-   "src": "./photos/barkur-5.webp",
-   "small": "./photos/barkur-5-s.webp",
-   "w": 1200,
-   "h": 900,
-   "alt": "Barkur",
-   "by": "Rudolph.A.furtado",
-   "licence": "Public domain",
-   "source": "https://commons.wikimedia.org/wiki/File:Narrow_canals_through_coconut_plantations(Barkur).JPG"
-  },
-  {
    "src": "./photos/barkur-6.webp",
    "small": "./photos/barkur-6-s.webp",
    "w": 1200,
@@ -462,16 +432,6 @@
   }
  ],
  "belkal": [
-  {
-   "src": "./photos/belkal.webp",
-   "small": "./photos/belkal-s.webp",
-   "w": 1600,
-   "h": 1067,
-   "alt": "Belkal Theertha Falls",
-   "by": "Samson Joseph",
-   "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Western_ghats_waterfall.jpg"
-  },
   {
    "src": "./photos/belkal-2.webp",
    "small": "./photos/belkal-2-s.webp",
@@ -579,14 +539,14 @@
  ],
  "bisu": [
   {
-   "src": "./photos/bisu.webp",
-   "small": "./photos/bisu-s.webp",
-   "w": 1600,
-   "h": 1059,
+   "src": "./photos/bisu-4.webp",
+   "small": "./photos/bisu-4-s.webp",
+   "w": 1200,
+   "h": 803,
    "alt": "Bisu Parba",
-   "by": "Sanjeev ng",
+   "by": "BHARATHESHA ALASANDEMAJALU",
    "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Land_of_Green.jpg"
+   "source": "https://commons.wikimedia.org/wiki/File:Bisu_Kani.jpg"
   },
   {
    "src": "./photos/bisu-2.webp",
@@ -607,16 +567,6 @@
    "by": "BHARATHESHA ALASANDEMAJALU",
    "licence": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Bisu_Kani_-Bisu_Parba_is_a_new_year_and_harvest_festival_of_Tulunadu._It_marks_the_first_day_of_Paggu,_which_is_the_first_month_of_Tulu_calendar.jpg"
-  },
-  {
-   "src": "./photos/bisu-4.webp",
-   "small": "./photos/bisu-4-s.webp",
-   "w": 1200,
-   "h": 803,
-   "alt": "Bisu Parba",
-   "by": "BHARATHESHA ALASANDEMAJALU",
-   "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Bisu_Kani.jpg"
   }
  ],
  "bobbarya": [
@@ -671,26 +621,6 @@
    "by": "Navin Shetty Brahmavar",
    "licence": "CC BY-SA 3.0",
    "source": "https://commons.wikimedia.org/wiki/File:St_Mary's_Syrian_Cathedral_-_Brahmavar.jpg"
-  },
-  {
-   "src": "./photos/brahmavar-cathedral-2.webp",
-   "small": "./photos/brahmavar-cathedral-2-s.webp",
-   "w": 979,
-   "h": 1300,
-   "alt": "St Mary’s Orthodox Cathedral, Brahmavar",
-   "by": "Acharya Manasa",
-   "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Nature_of_Brahmavara.jpg"
-  },
-  {
-   "src": "./photos/brahmavar-cathedral-3.webp",
-   "small": "./photos/brahmavar-cathedral-3-s.webp",
-   "w": 1200,
-   "h": 900,
-   "alt": "St Mary’s Orthodox Cathedral, Brahmavar",
-   "by": "Rudolph.A.furtado",
-   "licence": "Public domain",
-   "source": "https://commons.wikimedia.org/wiki/File:Mabukal_bridge_viewd_from_East_side_of_farm_estate.23-1-08.JPG"
   }
  ],
  "bunt": [
@@ -771,10 +701,20 @@
  ],
  "christmas": [
   {
+   "src": "./photos/christmas-7.webp",
+   "small": "./photos/christmas-7-s.webp",
+   "w": 1280,
+   "h": 960,
+   "alt": "Christmas and kuswar",
+   "by": "Bailbeedu at English Wikipedia",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Milagres_Church%2C_Udupi.jpg"
+  },
+  {
    "src": "./photos/christmas.webp",
    "small": "./photos/christmas-s.webp",
-   "w": 1600,
-   "h": 1200,
+   "w": 1200,
+   "h": 900,
    "alt": "Christmas and kuswar",
    "by": "Kenneth John",
    "licence": "CC BY 3.0",
@@ -873,16 +813,6 @@
    "by": "Quantumquark (talk)",
    "licence": "CC BY 3.0",
    "source": "https://commons.wikimedia.org/wiki/File:MundkurNagaMandala.JPG"
-  },
-  {
-   "src": "./photos/dakkebali-2.webp",
-   "small": "./photos/dakkebali-2-s.webp",
-   "w": 1200,
-   "h": 563,
-   "alt": "Dakke Bali, Padubidri",
-   "by": "Mr anchan",
-   "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Nagarapanchami.jpg"
   }
  ],
  "devadiga": [
@@ -908,26 +838,6 @@
   }
  ],
  "dhare": [
-  {
-   "src": "./photos/dhare.webp",
-   "small": "./photos/dhare-s.webp",
-   "w": 1600,
-   "h": 1542,
-   "alt": "Dhare, the Tulu wedding",
-   "by": "Sannidhishetty",
-   "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Mangalorean_Wedding_Feast_Platter.jpg"
-  },
-  {
-   "src": "./photos/dhare-2.webp",
-   "small": "./photos/dhare-2-s.webp",
-   "w": 732,
-   "h": 1300,
-   "alt": "Dhare, the Tulu wedding",
-   "by": "Yakshitha",
-   "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Saree_and_Mangalsutra_offered_from_groom%27s_side_to_bride_during_ghost_marriage_ceremony.jpg"
-  },
   {
    "src": "./photos/dhare-3.webp",
    "small": "./photos/dhare-3-s.webp",
@@ -979,16 +889,6 @@
    "by": "Gpkp",
    "licence": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Dharmasthala_Temple,_Karnataka_(2025)_04.jpg"
-  },
-  {
-   "src": "./photos/dharmasthala-5.webp",
-   "small": "./photos/dharmasthala-5-s.webp",
-   "w": 979,
-   "h": 1300,
-   "alt": "Dharmasthala",
-   "by": "Gpkp",
-   "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Lalithodyana_park,_Dharmasthala_(2025)_16.jpg"
   }
  ],
  "duff": [
@@ -1053,26 +953,6 @@
    "by": "Ks-iri",
    "licence": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Yennehole_River.jpg"
-  },
-  {
-   "src": "./photos/durga-falls-2.webp",
-   "small": "./photos/durga-falls-2-s.webp",
-   "w": 1200,
-   "h": 676,
-   "alt": "Durga Falls",
-   "by": "Dinesh Valke from Thane, India",
-   "licence": "CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:..._Sita_River_(16026422668).jpg"
-  },
-  {
-   "src": "./photos/durga-falls-3.webp",
-   "small": "./photos/durga-falls-3-s.webp",
-   "w": 1200,
-   "h": 900,
-   "alt": "Durga Falls",
-   "by": "Suriwiki13",
-   "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:%27East_or_West,_Sunset_is_the_best!%27_-Phase_5.jpg"
   }
  ],
  "end-point": [
@@ -1097,16 +977,6 @@
    "source": "https://commons.wikimedia.org/wiki/File:Suvarna_river_udupi.jpg"
   },
   {
-   "src": "./photos/end-point-3.webp",
-   "small": "./photos/end-point-3-s.webp",
-   "w": 1126,
-   "h": 750,
-   "alt": "End Point, Manipal",
-   "by": "by ISD, MAHE Manipal",
-   "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:End_point_002.jpg"
-  },
-  {
    "src": "./photos/end-point-4.webp",
    "small": "./photos/end-point-4-s.webp",
    "w": 1200,
@@ -1115,28 +985,90 @@
    "by": "Suriwiki13",
    "licence": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:%27East_or_West,_Sunset_is_the_best!%27_-Phase_5.jpg"
-  },
+  }
+ ],
+ "ev-athletics": [
   {
-   "src": "./photos/end-point-5.webp",
-   "small": "./photos/end-point-5-s.webp",
+   "src": "./photos/ev-athletics.webp",
+   "small": "./photos/ev-athletics-s.webp",
+   "w": 1600,
+   "h": 1067,
+   "alt": "A runner at the start of a race",
+   "by": "Braden Collum",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Relay_runner_(Unsplash).jpg"
+  }
+ ],
+ "ev-ganesha": [
+  {
+   "src": "./photos/ev-ganesha.webp",
+   "small": "./photos/ev-ganesha-s.webp",
    "w": 1200,
+   "h": 1600,
+   "alt": "A clay Ganesha at home for the festival",
+   "by": "Redtigerxyz",
+   "licence": "CC BY 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Clay_Ganesh_Murti,_Ganesh_Chaturthi.JPG"
+  }
+ ],
+ "ev-run": [
+  {
+   "src": "./photos/ev-run.webp",
+   "small": "./photos/ev-run-s.webp",
+   "w": 1600,
+   "h": 817,
+   "alt": "Runners at a marathon",
+   "by": "Kushal Das from Pune, India",
+   "licence": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2008_Pune_Marathon_runners.jpg"
+  }
+ ],
+ "ev-shankara": [
+  {
+   "src": "./photos/ev-shankara.webp",
+   "small": "./photos/ev-shankara-s.webp",
+   "w": 1600,
    "h": 1200,
-   "alt": "End Point, Manipal",
-   "by": "SajjadF",
-   "licence": "CC BY-SA 3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Sunset_manipal.JPG"
+   "alt": "Adi Shankaracharya with his disciples",
+   "by": "Shishirdasika",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Adi_Shankaracharya_with_Disciples.jpg"
+  }
+ ],
+ "ev-triathlon": [
+  {
+   "src": "./photos/ev-triathlon.webp",
+   "small": "./photos/ev-triathlon-s.webp",
+   "w": 994,
+   "h": 660,
+   "alt": "The swim at a triathlon in Visakhapatnam",
+   "by": "Indian navy",
+   "licence": "GODL-India",
+   "source": "https://commons.wikimedia.org/wiki/File:Maiden_ENC_Triathlon_conducted_in_Visakhapatnam,_2016_(3).jpg"
+  }
+ ],
+ "ev-ugadi": [
+  {
+   "src": "./photos/ev-ugadi.webp",
+   "small": "./photos/ev-ugadi-s.webp",
+   "w": 1600,
+   "h": 1071,
+   "alt": "Ugadi sweet and sour mix with a lamp",
+   "by": "Kalyan Kanuri",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:A_Happy_Ugadi_puja_tray_Telugu_Hindu_New_Year_Vaisakhi.jpg"
   }
  ],
  "food-biryani": [
   {
    "src": "./photos/food-biryani.webp",
    "small": "./photos/food-biryani-s.webp",
-   "w": 1200,
-   "h": 1600,
+   "w": 1600,
+   "h": 1090,
    "alt": "Coastal biryani",
    "by": "Yakshitha",
    "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Mutton_Biriyani-Mangalore-Karnataka-DSC001.jpg"
+   "source": "https://commons.wikimedia.org/wiki/File:Chicken_Biriyani_at_Charcoals_Restaurant_,_Moodbidri_,_Mangalore.jpg"
   }
  ],
  "food-buns": [
@@ -1307,16 +1239,28 @@
    "source": "https://commons.wikimedia.org/wiki/File:Marwai_sukka_with_rice_ganji.jpg"
   }
  ],
+ "food-mattu": [
+  {
+   "src": "./photos/food-mattu.webp",
+   "small": "./photos/food-mattu-s.webp",
+   "w": 1200,
+   "h": 1600,
+   "alt": "Mattu Gulla huli",
+   "by": "ShruthiGauravAlva",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Udupi_style_Mattu_Gulla_Sambar_-My_Home_Bangalore-Karnataka-pic_12_Bisu.jpg"
+  }
+ ],
  "food-neer": [
   {
    "src": "./photos/food-neer.webp",
    "small": "./photos/food-neer-s.webp",
-   "w": 718,
-   "h": 1600,
+   "w": 1600,
+   "h": 1146,
    "alt": "Neer dosa",
    "by": "Yakshitha",
    "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Neer_Dosa(_Neer_Tellavu).jpg"
+   "source": "https://commons.wikimedia.org/wiki/File:Neer_Dosa_(%E0%B2%A8%E0%B3%80%E0%B2%B0%E0%B3%81_%E0%B2%A6%E0%B3%8B%E0%B2%B8%E0%B3%86).jpg"
   }
  ],
  "food-pathrode": [
@@ -1417,26 +1361,6 @@
    "by": "Nijgoykar",
    "licence": "CC BY-SA 3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Usgal1.jpg"
-  },
-  {
-   "src": "./photos/gavali-2.webp",
-   "small": "./photos/gavali-2-s.webp",
-   "w": 1200,
-   "h": 800,
-   "alt": "Gavali rock engravings",
-   "by": "Nijgoykar",
-   "licence": "CC BY-SA 3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Usgal2.jpg"
-  },
-  {
-   "src": "./photos/gavali-3.webp",
-   "small": "./photos/gavali-3-s.webp",
-   "w": 1200,
-   "h": 675,
-   "alt": "Gavali rock engravings",
-   "by": "Thombattu",
-   "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Thombattu_river.jpg"
   }
  ],
  "gokarna": [
@@ -1531,16 +1455,6 @@
    "by": "Subhashish Panigrahi",
    "licence": "CC BY-SA 3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Gomateswara_Bahubali_Karkala_Karnataka.jpg"
-  },
-  {
-   "src": "./photos/gommateshwara-5.webp",
-   "small": "./photos/gommateshwara-5-s.webp",
-   "w": 975,
-   "h": 1300,
-   "alt": "Gommateshwara, Karkala",
-   "by": "Orwinpinto890",
-   "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Gommateshwara_statue(_top_nature_view_).jpg"
   }
  ],
  "guliga": [
@@ -1583,16 +1497,6 @@
    "by": "Yakshitha",
    "licence": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:%E0%B2%97%E0%B3%81%E0%B2%B3%E0%B2%BF%E0%B2%97%E0%B3%86.jpg"
-  },
-  {
-   "src": "./photos/guliga-5.webp",
-   "small": "./photos/guliga-5-s.webp",
-   "w": 975,
-   "h": 1300,
-   "alt": "Guliga",
-   "by": "Yakshitha",
-   "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:%E0%B2%9A%E0%B2%BE%E0%B2%AE%E0%B3%81%E0%B2%82%E0%B2%A1%E0%B2%BF_%E0%B2%97%E0%B3%81%E0%B2%B3%E0%B2%BF%E0%B2%97_%E0%B2%A6%E0%B3%88%E0%B2%B5.jpg"
   }
  ],
  "hasta-shilpa": [
@@ -1637,16 +1541,6 @@
    "by": "Dinesh Valke from Thane, India",
    "licence": "CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:..._Sita_River_(16027804759).jpg"
-  },
-  {
-   "src": "./photos/hebri-padmanabha-2.webp",
-   "small": "./photos/hebri-padmanabha-2-s.webp",
-   "w": 1200,
-   "h": 800,
-   "alt": "Ananthapadmanabha, Hebri",
-   "by": "Dinesh Valke from Thane, India",
-   "licence": "CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Agumbe_Ghat_(53530471403).jpg"
   }
  ],
  "hero": [
@@ -1823,24 +1717,24 @@
    "by": "Chaitra. B. H.",
    "licence": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Horanadu_Annapurneshwari_Temple.jpg"
-  },
-  {
-   "src": "./photos/horanadu-3.webp",
-   "small": "./photos/horanadu-3-s.webp",
-   "w": 1200,
-   "h": 800,
-   "alt": "Horanadu",
-   "by": "Hari K Patibanda",
-   "licence": "CC BY 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:A_Small_Stream_in_Kalasa,_Near_Horanadu_(22099971756).jpg"
   }
  ],
  "hulivesha": [
   {
+   "src": "./photos/hulivesha-5.webp",
+   "small": "./photos/hulivesha-5-s.webp",
+   "w": 1200,
+   "h": 674,
+   "alt": "Hulivesha, the tiger dance",
+   "by": "Krishnaprashanthav",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Navaratri-Tiger_dance.jpg"
+  },
+  {
    "src": "./photos/hulivesha.webp",
    "small": "./photos/hulivesha-s.webp",
-   "w": 1600,
-   "h": 1067,
+   "w": 1200,
+   "h": 800,
    "alt": "Hulivesha, the tiger dance",
    "by": "Ashay vb",
    "licence": "CC BY-SA 4.0",
@@ -1875,16 +1769,6 @@
    "by": "Sangeetha N shet",
    "licence": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Huli_vesha.jpg"
-  },
-  {
-   "src": "./photos/hulivesha-5.webp",
-   "small": "./photos/hulivesha-5-s.webp",
-   "w": 1200,
-   "h": 674,
-   "alt": "Hulivesha, the tiger dance",
-   "by": "Krishnaprashanthav",
-   "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Navaratri-Tiger_dance.jpg"
   }
  ],
  "jain-coast": [
@@ -1992,36 +1876,6 @@
   }
  ],
  "kaipunjalu": [
-  {
-   "src": "./photos/kaipunjalu.webp",
-   "small": "./photos/kaipunjalu-s.webp",
-   "w": 1600,
-   "h": 1195,
-   "alt": "Kaipunjalu Dargah, Kapu",
-   "by": "Subhashish Panigrahi",
-   "licence": "CC BY-SA 3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Kaup_beach,_Udupi,_Karnataka_04.jpg"
-  },
-  {
-   "src": "./photos/kaipunjalu-2.webp",
-   "small": "./photos/kaipunjalu-2-s.webp",
-   "w": 975,
-   "h": 1300,
-   "alt": "Kaipunjalu Dargah, Kapu",
-   "by": "Rakshitha b kulal",
-   "licence": "CC0",
-   "source": "https://commons.wikimedia.org/wiki/File:Kaup_beach_1.jpg"
-  },
-  {
-   "src": "./photos/kaipunjalu-3.webp",
-   "small": "./photos/kaipunjalu-3-s.webp",
-   "w": 1200,
-   "h": 896,
-   "alt": "Kaipunjalu Dargah, Kapu",
-   "by": "Subhashish Panigrahi",
-   "licence": "CC BY-SA 3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Kaup_beach,_Udupi,_Karnataka_07.jpg"
-  },
   {
    "src": "./photos/kaipunjalu-4.webp",
    "small": "./photos/kaipunjalu-4-s.webp",
@@ -2281,26 +2135,6 @@
  ],
  "keddasa": [
   {
-   "src": "./photos/keddasa.webp",
-   "small": "./photos/keddasa-s.webp",
-   "w": 1600,
-   "h": 1068,
-   "alt": "Keddasa",
-   "by": "BHARATHESHA ALASANDEMAJALU",
-   "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Agriculture_Activity_in_Tulunadu.jpg"
-  },
-  {
-   "src": "./photos/keddasa-2.webp",
-   "small": "./photos/keddasa-2-s.webp",
-   "w": 1200,
-   "h": 801,
-   "alt": "Keddasa",
-   "by": "BHARATHESHA ALASANDEMAJALU",
-   "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Agriculture_Activity_in_Tulunadu1.jpg"
-  },
-  {
    "src": "./photos/keddasa-3.webp",
    "small": "./photos/keddasa-3-s.webp",
    "w": 1200,
@@ -2331,16 +2165,6 @@
    "by": "Rudolph.A.furtado",
    "licence": "Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:Cultivated_paddy_fields(Barkur).JPG"
-  },
-  {
-   "src": "./photos/kesaru-2.webp",
-   "small": "./photos/kesaru-2-s.webp",
-   "w": 1200,
-   "h": 900,
-   "alt": "Kesaru Gadde games",
-   "by": "Yakshitha",
-   "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Paddy_field_in_Moodukonaje_,_Mangalore_3.jpg"
   },
   {
    "src": "./photos/kesaru-3.webp",
@@ -2487,16 +2311,6 @@
    "by": "Dhruv Agarwal",
    "licence": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Boat_in_Backwaters.jpg"
-  },
-  {
-   "src": "./photos/kodi-bengre-3.webp",
-   "small": "./photos/kodi-bengre-3-s.webp",
-   "w": 1200,
-   "h": 900,
-   "alt": "Kodi Bengre",
-   "by": "Prajna gopal",
-   "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Kayaking1.jpg"
   }
  ],
  "kola-artists": [
@@ -2615,16 +2429,6 @@
    "source": "https://commons.wikimedia.org/wiki/File:Shree_Venkataramana_Temple_.jpg"
   },
   {
-   "src": "./photos/konkani-2.webp",
-   "small": "./photos/konkani-2-s.webp",
-   "w": 1200,
-   "h": 605,
-   "alt": "Konkani families",
-   "by": "Rohan Pinto",
-   "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Mackerel_unloaded_on_Gangolli_Bunder.jpg"
-  },
-  {
    "src": "./photos/konkani-3.webp",
    "small": "./photos/konkani-3-s.webp",
    "w": 1200,
@@ -2633,16 +2437,6 @@
    "by": "Rohan Pinto",
    "licence": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Immaculate_Conception_Church,_Gangolli.jpg"
-  },
-  {
-   "src": "./photos/konkani-4.webp",
-   "small": "./photos/konkani-4-s.webp",
-   "w": 975,
-   "h": 1300,
-   "alt": "Konkani families",
-   "by": "Dvellakat",
-   "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:The_deepa_vahi_Venkitaramana_temple,.JPG"
   },
   {
    "src": "./photos/konkani-5.webp",
@@ -2665,26 +2459,6 @@
    "by": "Avinash shettigar",
    "licence": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Thombattu_falls.jpg"
-  },
-  {
-   "src": "./photos/koosalli-2.webp",
-   "small": "./photos/koosalli-2-s.webp",
-   "w": 1200,
-   "h": 900,
-   "alt": "Koosalli Falls",
-   "by": "Avinash shettigar",
-   "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Thombattu_falls1.jpg"
-  },
-  {
-   "src": "./photos/koosalli-3.webp",
-   "small": "./photos/koosalli-3-s.webp",
-   "w": 1200,
-   "h": 675,
-   "alt": "Koosalli Falls",
-   "by": "Thombattu",
-   "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Thombattu_river.jpg"
   }
  ],
  "koraga": [
@@ -2791,16 +2565,6 @@
    "by": "Ashwini Devadigha",
    "licence": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Photo_of_Kalyani_of_Kotilingeshwar_Temple.Koteshwara-3.jpg"
-  },
-  {
-   "src": "./photos/koteshwara-5.webp",
-   "small": "./photos/koteshwara-5-s.webp",
-   "w": 971,
-   "h": 1300,
-   "alt": "Kotilingeshwara, Koteshwara",
-   "by": "Nischitha H S",
-   "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Kotilingeshwara_temple.JPG"
   }
  ],
  "koti-chennaya": [
@@ -3107,16 +2871,6 @@
    "source": "https://commons.wikimedia.org/wiki/File:Mannada_Kara_(Earthen_Water_Pot).jpg"
   },
   {
-   "src": "./photos/kulala-2.webp",
-   "small": "./photos/kulala-2-s.webp",
-   "w": 1200,
-   "h": 799,
-   "alt": "Kulala, the potters",
-   "by": "BHARATHESHA ALASANDEMAJALU",
-   "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Traditional_pottery_and_preparation_of_clay_ritual_offerings_at_Surya_Temple_(1).jpg"
-  },
-  {
    "src": "./photos/kulala-3.webp",
    "small": "./photos/kulala-3-s.webp",
    "w": 1200,
@@ -3149,27 +2903,17 @@
    "source": "https://commons.wikimedia.org/wiki/File:Kunjarugiri-08.jpg"
   },
   {
-   "src": "./photos/kunjarugiri-3.webp",
-   "small": "./photos/kunjarugiri-3-s.webp",
+   "src": "./photos/kunjarugiri-4.webp",
+   "small": "./photos/kunjarugiri-4-s.webp",
    "w": 1200,
-   "h": 900,
+   "h": 798,
    "alt": "Kunjarugiri",
-   "by": "Arpitha05",
+   "by": "Mahaveer Indra",
    "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Kunjarugiri-16.jpg"
+   "source": "https://commons.wikimedia.org/wiki/File:Parashurama_Temple_Parashurama_Giri,_Udupi.jpg"
   }
  ],
  "lakshadeepotsava": [
-  {
-   "src": "./photos/lakshadeepotsava.webp",
-   "small": "./photos/lakshadeepotsava-s.webp",
-   "w": 900,
-   "h": 1600,
-   "alt": "Lakshadeepotsava",
-   "by": "Sansshetty17",
-   "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Ever_Burning_diya_next_to.jpg"
-  },
   {
    "src": "./photos/lakshadeepotsava-2.webp",
    "small": "./photos/lakshadeepotsava-2-s.webp",
@@ -3181,14 +2925,14 @@
    "source": "https://commons.wikimedia.org/wiki/File:Sri_krishna_Math,_Udupi,_karnataka.jpg"
   },
   {
-   "src": "./photos/lakshadeepotsava-3.webp",
-   "small": "./photos/lakshadeepotsava-3-s.webp",
-   "w": 1200,
-   "h": 675,
+   "src": "./photos/lakshadeepotsava.webp",
+   "small": "./photos/lakshadeepotsava-s.webp",
+   "w": 900,
+   "h": 1600,
    "alt": "Lakshadeepotsava",
-   "by": "Outlander07",
+   "by": "Sansshetty17",
    "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Udupi_Sri_krishna_matha_Temple_pond.jpg"
+   "source": "https://commons.wikimedia.org/wiki/File:Ever_Burning_diya_next_to.jpg"
   }
  ],
  "mahamastaka": [
@@ -3231,16 +2975,6 @@
    "by": "Pratyk321",
    "licence": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Mahamastakabhisheka_-_Gommateshwara_statue_(1).jpg"
-  },
-  {
-   "src": "./photos/mahamastaka-5.webp",
-   "small": "./photos/mahamastaka-5-s.webp",
-   "w": 1200,
-   "h": 1272,
-   "alt": "Mahamastakabhisheka",
-   "by": "Pratyk321",
-   "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Mahamastakabhisheka_-_Gommateshwara_statue_(1)-01.jpg"
   },
   {
    "src": "./photos/mahamastaka-6.webp",
@@ -3407,16 +3141,6 @@
    "by": "KshitizBathwal",
    "licence": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Malpe_Sea_Walk.jpg"
-  },
-  {
-   "src": "./photos/malpe-seawalk-5.webp",
-   "small": "./photos/malpe-seawalk-5-s.webp",
-   "w": 1200,
-   "h": 900,
-   "alt": "Malpe Sea Walk",
-   "by": "Rudolph.A.furtado",
-   "licence": "Public domain",
-   "source": "https://commons.wikimedia.org/wiki/File:Fishing_trawlers(Malpe).JPG"
   }
  ],
  "manasthambha": [
@@ -3609,24 +3333,24 @@
  ],
  "maravanthe": [
   {
+   "src": "./photos/maravanthe-4.webp",
+   "small": "./photos/maravanthe-4-s.webp",
+   "w": 1600,
+   "h": 1059,
+   "alt": "Maravanthe",
+   "by": "Ashwin Kumar from Bangalore, India",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Maravanthe_Beach_(8321056203).jpg"
+  },
+  {
    "src": "./photos/maravanthe.webp",
    "small": "./photos/maravanthe-s.webp",
-   "w": 1600,
-   "h": 398,
+   "w": 1200,
+   "h": 299,
    "alt": "Maravanthe",
    "by": "Ashwin Kumar from Bangalore, India",
    "licence": "CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Maravanthe_Beach_(8321045399).jpg"
-  },
-  {
-   "src": "./photos/maravanthe-2.webp",
-   "small": "./photos/maravanthe-2-s.webp",
-   "w": 1200,
-   "h": 561,
-   "alt": "Maravanthe",
-   "by": "JosephAssisFernandes",
-   "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Maravanthe_Beach_5.jpg"
   },
   {
    "src": "./photos/maravanthe-3.webp",
@@ -3637,45 +3361,45 @@
    "by": "JosephAssisFernandes",
    "licence": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Maravanthe_Beach_7.jpg"
+  },
+  {
+   "src": "./photos/maravanthe-5.webp",
+   "small": "./photos/maravanthe-5-s.webp",
+   "w": 1200,
+   "h": 762,
+   "alt": "Maravanthe",
+   "by": "Bharath Badakere",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Maravanthe_Beach.jpg"
   }
  ],
  "mattu": [
   {
-   "src": "./photos/mattu.webp",
-   "small": "./photos/mattu-s.webp",
+   "src": "./photos/mattu-3.webp",
+   "small": "./photos/mattu-3-s.webp",
    "w": 1200,
-   "h": 1600,
-   "alt": "Mattu Gulla huli",
-   "by": "ShruthiGauravAlva",
+   "h": 904,
+   "alt": "Mattu Beach and Mattu Gulla fields",
+   "by": "Akshitha achar",
    "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Udupi_style_Mattu_Gulla_Sambar_-My_Home_Bangalore-Karnataka-pic_12_Bisu.jpg"
+   "source": "https://commons.wikimedia.org/wiki/File:Mattu_beach.jpg"
   },
   {
    "src": "./photos/mattu-2.webp",
    "small": "./photos/mattu-2-s.webp",
    "w": 1200,
    "h": 800,
-   "alt": "Mattu Gulla huli",
+   "alt": "Mattu Beach and Mattu Gulla fields",
    "by": "Ashwin Bhat Kemthuru",
    "licence": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Mattu_Beach,_Udupi,_Karnataka,_India,_(2017).jpg"
-  },
-  {
-   "src": "./photos/mattu-3.webp",
-   "small": "./photos/mattu-3-s.webp",
-   "w": 1200,
-   "h": 904,
-   "alt": "Mattu Gulla huli",
-   "by": "Akshitha achar",
-   "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Mattu_beach.jpg"
   },
   {
    "src": "./photos/mattu-4.webp",
    "small": "./photos/mattu-4-s.webp",
    "w": 1200,
    "h": 800,
-   "alt": "Mattu Gulla huli",
+   "alt": "Mattu Beach and Mattu Gulla fields",
    "by": "Ashwin Bhat Kemthuru",
    "licence": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Backwaters,_Mattu,_Udupi,_Karnataka,_India,_(2017)_1.jpg"
@@ -3704,26 +3428,6 @@
   }
  ],
  "metkalgudde": [
-  {
-   "src": "./photos/metkalgudde-3.webp",
-   "small": "./photos/metkalgudde-3-s.webp",
-   "w": 1600,
-   "h": 1200,
-   "alt": "Metkalgudde",
-   "by": "Frozenivy",
-   "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Mountain_ranges,_Western_Ghats.jpg"
-  },
-  {
-   "src": "./photos/metkalgudde.webp",
-   "small": "./photos/metkalgudde-s.webp",
-   "w": 1200,
-   "h": 900,
-   "alt": "Metkalgudde",
-   "by": "Avinash shettigar",
-   "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Thombattu_falls.jpg"
-  },
   {
    "src": "./photos/metkalgudde-2.webp",
    "small": "./photos/metkalgudde-2-s.webp",
@@ -3829,16 +3533,6 @@
    "source": "https://commons.wikimedia.org/wiki/File:KULAMAHASTRI_TEMPLE(Mogaveera_temple).JPG"
   },
   {
-   "src": "./photos/mogaveera-5.webp",
-   "small": "./photos/mogaveera-5-s.webp",
-   "w": 1200,
-   "h": 568,
-   "alt": "Mogaveera, people of the sea",
-   "by": "Rudolph.A.furtado",
-   "licence": "CC BY 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Mogaveera_Kula_Maha_Sthree_Amma_temple_illuminated_at_night..jpg"
-  },
-  {
    "src": "./photos/mogaveera-6.webp",
    "small": "./photos/mogaveera-6-s.webp",
    "w": 1200,
@@ -3893,16 +3587,6 @@
    "source": "https://commons.wikimedia.org/wiki/File:Thousand_pillar_basatiview.JPG"
   },
   {
-   "src": "./photos/moodbidri-2.webp",
-   "small": "./photos/moodbidri-2-s.webp",
-   "w": 1200,
-   "h": 900,
-   "alt": "Moodbidri",
-   "by": "Dvellakat",
-   "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Thousand_pillar_basati_pillars.JPG"
-  },
-  {
    "src": "./photos/moodbidri-3.webp",
    "small": "./photos/moodbidri-3-s.webp",
    "w": 1200,
@@ -3911,16 +3595,6 @@
    "by": "Orwinpinto890",
    "licence": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Thousand_pillar_Temple_moodbidri.jpg"
-  },
-  {
-   "src": "./photos/moodbidri-4.webp",
-   "small": "./photos/moodbidri-4-s.webp",
-   "w": 1200,
-   "h": 900,
-   "alt": "Moodbidri",
-   "by": "Dvellakat",
-   "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Thousand_pillar_basati_another_view.JPG"
   },
   {
    "src": "./photos/moodbidri-5.webp",
@@ -3973,16 +3647,6 @@
    "by": "Hithesh Karkera",
    "licence": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:%E0%B2%B8%E0%B2%B6%E0%B2%BF%E0%B2%B9%E0%B2%BF%E0%B2%A4%E0%B3%8D%E0%B2%B2%E0%B3%81_%E0%B2%95%E0%B2%A1%E0%B2%B2%E0%B3%8D.jpg"
-  },
-  {
-   "src": "./photos/mulki-surf-5.webp",
-   "small": "./photos/mulki-surf-5-s.webp",
-   "w": 780,
-   "h": 1040,
-   "alt": "Mulki Surfing",
-   "by": "Meghana venugopal",
-   "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Beach_sasihitlu.jpg"
   }
  ],
  "murudeshwar": [
@@ -4061,16 +3725,6 @@
    "source": "https://commons.wikimedia.org/wiki/File:Stones_slabs_with_relief_of_the_snake_deity_Naga_in_the_Rameshwara_Temple_at_Keladi.jpg"
   },
   {
-   "src": "./photos/nagaradhane-3.webp",
-   "small": "./photos/nagaradhane-3-s.webp",
-   "w": 975,
-   "h": 1300,
-   "alt": "Nagaradhane and Ashlesha Bali",
-   "by": "VIBHORSHARM",
-   "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Naga_Stone.jpg"
-  },
-  {
    "src": "./photos/nagaradhane-4.webp",
    "small": "./photos/nagaradhane-4-s.webp",
    "w": 1200,
@@ -4143,16 +3797,6 @@
    "by": "Stanyserra",
    "licence": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Kshitija_Nesara_Dhama%2C_Byndoor.jpg"
-  },
-  {
-   "src": "./photos/ottinene-2.webp",
-   "small": "./photos/ottinene-2-s.webp",
-   "w": 1200,
-   "h": 274,
-   "alt": "Ottinene viewpoint",
-   "by": "Jackson",
-   "licence": "CC BY 3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Saurpanika_river_Arabian_Sea_Kundapur.jpg"
   }
  ],
  "padmashali": [
@@ -4178,6 +3822,16 @@
   }
  ],
  "padubidri": [
+  {
+   "src": "./photos/padubidri-4.webp",
+   "small": "./photos/padubidri-4-s.webp",
+   "w": 731,
+   "h": 1300,
+   "alt": "Padubidri Blue Flag Beach",
+   "by": "Sangeetha N shet",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Blue_Flag_Beach.jpg"
+  },
   {
    "src": "./photos/padubidri.webp",
    "small": "./photos/padubidri-s.webp",
@@ -4207,16 +3861,6 @@
    "by": "Sathyaprasad Pai",
    "licence": "CC0",
    "source": "https://commons.wikimedia.org/wiki/File:Padubidri_Blue_Flag_Beach.jpg"
-  },
-  {
-   "src": "./photos/padubidri-4.webp",
-   "small": "./photos/padubidri-4-s.webp",
-   "w": 731,
-   "h": 1300,
-   "alt": "Padubidri Blue Flag Beach",
-   "by": "Sangeetha N shet",
-   "licence": "CC0",
-   "source": "https://commons.wikimedia.org/wiki/File:Blue_Flag_Beach.jpg"
   }
  ],
  "padukere": [
@@ -4379,16 +4023,6 @@
    "source": "https://commons.wikimedia.org/wiki/File:Chaturmukha_Basadi,_Karkala.jpg"
   },
   {
-   "src": "./photos/paryushana-3.webp",
-   "small": "./photos/paryushana-3-s.webp",
-   "w": 681,
-   "h": 1024,
-   "alt": "Paryushana and Dashalakshana",
-   "by": "No machine-readable author provided. Shivanayak assumed (based on copyright clai",
-   "licence": "CC BY-SA 2.5",
-   "source": "https://commons.wikimedia.org/wiki/File:Karkala_kshetrapalaka.jpg"
-  },
-  {
    "src": "./photos/paryushana-4.webp",
    "small": "./photos/paryushana-4-s.webp",
    "w": 1200,
@@ -4425,16 +4059,6 @@
  ],
  "puddar": [
   {
-   "src": "./photos/puddar.webp",
-   "small": "./photos/puddar-s.webp",
-   "w": 1600,
-   "h": 1200,
-   "alt": "Puddar, the new rice",
-   "by": "Yakshitha",
-   "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Paddy_field_in_Moodukonaje_,_Mangalore_2.jpg"
-  },
-  {
    "src": "./photos/puddar-2.webp",
    "small": "./photos/puddar-2-s.webp",
    "w": 1200,
@@ -4443,6 +4067,16 @@
    "by": "BHARATHESHA ALASANDEMAJALU",
    "licence": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Agriculture_Activity_in_Tulunadu2.jpg"
+  },
+  {
+   "src": "./photos/puddar-3.webp",
+   "small": "./photos/puddar-3-s.webp",
+   "w": 1200,
+   "h": 801,
+   "alt": "Puddar, the new rice",
+   "by": "BHARATHESHA ALASANDEMAJALU",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Agriculture_Activity_in_Tulunadu.jpg"
   }
  ],
  "ramzan": [
@@ -4595,16 +4229,6 @@
    "by": "User:kensplanet",
    "licence": "Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:Mangalorean_Catholic_sado.JPG"
-  },
-  {
-   "src": "./photos/roce-2.webp",
-   "small": "./photos/roce-2-s.webp",
-   "w": 1200,
-   "h": 900,
-   "alt": "Roce, before the wedding",
-   "by": "Kenneth John",
-   "licence": "CC BY 3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Kuswar_in_Bombay.jpg"
   }
  ],
  "saligrama-kayak": [
@@ -4785,16 +4409,6 @@
    "by": "Ashok Prabhakaran from Chennai, India",
    "licence": "CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Udupi_Sri_Krishna_Matha_Temple.jpg"
-  },
-  {
-   "src": "./photos/shivalli-3.webp",
-   "small": "./photos/shivalli-3-s.webp",
-   "w": 1080,
-   "h": 486,
-   "alt": "Shivalli Brahmins",
-   "by": "MatrixInDWD",
-   "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Udupi_Sri_Krishna_Matha_during_Paryaya_festival.jpg"
   }
  ],
  "someshwara-wls": [
@@ -4999,16 +4613,6 @@
    "source": "https://commons.wikimedia.org/wiki/File:Folk_Cuisine_in_Tulu_Nadu.jpg"
   },
   {
-   "src": "./photos/tuluva-2.webp",
-   "small": "./photos/tuluva-2-s.webp",
-   "w": 1200,
-   "h": 900,
-   "alt": "Tulu people, Tulu language",
-   "by": "Yakshitha",
-   "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Paddy_field_in_Moodukonaje_,_Mangalore_2.jpg"
-  },
-  {
    "src": "./photos/tuluva-3.webp",
    "small": "./photos/tuluva-3-s.webp",
    "w": 1200,
@@ -5063,14 +4667,14 @@
  ],
  "udupi-saree": [
   {
-   "src": "./photos/udupi-saree.webp",
-   "small": "./photos/udupi-saree-s.webp",
+   "src": "./photos/udupi-saree-3.webp",
+   "small": "./photos/udupi-saree-3-s.webp",
    "w": 1600,
-   "h": 1060,
+   "h": 1200,
    "alt": "Udupi saree",
-   "by": "Mecheri prabhagaran weavers",
+   "by": "Suyash.dwivedi",
    "licence": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Weaver_mahesh.jpg"
+   "source": "https://commons.wikimedia.org/wiki/File:Handloom_Weaver_in_an_exhibition_3.jpg"
   },
   {
    "src": "./photos/udupi-saree-2.webp",

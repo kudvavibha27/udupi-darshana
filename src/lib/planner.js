@@ -66,7 +66,8 @@ export function makePlan(opt) {
   for (let d = 0; d < days; d++) {
     const date = addDays(start, d), limit = PACE[pace], fixed = wants.filter(w => w.date === date).map(w => opt.extra[w.id])
     const ok = p => !used.has(p.id) && !p.noplan && (!p.worship || holy.includes(p.worship)) && !(p.sea && seaClosed(date)) && !(p.trek && (elders || kids || seaClosed(date)))
-    const pool = [...PLACES, ...(nearby ? NEARBY : [])].filter(ok)
+    // On a long stay the district's places run out, and the day trips to neighbouring districts begin.
+    let pool = [...PLACES, ...(nearby ? NEARBY : [])].filter(ok); if (!pool.length) pool = NEARBY.filter(ok)
     if (!pool.length && !fixed.length) { out.push({ date, stops: [] }); continue }
     let chosen = [...fixed]
     const seeds = pool.sort((a, c) => score(c) + owed(c) - score(a) - owed(a))

@@ -24,7 +24,7 @@ test('a full run finds, corrects and keeps order', async () => {
   const o = await run({ fetchText: net(), now }), e = n => o.events.find(x => x.name === n)
   expect(o.sources.every(s => s.ok)).toBe(true)
   expect(e('Malpe Food Fest')).toMatchObject({ place: 'Malpe Beach', from: '2026-12-26', to: '2026-12-27', src: { name: 'News Karnataka' } })
-  expect(e('Mahamastakabhisheka')).toMatchObject({ id: 'ev-mahamastaka', from: '2027-02-08', to: '2027-02-28', big: 1 })
+  expect(e('Mahamastakabhisheka')).toMatchObject({ id: 'ev-mahamastaka', from: '2027-02-18', to: '2027-02-28', big: 1 })
   expect(e('Saptotsava')).toMatchObject({ from: '2027-01-10', to: '2027-01-15' })
   expect(o.events.filter(x => /miyar|adve|yermal|badagabettu|kadandale/i.test(x.name)).length).toBe(5)
   expect(o.events.filter(x => /christmas/i.test(x.name)).map(x => x.from)).toEqual(['2026-12-24', '2027-12-25'])

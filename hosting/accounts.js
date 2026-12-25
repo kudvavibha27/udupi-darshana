@@ -54,10 +54,10 @@ export function accounts({ store, mail, sms, google, smsDay = 300, secret, now =
     return { key: email, show: showOf(email) }
   }
   r.post('/login', go(async q => {
-    const p = q.body?.google ? await ticket(q) : q.body?.pass ? byPass(q) : await byCode(q), user = await store.user(p.key), made = await enter(user.id)
+    const p = q.body?.google ? await ticket(q) : q.body?.pass ? byPass(q) : await byCode(q), name = String(q.body?.name || '').replace(/[<>\p{Cc}]/gu, '').replace(/\s+/g, ' ').trim().slice(0, 60), user = await store.user(p.key, name), made = await enter(user.id)
     // The nameless account this device used until now is no longer needed; its trips are sent again under the new login.
     if (q.get('authorization')) { const g = await store.session(keyOf(q)).catch(() => null); if (g?.email.startsWith('guest:')) await store.dropUser(g.id, g.email) }
-    return { key: made, user: { id: user.id, email: p.show } }
+    return { key: made, user: { id: user.id, email: p.show, name: user.name || '', fresh: !!user.fresh } }
   }))
   // Without a login a device still gets a place in the database: a random number, no name and no address.
   r.post('/guest', go(async q => { if (busy('g' + q.ip, 60)) throw no(429, 'rate', 'Too many tries'); const u = await store.user('guest:' + randomBytes(16).toString('hex')); return { key: await enter(u.id), user: { id: u.id, guest: true } } }))
@@ -67,7 +67,7 @@ export function accounts({ store, mail, sms, google, smsDay = 300, secret, now =
   r.use((q, s) => s.status(404).json({ code: 'bad' })); r.use((e, q, s, next) => s.status(400).json({ code: 'bad' }))
   return r
 }
-export const letter = code => ({ subject: `${code} is your Udupi Darshana code`, text: `Your Udupi Darshana code is ${code}\n\nType it in the app to log in. It works for 10 minutes.\nIf you did not ask for it, you can ignore this email.`, html: `<div style="font-family:Arial,sans-serif;max-width:460px;color:#1b1718"><h2 style="color:#7a0c20">Udupi Darshana</h2><p>Your code is</p><p style="font-size:32px;font-weight:bold;letter-spacing:6px;margin:8px 0">${code}</p><p>Type it in the app to log in. It works for 10 minutes.</p><p style="color:#666">If you did not ask for it, you can ignore this email.</p></div>` })
+export const letter = code => ({ subject: `${code} is your Udupi Darshana code`, text: `Your Udupi Darshana code is ${code}\n\nType it in the app to log in. It works for 10 minutes.\nIf you did not ask for it, you can ignore this email.`, html: `<div style="font-family:Arial,sans-serif;max-width:460px;color:#1b1718"><h2 style="color:#a5132c">Udupi Darshana</h2><p>Your code is</p><p style="font-size:32px;font-weight:bold;letter-spacing:6px;margin:8px 0">${code}</p><p>Type it in the app to log in. It works for 10 minutes.</p><p style="color:#666">If you did not ask for it, you can ignore this email.</p></div>` })
 // Settings come from the hosting panel. With any of them missing, the website runs as before and simply has no login.
 export async function fromSettings(env, tables) {
   const need = ['DB_SERVER', 'DB_NAME', 'DB_USER', 'DB_PASSWORD'], missing = need.filter(k => !env[k])

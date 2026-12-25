@@ -15,17 +15,17 @@ export const me = () => store.get('me', null)?.user || null
 export const startGuest = async () => { const { key, user } = await call('guest', {}); store.set('me', { key, user }); return user }
 // Apple allows Google login only beside Apple's own, so the iPhone app offers the other ways.
 export const loginWays = () => { const { ways, google } = store.get('login-ways', { ways: [], google: '' }); return { google, ways: ways.filter(w => w !== 'google' || (google && window.Capacitor?.getPlatform?.() !== 'ios')) } }
-const enter = async body => { const { key, user } = await call('login', body); store.set('me', { key, user }); return user }
+const enter = async body => { const { key, user } = await call('login', body); store.set('me', { key, user: { id: user.id, email: user.email, name: user.name || '' } }); return user }
 export const sendCode = to => call('code', to)
-export const enterCode = (to, code) => enter({ ...to, code })
+export const enterCode = (to, code, name) => enter({ ...to, code, ...(name ? { name } : {}) })
 export const enterGoogle = ticket => enter({ google: ticket })
 // Google's own button. Its script loads only when a login page is open.
 let gsi
-export async function googleButton(el, onTicket) {
+export async function googleButton(el, onTicket, up) {
   const { google } = loginWays()
   gsi ||= new Promise((ok, no) => { const s = document.createElement('script'); s.src = 'https://accounts.google.com/gsi/client'; s.onload = ok; s.onerror = () => { gsi = null; s.remove(); no(new Error('Google did not open. Check your internet and try again.')) }; document.head.append(s) })
   await gsi; const g = window.google.accounts.id
-  g.initialize({ client_id: google, callback: r => onTicket(r.credential), ux_mode: 'popup' }); g.renderButton(el, { theme: 'outline', size: 'large', text: 'continue_with', shape: 'pill', width: Math.min(360, el.clientWidth || 300) })
+  g.initialize({ client_id: google, callback: r => onTicket(r.credential), ux_mode: 'popup' }); g.renderButton(el, { theme: 'outline', size: 'large', text: up ? 'signup_with' : 'signin_with', shape: 'pill', width: Math.min(360, el.clientWidth || 300) })
 }
 // In the phone app Google opens in the phone's browser. Only this app holds the matching secret, so nobody else can use the pass that comes back.
 const b64 = a => btoa(String.fromCharCode(...new Uint8Array(a))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '')
