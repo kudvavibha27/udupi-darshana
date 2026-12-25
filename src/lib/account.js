@@ -25,7 +25,7 @@ export async function googleButton(el, onTicket, up) {
   const { google } = loginWays()
   gsi ||= new Promise((ok, no) => { const s = document.createElement('script'); s.src = 'https://accounts.google.com/gsi/client'; s.onload = ok; s.onerror = () => { gsi = null; s.remove(); no(new Error('Google did not open. Check your internet and try again.')) }; document.head.append(s) })
   await gsi; const g = window.google.accounts.id
-  g.initialize({ client_id: google, callback: r => onTicket(r.credential), ux_mode: 'popup' }); g.renderButton(el, { theme: 'outline', size: 'large', text: up ? 'signup_with' : 'signin_with', shape: 'pill', width: Math.min(360, el.clientWidth || 300) })
+  g.initialize({ client_id: google, callback: r => onTicket(r.credential), ux_mode: 'popup' }); g.renderButton(el, { theme: 'outline', size: 'large', text: up ? 'signup_with' : 'signin_with', shape: 'rectangular', width: Math.round(Math.min(400, el.clientWidth || 300) / 1.25) })
 }
 // In the phone app Google opens in the phone's browser. Only this app holds the matching secret, so nobody else can use the pass that comes back.
 const b64 = a => btoa(String.fromCharCode(...new Uint8Array(a))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '')
