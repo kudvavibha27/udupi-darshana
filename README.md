@@ -32,7 +32,7 @@ Everything works without a login. With one, a person's trips and saved places op
 Every change to this part is checked on a real, throw-away SQL Server by the workflow "Login on a real SQL Server".
 
 ## Go live on Hostinger (or any Node.js hosting)
-`npm run hosting` makes `../udupi-darshana-hostinger.zip`: the website plus the robot in one small Node.js app (`hosting/server.js`). Create the subdomain `udupi.mahamayahomestay.cloud` as its own website, choose Web app > Upload your files, preset Express, entry file `server.js`, Node 22 or 24, no build command. The list refreshes hourly while the site is awake, and on the first visit when it was asleep. `/health` shows when each source last answered. Build with another address by setting `VITE_SITE_URL` first.
+`npm run hosting` makes `../udupi-darshana-hostinger.zip`: the website plus the robot in one small Node.js app (`hosting/server.js`). Create the subdomain `udupi.mahamayahomestays.cloud` as its own website, choose Web app > Upload your files, preset Express, entry file `server.js`, Node 22 or 24, no build command. The list refreshes hourly while the site is awake, and on the first visit when it was asleep. `/health` shows when each source last answered. Build with another address by setting `VITE_SITE_URL` first.
 
 Android without GitHub: `scripts/Build-Android-App.bat`, inside the ready-made `udupi-android-build` folder, uses the Java in Android Studio.
 
