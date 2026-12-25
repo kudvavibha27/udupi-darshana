@@ -10,7 +10,7 @@ import { createHash } from 'node:crypto'
 import { memory } from './memory-store.js'
 import { put, adopt, merge, unsent, tripsOf, placesOf } from '../src/lib/mine.js'
 // The same checks run on memory everywhere, and on a real SQL Server on GitHub (.github/workflows/database.yml).
-const REAL = process.env.TEST_DB_PASSWORD, kinds = [['memory', () => memory()], ...(REAL ? [['SQL Server', () => sqlServer({ server: 'localhost', database: 'master', user: 'sa', password: REAL, local: true, tables: readFileSync('hosting/tables.sql', 'utf8') })]] : [])]
+const REAL = process.env.TEST_DB_PASSWORD, kinds = [['memory', () => memory()], ...(REAL ? [['SQL Server', () => sqlServer({ server: 'localhost', database: 'udupi new', create: true, user: 'sa', password: REAL, local: true, tables: readFileSync('hosting/tables.sql', 'utf8') })]] : [])]
 const trip = (n = 'x') => ({ name: n, start: '2027-01-02', plan: [{ date: '2027-01-02', stops: ['ಉಡುಪಿ ’'] }] }), run = Date.now().toString(36)
 for (const [kind, make] of kinds) describe(kind, () => {
   let store, url, web, box = {}, clock = 0, fail = false

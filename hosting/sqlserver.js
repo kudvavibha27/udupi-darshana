@@ -1,10 +1,15 @@
 // Everything the login needs from SQL Server. Values are always sent as parameters, never pasted into the SQL text.
 import { randomUUID } from 'node:crypto'
 import sql from 'mssql'
-export function sqlServer({ server, database, user, password, port = 1433, local = false, tables }) {
-  let pool = null
+import aws from 'aws-ssl-profiles'
+// Amazon signs its databases with its own certificates, which Node.js does not know by itself. Amazon also hands over a server with no database in it yet.
+export const isAws = server => /\.rds\.amazonaws\.com$/i.test(server)
+export function sqlServer({ server, database, user, password, port = 1433, local = false, create = isAws(server), tables }) {
+  let pool = null, made = !create
+  const make = db => new sql.ConnectionPool({ server, database: db, user, password, port: +port, connectionTimeout: 20000, requestTimeout: 30000, options: { encrypt: true, trustServerCertificate: local, ...(isAws(server) ? { cryptoCredentialsDetails: { ca: aws.ca } } : {}) }, pool: { min: 0, max: 8, idleTimeoutMillis: 30000 } })
+  const first = async () => { const p = make('master'); try { await p.connect(); await p.request().input('d', sql.NVarChar(128), database).query("IF DB_ID(@d) IS NULL BEGIN DECLARE @q nvarchar(400) = N'CREATE DATABASE ' + QUOTENAME(@d); EXEC(@q) END"); made = true } finally { p.close().catch(() => {}) } }
   // A free Azure database falls asleep when idle and needs up to a minute to wake, so keep knocking.
-  const connect = async () => { for (let i = 1; ; i++) { const p = new sql.ConnectionPool({ server, database, user, password, port: +port, connectionTimeout: 20000, requestTimeout: 30000, options: { encrypt: true, trustServerCertificate: local }, pool: { min: 0, max: 8, idleTimeoutMillis: 30000 } }); try { await p.connect(); await p.request().batch(tables); p.on('error', () => { pool = null }); return p } catch (e) { p.close().catch(() => {}); if (i >= 5 || /login failed for user/i.test(e.message)) throw e; await new Promise(f => setTimeout(f, 6000)) } } }
+  const connect = async () => { for (let i = 1; ; i++) { const p = make(database); try { if (!made) await first(); await p.connect(); await p.request().batch(tables); p.on('error', () => { pool = null }); return p } catch (e) { p.close().catch(() => {}); if (i >= 5 || /login failed for user/i.test(e.message)) throw e; await new Promise(f => setTimeout(f, 6000)) } } }
   const open = () => pool ||= connect().catch(e => { pool = null; throw e })
   const q = async (text, vals = {}) => { const r = (await open()).request(); for (const [k, [t, v]] of Object.entries(vals)) r.input(k, t, v); return (await r.query(text)).recordset || [] }
   const E = v => [sql.NVarChar(254), v], H = v => [sql.Char(64), v], N = v => [sql.BigInt, v], U = v => [sql.UniqueIdentifier, v]
