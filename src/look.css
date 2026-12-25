@@ -161,3 +161,12 @@ footer{background:#1c2333;color:#e8ebf2}footer .wrap{padding-block:44px}footer h
 .show{height:clamp(480px,calc(100svh - 72px - 70px),820px)}.show .slide .shot,.show .slide img{width:100%;height:100%;object-fit:cover}.show+.tripbar{margin-top:-46px}
 @media(max-width:680px){.show{height:clamp(400px,62svh,540px);min-height:0}}
 @media(prefers-reduced-motion:reduce){.show .slide.in{animation:fadein .6s both!important}}
+
+/* opening film: fills the whole screen, with the top bar lying over it */
+.film0{position:relative;height:100svh;min-height:520px;margin-top:calc(-1*var(--hh,72px));overflow:hidden;background:#1c2333}.film0 video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.film0:before{content:'';position:absolute;z-index:1;inset:0 0 auto;height:170px;background:linear-gradient(rgba(12,16,28,.62),transparent);pointer-events:none}
+.film0 .showtext{padding-bottom:150px}.film0+.tripbar{margin-top:-116px}
+.top2{transition:background .25s,box-shadow .25s}.top2.over{background:transparent;box-shadow:none}.top2.over .word,.top2.over .word b,.top2.over nav a{color:#fff}.top2.over nav a:hover{background:rgba(255,255,255,.18)}.top2.over .logh{background:#fff;border-color:#fff}
+.top2 .logo{order:0}.top2 nav{order:1}.top2 .logh{order:2}.top2 .hb.menuh{order:3}
+.menu2{margin:0 0 0 auto}@keyframes msl{from{transform:translateX(60px);opacity:0}}
+.tfind input{min-height:52px;font-weight:500}.tfind input::placeholder{color:#5a6478;opacity:1;font-weight:500}
+@media(max-width:980px){.film0{height:calc(100svh - 76px - env(safe-area-inset-bottom))}.film0 .showtext{padding-bottom:112px}.film0+.tripbar{margin-top:-84px}}
