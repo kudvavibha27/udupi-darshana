@@ -4,14 +4,16 @@ import sql from 'mssql'
 import aws from 'aws-ssl-profiles'
 // Amazon signs its databases with its own certificates, which Node.js does not know by itself. Amazon also hands over a server with no database in it yet.
 export const isAws = server => /\.rds\.amazonaws\.com$/i.test(server)
-export function sqlServer({ server, database, user, password, port = 1433, local = false, create = isAws(server), tables }) {
+export function sqlServer({ server, database, user, password, port = 1433, local = false, create = isAws(server), tables, driver = sql, nap = 2500 }) {
   let pool = null, made = !create
-  const make = db => new sql.ConnectionPool({ server, database: db, user, password, port: +port, connectionTimeout: 20000, requestTimeout: 30000, options: { encrypt: true, trustServerCertificate: local, ...(isAws(server) ? { cryptoCredentialsDetails: { ca: aws.ca } } : {}) }, pool: { min: 0, max: 8, idleTimeoutMillis: 30000 } })
+  const make = db => new driver.ConnectionPool({ server, database: db, user, password, port: +port, connectionTimeout: 20000, requestTimeout: 30000, options: { encrypt: true, trustServerCertificate: local, ...(isAws(server) ? { cryptoCredentialsDetails: { ca: aws.ca } } : {}) }, pool: { min: 0, max: 8, idleTimeoutMillis: 30000 } })
   const first = async () => { const p = make('master'); try { await p.connect(); await p.request().input('d', sql.NVarChar(128), database).query("IF DB_ID(@d) IS NULL BEGIN DECLARE @q nvarchar(400) = N'CREATE DATABASE ' + QUOTENAME(@d); EXEC(@q) END"); made = true } finally { p.close().catch(() => {}) } }
   // A free Azure database falls asleep when idle and needs up to a minute to wake, so keep knocking.
-  const connect = async () => { for (let i = 1; ; i++) { const p = make(database); try { if (!made) await first(); await p.connect(); await p.request().batch(tables); p.on('error', () => { pool = null }); return p } catch (e) { p.close().catch(() => {}); if (i >= 5 || /login failed for user/i.test(e.message)) throw e; await new Promise(f => setTimeout(f, 6000)) } } }
+  const connect = async () => { for (let i = 1; ; i++) { const p = make(database); try { if (!made) await first(); await p.connect(); await p.request().batch(tables); p.on('error', () => { pool = null }); return p } catch (e) { p.close().catch(() => {}); if (i >= 5 || /login failed for user/i.test(e.message)) throw e; await new Promise(f => setTimeout(f, 6000 * nap / 2500)) } } }
   const open = () => pool ||= connect().catch(e => { pool = null; throw e })
-  const q = async (text, vals = {}) => { const r = (await open()).request(); for (const [k, [t, v]] of Object.entries(vals)) r.input(k, t, v); return (await r.query(text)).recordset || [] }
+  // The free database can fall asleep, or drop a connection, while the program keeps running. Then connect again and repeat, instead of failing the person.
+  const passing = e => !/login failed for user/i.test(e.message) && (/^(ETIMEOUT|ESOCKET|ECONNCLOSED|ENOTOPEN|ECONNRESET|ELOGIN|EINSTLOOKUP|ENOCONN)$/.test(e.code) || [4060, 40197, 40501, 40613, 49918, 49919, 49920, 10928, 10929].includes(e.number))
+  const q = async (text, vals = {}) => { for (let i = 1; ; i++) try { const r = (await open()).request(); for (const [k, [t, v]] of Object.entries(vals)) r.input(k, t, v); return (await r.query(text)).recordset || [] } catch (e) { if (i >= 8 || !passing(e)) throw e; const bad = pool; pool = null; bad?.then(p => p.close()).catch(() => {}); await new Promise(f => setTimeout(f, nap * Math.min(i, 3))) } }
   const E = v => [sql.NVarChar(254), v], H = v => [sql.Char(64), v], N = v => [sql.BigInt, v], U = v => [sql.UniqueIdentifier, v]
   const low = x => x && { ...x, id: x.id.toLowerCase() }
   return {

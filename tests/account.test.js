@@ -91,7 +91,7 @@ test('without settings the website runs and login is simply off', async () => { 
 test('only a ticket signed by Google, for this app and still fresh, is believed', async () => {
   const k = await generateKeyPair('RS256'), other = await generateKeyPair('RS256'), g = googleLogin('me', async () => k.publicKey)
   const make = (c = {}, { aud = 'me', iss = 'https://accounts.google.com', exp = '5m', key = k.privateKey } = {}) => new SignJWT({ email: 'A@Gmail.com', email_verified: true, ...c }).setProtectedHeader({ alg: 'RS256' }).setSubject('77').setAudience(aud).setIssuer(iss).setExpirationTime(exp).sign(key)
-  expect(await g.check(await make())).toEqual({ key: 'a@gmail.com', show: 'a@gmail.com' }); expect((await g.check(await make({ email: 'a@shop.in' }))).key).toBe('google:77'); expect((await g.check(await make({ email: 'a@shop.in', hd: 'shop.in' }))).key).toBe('a@shop.in'); expect((await g.check(await make({ email_verified: false }))).key).toBe('google:77')
+  expect(await g.check(await make())).toEqual({ key: 'a@gmail.com', show: 'a@gmail.com', name: expect.any(String) }); expect((await g.check(await make({ email: 'a@shop.in' }))).key).toBe('google:77'); expect((await g.check(await make({ email: 'a@shop.in', hd: 'shop.in' }))).key).toBe('a@shop.in'); expect((await g.check(await make({ email_verified: false }))).key).toBe('google:77')
   for (const o of [{ aud: 'else' }, { iss: 'https://evil.example' }, { exp: 1 }, { key: other.privateKey }]) await expect(g.check(await make({}, o))).rejects.toThrow()
   await expect(g.check('x')).rejects.toThrow()
 })

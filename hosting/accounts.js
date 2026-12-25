@@ -22,7 +22,7 @@ export function accounts({ store, mail, sms, google, smsDay = 300, secret, now =
   r.use((q, s, next) => { s.set({ 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Headers': 'authorization, content-type', 'Access-Control-Allow-Methods': 'GET, POST', 'Access-Control-Max-Age': '86400', 'Cache-Control': 'no-store' }); if (q.method === 'OPTIONS') return s.sendStatus(204); next() })
   r.use(express.json({ limit: '4mb' }))
   const busy = (ip, max) => { const t = now(); if (ips.size > 5000) ips.clear(); const x = ips.get(ip); if (!x || t - x.t > HOUR) { ips.set(ip, { t, n: 1 }); return false } return ++x.n > max }
-  const go = f => async (q, s) => { try { s.json(await f(q) ?? { ok: true }) } catch (e) { if (!e.status) log('Accounts: ' + e.message); s.status(e.status || 503).json({ code: e.status ? e.code : 'down', message: e.status ? e.message : 'Not available now' }) } }
+  const go = f => async (q, s) => { try { s.json(await f(q) ?? { ok: true }) } catch (e) { if (!e.status) log('Accounts: ' + e.message, e.code, e.number); s.status(e.status || 503).json({ code: e.status ? e.code : 'down', ...(e.status ? {} : { why: String(e.number || e.code || 'X').slice(0, 20) }), message: e.status ? e.message : 'Not available now' }) } }
   const mailOf = q => { const e = String(q.body?.email || '').trim().toLowerCase(); if (e.length > 254 || !/^[^\s@<>",;:]+@[^\s@<>",;]+\.[^\s@<>",;]{2,}$/.test(e)) throw no(400, 'email', 'Check the address'); return e }
   // A mobile number and an email go through the same steps; only the messenger differs.
   const whom = q => { if (q.body?.phone == null) { if (!mail) throw no(400, 'off', 'Not offered'); return { id: mailOf(q), send: mail } } if (!sms) throw no(400, 'off', 'Not offered'); const d = String(q.body.phone).replace(/[\s()-]/g, ''), m = /^(?:\+?91|0)?([6-9]\d{9})$/.exec(d); if (!m) throw no(400, 'phone', 'Check the number'); return { id: 'tel:+91' + m[1], phone: true, send: (_, c) => sms('+91' + m[1], c) } }
@@ -54,7 +54,7 @@ export function accounts({ store, mail, sms, google, smsDay = 300, secret, now =
     return { key: email, show: showOf(email) }
   }
   r.post('/login', go(async q => {
-    const p = q.body?.google ? await ticket(q) : q.body?.pass ? byPass(q) : await byCode(q), name = String(q.body?.name || '').replace(/[<>\p{Cc}]/gu, '').replace(/\s+/g, ' ').trim().slice(0, 60), user = await store.user(p.key, name), made = await enter(user.id)
+    const p = q.body?.google ? await ticket(q) : q.body?.pass ? byPass(q) : await byCode(q), name = String(q.body?.name || '').replace(/[<>\p{Cc}]/gu, '').replace(/\s+/g, ' ').trim().slice(0, 60), user = await store.user(p.key, name || p.name || ''), made = await enter(user.id)
     // The nameless account this device used until now is no longer needed; its trips are sent again under the new login.
     if (q.get('authorization')) { const g = await store.session(keyOf(q)).catch(() => null); if (g?.email.startsWith('guest:')) await store.dropUser(g.id, g.email) }
     return { key: made, user: { id: user.id, email: p.show, name: user.name || '', fresh: !!user.fresh } }

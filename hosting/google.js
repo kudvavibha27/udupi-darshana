@@ -6,6 +6,6 @@ export function googleLogin(clientId, keys = createRemoteJWKSet(new URL('https:/
     const email = String(p.email || '').trim().toLowerCase()
     // Google runs the mailbox itself for Gmail and Workspace, so it is the same person as the email login. Any other address gets its own account.
     const same = email && p.email_verified === true && (email.endsWith('@gmail.com') || !!p.hd)
-    return { key: same ? email : 'google:' + p.sub, show: email || p.name || 'Google account' }
+    return { key: same ? email : 'google:' + p.sub, show: email || p.name || 'Google account', name: String(p.name || '').replace(/[<>\p{Cc}]/gu, '').trim().slice(0, 60) }
   } }
 }
