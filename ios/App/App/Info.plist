@@ -50,5 +50,7 @@
 	</array>
 	<key>UIViewControllerBasedStatusBarAppearance</key>
 	<true/>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Udupi Darshana uses your location to show the places, petrol pumps and toilets closest to you. It stays on your phone.</string>
 </dict>
 </plist>

@@ -24,8 +24,9 @@ VALUES (N'food', N'tiffin', N'Name of the dish', N'ಕನ್ನಡ ಹೆಸರ�
 --    kind: hotel, resort, homestay, apartment, restaurant, taxi, auto, selfdrive, bike,
 --          kayak, boat, houseboat, surf, water, camp, walk, driverguide, office
 --    price is the starting price in rupees.
-INSERT INTO dbo.content (kind, name, area, taluk, about, phone, whatsapp, website, price)
-VALUES (N'homestay', N'Name of the homestay', N'Malpe', N'Udupi', N'One short line.', N'9800000000', N'9800000000', NULL, 1800);
+--    photo is a link that starts with https:// (NULL if there is none). lat and lng put it in Near me (NULL if you do not know).
+INSERT INTO dbo.content (kind, name, area, taluk, about, phone, whatsapp, website, price, photo, lat, lng)
+VALUES (N'homestay', N'Name of the homestay', N'Malpe', N'Udupi', N'One short line.', N'9800000000', N'9800000000', NULL, 1800, NULL, 13.3500, 74.7050);
 
 -- SEE EVERYTHING YOU ADDED
 SELECT * FROM dbo.content ORDER BY id DESC;

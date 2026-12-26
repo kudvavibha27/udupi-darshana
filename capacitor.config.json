@@ -1,1 +1,1 @@
-{"appId":"in.udupidarshana.app","appName":"Udupi Darshana","webDir":"dist","backgroundColor":"#a5132c","android":{"allowMixedContent":false},"plugins":{"SplashScreen":{"launchAutoHide":false,"backgroundColor":"#a5132c","showSpinner":false}}}
+{"appId":"in.udupidarshana.app","appName":"Udupi Darshana","webDir":"dist","backgroundColor":"#ffffff","android":{"allowMixedContent":false},"plugins":{"SplashScreen":{"launchAutoHide":false,"backgroundColor":"#ffffff","showSpinner":false}}}
