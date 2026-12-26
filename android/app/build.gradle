@@ -27,7 +27,7 @@ android {
         // Test builds only. A shared test key lets a newer test app install over an older one.
         debug { storeFile file('test.keystore') }
         if (System.getenv('KEY_FILE')) {
-            store {
+            playStoreKey {
                 storeFile file(System.getenv('KEY_FILE'))
                 storePassword System.getenv('KEY_PASSWORD')
                 keyAlias 'udupi'
@@ -37,7 +37,7 @@ android {
     }
     buildTypes {
         release {
-            if (System.getenv('KEY_FILE')) signingConfig signingConfigs.store
+            if (System.getenv('KEY_FILE')) signingConfig signingConfigs.getByName('playStoreKey')
             minifyEnabled true
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
         }
