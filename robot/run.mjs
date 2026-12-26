@@ -3,6 +3,7 @@ import { appendFileSync, readFileSync, writeFileSync } from 'node:fs'
 import { EVENTS } from '../src/data/culture.js'
 import { ALL } from '../src/data/places.js'
 import { DIRECTORY } from '../src/data/directory.js'
+import { ACCOUNTS_URL, REGION } from '../src/config.js'
 import { official, rss, sort, merge, alerts, isoIST } from './read.mjs'
 const FILE = process.env.LIVE_FILE || 'src/data/live.json', UA = 'UdupiDarshana/1.0 (visitor events reader; hourly)'
 const WXALL = `https://api.open-meteo.com/v1/forecast?latitude=${ALL.map(p => p.lat).join(',')}&longitude=${ALL.map(p => p.lng).join(',')}&current=temperature_2m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Asia%2FKolkata&forecast_days=7`
@@ -38,13 +39,16 @@ export async function run({ fetchText = get, prev = {}, now = Date.now(), links 
   await ask('Open-Meteo', WX, async t => { const j = JSON.parse(t), w = { t: Math.round(j.current.temperature_2m), rain: j.daily.precipitation_probability_max[0], at }; if (!Number.isFinite(w.t)) throw new Error('no reading'); try { const h = JSON.parse(await fetchText(SEA)).daily.wave_height_max[0]; if (Number.isFinite(h)) w.wave = Math.round(h * 10) / 10 } catch { /* weather without waves is still useful */ } weather = w; return 1 })
   let wx = prev.wx || null
   await ask('Weather for each place (Open-Meteo)', WXALL, t => { wx = places(JSON.parse(t), at); return ALL.length })
+  // The rows typed into our own database. When that server does not answer, the last copy stays.
+  let content = prev.content || null
+  if (ACCOUNTS_URL) await ask('Our own database', ACCOUNTS_URL + 'content?region=' + REGION, t => { const c = JSON.parse(t); if (!Array.isArray(c.rows) || isNaN(Date.parse(c.at))) throw new Error('not ready'); if (!content || Date.parse(c.at) >= Date.parse(content.at)) content = { at: c.at, rows: c.rows }; return c.rows.length })
   const uniq = (l, k) => { const s = new Set(); return l.filter(x => !s.has(k(x)) && s.add(k(x))) }
   raw.news = uniq([...raw.news, ...(was.news || [])], e => e.id).filter(e => (e.to || e.from) >= today)
   raw.offs = uniq([...raw.offs, ...(was.offs || [])], e => e.url).filter(e => e.at > now - 45 * 864e5)
   notices = uniq([...notices, ...(prev.notices || [])], n => n.url).filter(n => n.until >= today).slice(0, 8)
   news = uniq(uniq([...news, ...(prev.news || [])], n => n.url), n => n.title.toLowerCase()).filter(n => !JUNK.test(n.title)).filter(n => Date.parse(n.at) > now - 10 * 864e5).sort((a, b) => a.at < b.at ? 1 : -1).slice(0, 24)
   seen = merge(EVENTS, raw.official, raw.news, raw.offs, today)
-  return { v: 1, at, events: seen, notices, news, weather, wx, sources, dead: Object.keys(raw.links).filter(u => raw.links[u] >= 3), raw }
+  return { v: 1, at, events: seen, notices, news, weather, wx, ...(content ? { content } : {}), sources, dead: Object.keys(raw.links).filter(u => raw.links[u] >= 3), raw }
 }
 if (process.argv[1]?.endsWith('run.mjs')) {
   let prev = {}; try { prev = JSON.parse(readFileSync(FILE, 'utf8')) } catch { /* first run */ }
@@ -52,7 +56,7 @@ if (process.argv[1]?.endsWith('run.mjs')) {
   for (const s of out.sources) console.log(s.ok ? `OK      ${s.name}: ${s.found}` : `FAILED  ${s.name}: ${s.why}`)
   console.log(`${out.events.length} events, ${out.notices.length} notices, ${out.news.length} headlines`)
   // Keep a copy in the project when something changed, and once a day in any case.
-  const core = j => JSON.stringify([j.events, j.notices, j.news, j.raw?.links]), save = core(out) !== core(prev) || !(Date.now() - Date.parse(prev.at) < 72e6)
+  const core = j => JSON.stringify([j.events, j.notices, j.news, j.raw?.links, j.content?.rows]), save = core(out) !== core(prev) || !(Date.now() - Date.parse(prev.at) < 72e6)
   // A source silent for two days makes one run a day fail on purpose, so GitHub emails the owner. The site is still updated.
   const silent = out.sources.filter(s => !s.ok && !(Date.now() - Date.parse(s.at) < 1728e5)), hour = new Date().getUTCHours()
   for (const s of silent) console.log(`::warning::${s.name} has not answered for two days: ${s.why}`)

@@ -20,3 +20,4 @@ jobs:
         with: { node-version: 24, cache: npm }
       - run: npm ci
       - run: npx vitest run tests/account.test.js
+      - run: npx vitest run tests/content.test.js

@@ -17,7 +17,9 @@ export function sqlServer({ server, database, user, password, port = 1433, local
   const E = v => [sql.NVarChar(254), v], H = v => [sql.Char(64), v], N = v => [sql.BigInt, v], U = v => [sql.UniqueIdentifier, v]
   const low = x => x && { ...x, id: x.id.toLowerCase() }
   return {
-    ready: open, close: async () => { const p = await pool; pool = null; await p?.close() },
+    ready: open,
+    // Everything the owner typed into dbo.content. The server keeps it in memory, so visitors do not wake the database.
+    content: () => q('SELECT TOP 5000 id, show, region, kind, type, name, name_kn, about, story, tip, area, taluk, lat, lng, phone, whatsapp, website, photo, photo_by, price, diet, CONVERT(char(10), date_from, 23) AS date_from, CONVERT(char(10), date_to, 23) AS date_to, when_text FROM dbo.content ORDER BY sort, id DESC'), close: async () => { const p = await pool; pool = null; await p?.close() },
     async code(email) { const x = (await q('SELECT code_hash, sent_at, tries, hour_start, hour_count FROM dbo.login_codes WHERE email = @e', { e: E(email) }))[0]; return x && { hash: x.code_hash, sent: +x.sent_at, tries: x.tries, hour: +x.hour_start, count: x.hour_count } },
     saveCode: (email, c) => q(`MERGE dbo.login_codes WITH (HOLDLOCK) AS t USING (SELECT @e AS email) AS s ON t.email = s.email
       WHEN MATCHED THEN UPDATE SET code_hash = @h, sent_at = @s, tries = 0, hour_start = @o, hour_count = @c

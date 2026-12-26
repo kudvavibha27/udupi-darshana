@@ -100,3 +100,12 @@ test('the SMS request carries our code, and a refusal is noticed', async () => {
   await expect(msg91({ key: 'k', template: 't', get: async () => new Response('{"type":"error","message":"no"}') })('+919876543210', '1')).rejects.toThrow('no')
 })
 test('login starts with only the database and Google', async () => { const f = await fromSettings({ DB_SERVER: 'x', DB_NAME: 'x', DB_USER: 'x', DB_PASSWORD: 'x', GOOGLE_CLIENT_ID: 'g' }, ''); expect(f.google.id).toBe('g'); expect(f.mail).toBeFalsy(); expect(f.sms).toBe(null) })
+test('Apple: only a real, fresh ticket for this app is believed, and deleting tells Apple', async () => {
+  const { appleLogin } = await import('../hosting/apple.js'), { createHash } = await import('node:crypto'), { exportPKCS8 } = await import('jose')
+  const k = await generateKeyPair('RS256'), other = await generateKeyPair('RS256'), ec = await generateKeyPair('ES256', { extractable: true }), sent = []
+  const a = appleLogin({ team: 'T', keyId: 'K', key: await exportPKCS8(ec.privateKey) }, async () => k.publicKey, async (path, form) => { sent.push([path, form.token || form.code]); return { ok: true, json: async () => ({ refresh_token: 'R' }) } })
+  const make = (c = {}, { aud = 'in.udupidarshana.app', iss = 'https://appleid.apple.com', key = k.privateKey, exp = '5m' } = {}) => new SignJWT({ nonce: createHash('sha256').update('n').digest('hex'), email: 'A@Gmail.com', email_verified: 'true', ...c }).setProtectedHeader({ alg: 'RS256' }).setSubject('9').setAudience(aud).setIssuer(iss).setExpirationTime(exp).sign(key)
+  expect((await a.check(await make(), 'n')).key).toBe('a@gmail.com'); expect((await a.check(await make({ is_private_email: 'true', email: 'x@privaterelay.appleid.com' }), 'n')).key).toBe('apple:9'); expect((await a.check(await make({ email: 'x@firm.in' }), 'n')).key).toBe('apple:9')
+  for (const [t, n] of [[await make(), 'wrong'], [await make({}, { aud: 'x' }), 'n'], [await make({}, { iss: 'x' }), 'n'], [await make({}, { key: other.privateKey }), 'n'], [await make({}, { exp: '-10m' }), 'n']]) await expect(a.check(t, n)).rejects.toThrow()
+  expect(await a.forget('C')).toBe(true); expect(sent).toEqual([['/auth/token', 'C'], ['/auth/revoke', 'R']]); expect(await appleLogin().forget('C')).toBe(false)
+})

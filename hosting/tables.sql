@@ -17,3 +17,16 @@ IF OBJECT_ID('dbo.user_items') IS NULL CREATE TABLE dbo.user_items (
   user_id uniqueidentifier NOT NULL CONSTRAINT fk_items_user REFERENCES dbo.users(id) ON DELETE CASCADE,
   id varchar(90) NOT NULL, body nvarchar(max) NULL, edited bigint NOT NULL, gone bit NOT NULL,
   CONSTRAINT pk_user_items PRIMARY KEY (user_id, id));
+
+-- Everything you add yourself: places, events, traditions, food, hotels, homestays, taxis and so on. Only id, kind and name are needed; id fills itself.
+-- show = 0 hides a row. region says which district it belongs to, so other districts can live in the same table.
+IF OBJECT_ID('dbo.content') IS NULL CREATE TABLE dbo.content (
+  id int IDENTITY(1,1) NOT NULL CONSTRAINT pk_content PRIMARY KEY,
+  show bit NOT NULL CONSTRAINT df_content_show DEFAULT 1,
+  region nvarchar(40) NOT NULL CONSTRAINT df_content_region DEFAULT N'udupi',
+  kind nvarchar(20) NOT NULL, type nvarchar(30) NULL, name nvarchar(120) NOT NULL, name_kn nvarchar(120) NULL,
+  about nvarchar(400) NULL, story nvarchar(4000) NULL, tip nvarchar(600) NULL,
+  area nvarchar(120) NULL, taluk nvarchar(40) NULL, lat float NULL, lng float NULL,
+  phone nvarchar(20) NULL, whatsapp nvarchar(20) NULL, website nvarchar(400) NULL, photo nvarchar(600) NULL, photo_by nvarchar(80) NULL,
+  price int NULL, diet nvarchar(12) NULL, date_from date NULL, date_to date NULL, when_text nvarchar(80) NULL,
+  sort int NOT NULL CONSTRAINT df_content_sort DEFAULT 100);

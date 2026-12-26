@@ -14,4 +14,4 @@ const BYVENUE = [[/mookambika|kollur/i, 'kollur'], [/kotilinga/i, 'koteshwara'],
 const CHARIOT = /car festival|ratho?tsava|\bjatr[ae]|brahmakalash|temple festival/i
 const LATER = [[/anantheshwara/i, 'anantheshwara'], [/krishna (matha|mutt|temple)/i, 'krishna-matha'], [/malpe/i, 'malpe-beach'], [/padukere/i, 'padukere'], [/k(a)?up beach|kapu beach/i, 'kaup-lighthouse'], [/padubidri/i, 'padubidri'], [/kodi beach/i, 'kodi-beach'], [/end ?point/i, 'end-point']]
 const hit = (l, s) => l.find(([r]) => r.test(s))?.[1]
-export const eventSubject = e => e.kind === 'kambala' || /kambala/i.test(e.name) ? 'kambala' : e.tradition || hit(BYNAME, e.name) || hit(BYVENUE, e.name + ' ' + e.place) || (CHARIOT.test(e.name) ? 'rathotsava' : null) || hit(LATER, e.place) || null
+export const eventSubject = e => e.pic ? e.pic : e.kind === 'kambala' || /kambala/i.test(e.name) ? 'kambala' : e.tradition || hit(BYNAME, e.name) || hit(BYVENUE, e.name + ' ' + e.place) || (CHARIOT.test(e.name) ? 'rathotsava' : null) || hit(LATER, e.place) || null
