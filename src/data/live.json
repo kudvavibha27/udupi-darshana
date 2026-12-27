@@ -1,6 +1,6 @@
 {
  "v": 1,
- "at": "2026-12-27T21:30:37.041Z",
+ "at": "2026-12-27T21:51:09.813Z",
  "events": [
   {
    "id": "kb-ballamanja",
@@ -652,11 +652,11 @@
  "weather": {
   "t": 26,
   "rain": 0,
-  "at": "2026-12-27T21:30:37.041Z",
+  "at": "2026-12-27T21:51:09.813Z",
   "wave": 1.1
  },
  "wx": {
-  "at": "2026-12-27T21:30:37.041Z",
+  "at": "2026-12-27T21:51:09.813Z",
   "p": {
    "krishna-matha": {
     "t": 26,
@@ -1319,7 +1319,7 @@
     ]
    },
    "padubidri": {
-    "t": 27,
+    "t": 26,
     "c": 0,
     "d": [
      [
@@ -2914,7 +2914,7 @@
     ]
    },
    "attur": {
-    "t": 26,
+    "t": 25,
     "c": 0,
     "d": [
      [
@@ -3244,7 +3244,7 @@
     ]
    },
    "kudlu": {
-    "t": 23,
+    "t": 22,
     "c": 0,
     "d": [
      [
@@ -4344,7 +4344,7 @@
     ]
    },
    "mulki-surf": {
-    "t": 27,
+    "t": 26,
     "c": 0,
     "d": [
      [
@@ -4509,7 +4509,7 @@
     ]
    },
    "bappanadu": {
-    "t": 27,
+    "t": 26,
     "c": 0,
     "d": [
      [
@@ -4574,7 +4574,7 @@
    "name": "Udupi Tourism",
    "url": "https://www.udupitourism.com/experience/festivals-and-events",
    "ok": true,
-   "at": "2026-12-27T21:30:37.041Z",
+   "at": "2026-12-27T21:51:09.813Z",
    "found": 38
   },
   {
@@ -4588,42 +4588,42 @@
    "name": "Udupi Times",
    "url": "https://udupitimes.com/feed/",
    "ok": true,
-   "at": "2026-12-27T21:30:37.041Z",
+   "at": "2026-12-27T21:51:09.813Z",
    "found": 0
   },
   {
    "name": "Mangalorean",
    "url": "https://mangalorean.com/feed/",
    "ok": true,
-   "at": "2026-12-27T21:30:37.041Z",
+   "at": "2026-12-27T21:51:09.813Z",
    "found": 0
   },
   {
    "name": "National disaster alerts (NDMA)",
    "url": "https://sachet.ndma.gov.in/cap_public_website/rss/rss_india.xml",
    "ok": true,
-   "at": "2026-12-27T21:30:37.041Z",
+   "at": "2026-12-27T21:51:09.813Z",
    "found": 0
   },
   {
    "name": "Open-Meteo",
    "url": "https://api.open-meteo.com/v1/forecast?latitude=13.34&longitude=74.74&current=temperature_2m,weather_code&daily=precipitation_probability_max&timezone=Asia%2FKolkata&forecast_days=1",
    "ok": true,
-   "at": "2026-12-27T21:30:37.041Z",
+   "at": "2026-12-27T21:51:09.813Z",
    "found": 1
   },
   {
    "name": "Weather for each place (Open-Meteo)",
    "url": "https://api.open-meteo.com/v1/forecast?latitude=13.3412,13.3412,13.3622,13.3792,13.3479,13.318,13.429,13.338,13.3428,13.37,13.3423,13.2239,13.123,13.2267,13.1858,13.2711,13.2714,13.2708,13.4707,13.4456,13.499,13.5348,13.4965,13.546,13.5693,13.5888,13.6303,13.6058,13.6308,13.7286,13.5553,13.7,13.8638,13.7089,13.885,13.8711,13.925,13.805,13.204,13.2087,13.2071,13.2058,13.2115,13.25,13.3959,13.4594,13.49,13.445,13.4757,13.3957,13.4335,13.249,13.2063,13.2158,13.5085,13.8572,14.0943,14.543,14.229,13.416,13.273,12.9485,12.6637,13.074,13.044,12.87,13.22,13.085,12.806,12.861,13.095&longitude=74.752,74.7516,74.699,74.6733,74.6955,74.711,74.695,74.7819,74.7503,74.7848,74.7856,74.7368,74.765,74.7453,74.7568,74.7297,74.792,74.7989,74.7556,74.8525,74.705,74.7235,74.812,74.799,74.7047,74.6935,74.6663,74.6921,74.7367,74.895,74.8089,74.94,74.8145,74.6419,74.608,74.6051,74.7,74.885,75.0056,75.0049,74.9979,74.9721,75.0069,75.05,75.0037,74.9916,75.06,75.105,75.0297,74.736,74.745,74.7333,74.9905,74.9928,75.0963,74.8672,74.485,74.318,74.812,75.252,75.341,75.38,75.6155,74.997,74.872,74.842,75.25,74.783,74.842,74.833,74.7861&current=temperature_2m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Asia%2FKolkata&forecast_days=7",
    "ok": true,
-   "at": "2026-12-27T21:30:37.041Z",
+   "at": "2026-12-27T21:51:09.813Z",
    "found": 71
   },
   {
    "name": "Our own database",
    "url": "https://udupi-darshana-login-dqbxfec9f2bkc7as.centralindia-01.azurewebsites.net/content?region=udupi",
    "ok": true,
-   "at": "2026-12-27T21:30:37.041Z",
+   "at": "2026-12-27T21:51:09.813Z",
    "found": 0
   }
  ],
@@ -5165,7 +5165,7 @@
   ],
   "offs": [],
   "links": {
-   "https://hotelambikainternational.in/": 1
+   "https://hotelambikainternational.in/": 2
   }
  }
 }
