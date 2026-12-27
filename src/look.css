@@ -197,3 +197,16 @@ footer{background:#1c2333;color:#e8ebf2}footer .wrap{padding-block:44px}footer h
 .likes.six{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}.likes.six button{flex-direction:column;gap:8px;min-height:92px;padding:12px 4px;text-align:center;line-height:1.25}.likes.six svg{width:28px;height:28px;color:var(--kum)}.likes.six [aria-pressed=true] svg{color:#fff}.tcard3 details .field{margin-top:18px}
 @media(max-width:760px){.likes.six{grid-template-columns:repeat(3,minmax(0,1fr))}.likes.six button{font-size:15px;padding-inline:2px}}
 @media(max-width:359px){.likes.six{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:760px){.tcard3 .field>span>small{display:block}}
+
+/* The big film on the home page */
+.sky{position:relative;width:min(100%,153vh);aspect-ratio:16/9;margin:34px auto;background:#0f1420;overflow:hidden}.sky iframe,.sky button,.sky img{position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;display:block}.sky button{background:none;cursor:pointer}.sky img{object-fit:cover}
+.sky i{position:absolute;left:50%;top:50%;width:92px;height:92px;margin:-46px 0 0 -46px;border-radius:50%;background:rgba(255,255,255,.95);display:grid;place-items:center;box-shadow:0 6px 28px rgba(0,0,0,.35);transition:transform .2s}.sky i svg{width:46px;height:46px;fill:var(--kum);margin-left:5px}.sky button:hover i{transform:scale(1.06)}.sky button:focus-visible{outline:4px solid var(--gold);outline-offset:-6px}
+.owatch{pointer-events:auto;border:0;font:inherit;font-weight:600;cursor:pointer;margin-right:10px}
+@media(max-width:680px){.sky i{width:68px;height:68px;margin:-34px 0 0 -34px}.sky i svg{width:34px;height:34px}.owatch{display:flex;margin-right:0}.owatch+.osee{margin-top:10px}}
+@media(min-width:981px){.sky{width:min(100% - 80px,146vh);border-radius:22px}}
+.pfilm{margin:0 auto}
+
+/* The film at the top of the home page. The player keeps its full 16:9 picture. */
+.topbox{position:relative;width:100%;height:min(56.25vw,calc(100svh - var(--hh,72px)));background:#0f1420}.topbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.toptext{padding-block:26px 30px}.toptext h1{font-size:clamp(44px,6vw,76px);font-weight:700;line-height:1.05;letter-spacing:-.02em}.toptext p{font-size:clamp(18px,2vw,24px);color:var(--ink2,#4a5568);margin-top:6px}.topfilm+.tripbar{margin-top:0}
+.pfilm{margin:0 auto}

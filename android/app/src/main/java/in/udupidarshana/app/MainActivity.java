@@ -10,6 +10,7 @@ public class MainActivity extends BridgeActivity {
     protected void onCreate(Bundle savedInstanceState) {
         registerPlugin(NativeLogin.class);
         super.onCreate(savedInstanceState);
+        getBridge().getWebView().setWebChromeClient(new FilmScreen(getBridge()));
         EdgeToEdge.enable(this);
     }
 }

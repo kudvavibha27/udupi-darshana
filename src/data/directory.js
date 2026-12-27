@@ -5,7 +5,7 @@ const B = (group, type, name, area, about, phone = '', wa = '', web = '', src = 
 export const GROUPS_GO = [
   { id: 'stay', name: 'Stay and eat', kn: 'ವಾಸ, ಊಟ', cover: 'hasta-shilpa', lead: 'Hotels, beach resorts, homestays, service apartments and restaurants', types: [['hotel', 'Hotels'], ['resort', 'Resorts'], ['homestay', 'Homestays'], ['apartment', 'Service apartments'], ['food', 'Restaurants']] },
   { id: 'drive', name: 'Ride and drive', kn: 'ಪ್ರಯಾಣ', cover: 'ride-auto', lead: 'Taxi, auto, bus, self-drive car, scooter and bike', types: [['taxi', 'Taxi'], ['auto', 'Auto and bus'], ['selfdrive', 'Self-drive car'], ['bike', 'Scooter and bike']] },
-  { id: 'play', name: 'Things to do', kn: 'ಸಾಹಸ', cover: 'play-para', lead: 'Kayaks, houseboats, river boats, surf lessons and beach sports', types: [['kayak', 'Kayaking'], ['boat', 'Boat rides'], ['houseboat', 'Houseboats'], ['surf', 'Surfing'], ['water', 'Beach sports'], ['camp', 'Tent stays']] },
+  { id: 'play', name: 'Things to do', kn: 'ಸಾಹಸ', cover: 'play-para', lead: 'Kayaks, houseboats, river boats, surf lessons and beach sports', types: [['kayak', 'Kayaking'], ['boat', 'Boat rides'], ['houseboat', 'Houseboats'], ['surf', 'Surfing'], ['water', 'Beach sports'], ['camp', 'Tent stays'], ['yoga', 'Yoga and wellness']] },
   { id: 'guide', name: 'Local guides', kn: 'ಮಾರ್ಗದರ್ಶಿ', cover: 'barkur', lead: 'People who grew up here and know the stories', types: [['walk', 'Walks and stories'], ['driverguide', 'Driver guides'], ['office', 'Tourist office']] },
 ]
 const T = 'https://www.udupitourism.com'
@@ -102,6 +102,8 @@ const FIXED = [
   B('play', 'water', 'Swacham Water Adventures', 'Kaup beach', 'Round boat, jet ski, parasailing and sand bikes.', '', '', T + '/services/water-sports', 'T'),
   B('play', 'camp', 'Bengre tents: Raghavendra Naik', 'Bengre, Padutonse', 'Tents close to the river mouth.', '9845645575', '', '', 'T'),
   B('play', 'camp', 'Hejamady tents: Sachin Naik', 'Hejamady, Kaup', 'Tents near the surf beach.', '9845057788', '', '', 'T'),
+
+  B('play', 'yoga', 'SHRF Yoga Bana', 'Moodu Giliyaru, Kota', 'Yoga, meditation, Ayurveda and nature cure around the Vivekananda statue. Rooms and one-week programs.', '9606031231', '', 'https://www.shrfyoga.com/'),
 
   B('guide', 'walk', 'Udupi beyond the tourist trail', 'Udupi and Malpe', 'Temple, island and fish harbour with a local storyteller.', '', '', 'https://www.airbnb.co.in/experiences/7315975', 'D'),
   B('guide', 'walk', 'Temples, island and adventure', 'Udupi and Malpe', 'A day with a host from the coastal community.', '', '', 'https://www.airbnb.co.in/experiences/7315942', 'D'),

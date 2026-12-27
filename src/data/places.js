@@ -65,6 +65,8 @@ export const PLACES = [
     'A royal house of mud walls and carved wood.', 'The Tolaha chiefs lived here. It is a rare surviving example of an earthen palace on the coast.', 'Confirm access before travelling.', { hidden: 1 }),
   P('saligrama-kayak', 'Saligrama Mangrove Kayaking', 'ಸಾಲಿಗ್ರಾಮ ಕಯಾಕಿಂಗ್', 'Brahmavara', 'nature', 'mangrove', 13.4990, 74.7050, 120,
     'Paddle through green tunnels on the Sita backwater.', 'Local guides lead short trips among mangroves, birds and river islands.', 'Tide matters: ask for the best slot.', { sea: 1 }),
+  P('vivekananda-statue', 'Swami Vivekananda Statue, Yogabana', 'ಸ್ವಾಮಿ ವಿವೇಕಾನಂದ ಪ್ರತಿಮೆ, ಯೋಗಬನ', 'Brahmavara', 'heritage', 'house', 13.5348, 74.7235, 45,
+    'A 35-foot statue rising from a lotus in a quiet courtyard.', 'Broad steps shaped like a star lead down to the statue, with tiled roofs all around. In the evening the steps are lit and the statue glows like copper.', 'This is a working yoga and nature-cure hospital. Ask at the gate before you go in, and keep your voice low.'),
   P('mandarthi', 'Mandarthi Durgaparameshwari', 'ಮಂದಾರ್ತಿ', 'Brahmavara', 'temple', 'yaksha', 13.4965, 74.8120, 45,
     'A temple that sends out its own Yakshagana troupes.', 'Devotees sponsor performances years in advance. In season, troupes play night after night in the villages around.', 'Ask at the temple where tonight’s show is.'),
   P('mekkekattu', 'Mekkekattu Nandikeshwara', 'ಮೆಕ್ಕೆಕಟ್ಟು', 'Brahmavara', 'temple', 'daiva', 13.5460, 74.7990, 45,
@@ -76,6 +78,8 @@ export const PLACES = [
     'A vast tank and one of the district’s great car festivals.', 'The temple chariot is pulled through the crowd at Kodi Habba, around the full moon of November or December.', 'Newly married couples visit with sugarcane during the festival.'),
   P('kodi-beach', 'Kodi Beach, Kundapura', 'ಕೋಡಿ ಕಡಲತೀರ', 'Kundapura', 'beach', 'beach', 13.6303, 74.6663, 75,
     'Long, open sand near the Kundapura estuary.', 'A sea walk and a lighthouse make this an easy evening from Kundapura town.', 'Try chicken ghee roast in town afterwards.'),
+  P('hanuman-kundapura', 'Hanuman Statue, Kundapura', 'ಪ್ರಸನ್ನ ಆಂಜನೇಯ ದೇವಸ್ಥಾನ, ಕುಂದಾಪುರ', 'Kundapura', 'temple', 'temple', 13.6058, 74.6921, 30,
+    'An 80-foot Hanuman standing above the coconut trees.', 'Hanuman stands with his mace on his shoulder, so tall that he looks over the palms of Hangalur. The small temple is at his feet.', 'It is a short turn off the highway, just before Kundapura.'),
   P('basrur', 'Basrur', 'ಬಸ್ರೂರು', 'Kundapura', 'heritage', 'ruin', 13.6308, 74.7367, 90,
     'A port that once traded rice with the Portuguese and Arabs.', 'Temples, tanks and inscriptions are scattered through a sleepy riverside town that was once known across the Arabian Sea.', 'Best with a local guide.', { hidden: 1 }),
   P('kamalashile', 'Kamalashile Brahmi Durgaparameshwari', 'ಕಮಲಶಿಲೆ', 'Kundapura', 'temple', 'temple', 13.7286, 74.8950, 60,
@@ -102,6 +106,8 @@ export const PLACES = [
     'A 42-foot Bahubali carved from one rock in 1432.', 'Every twelve years the statue is anointed from above with water, milk, sandal and saffron. The next Mahamastakabhisheka is 18 to 28 February 2027.', 'Climb the rock steps early in the day.', { must: 1 }),
   P('chaturmukha', 'Chaturmukha Basadi', 'ಚತುರ್ಮುಖ ಬಸದಿ', 'Karkala', 'heritage', 'basadi', 13.2087, 75.0049, 45,
     'A Jain temple with four identical doors.', 'Built in the 1580s, it has 108 stone pillars and stands facing the Bahubali hill.', 'Late light is lovely on the stone.', { must: 1 }),
+  P('anekere', 'Anekere Basadi, Karkala', 'ಆನೆಕೆರೆ ಬಸದಿ', 'Karkala', 'heritage', 'basadi', 13.2071, 74.9979, 45,
+    'A Jain temple on an island in the elephant lake.', 'A paved path crosses the water to a temple of pale stone, open on all four sides, with palms around it.', 'Come early in the morning, or see the sunset from the lake path.'),
   P('attur', 'St Lawrence Basilica, Attur', 'ಅತ್ತೂರು ಚರ್ಚ್', 'Karkala', 'heritage', 'church', 13.2058, 74.9721, 45,
     'A shrine loved by people of every faith.', 'Its January feast fills the hillside with candles, sweets and families from across the coast.', 'Plan parking ahead during feast week.'),
   P('koti-chennaya', 'Koti Chennaya Theme Park', 'ಕೋಟಿ ಚೆನ್ನಯ ಪಾರ್ಕ್', 'Karkala', 'family', 'house', 13.2115, 75.0069, 60,
@@ -164,7 +170,7 @@ export const NEARBY = [
 
 // Places of worship, by what stands there. The planner adds one only when the traveller has picked that kind. It never asks anyone's religion.
 export const WORSHIP = [['temple', 'Temples and daiva shrines', 'krishna-matha'], ['jain', 'Jain basadis', 'chaturmukha'], ['church', 'Churches', 'milagres'], ['mosque', 'Mosques and dargahs', 'zeenath-baksh']]
-const KIND = { jain: 'gommateshwara chaturmukha varanga hiriyangadi moodbidri', church: 'attur milagres brahmavar-cathedral', mosque: 'kaipunjalu ullal-dargah zeenath-baksh', temple: 'kunjarugiri metkalgudde murudeshwar gokarna sringeri horanadu dharmasthala kukke kateel bappanadu' }
+const KIND = { jain: 'gommateshwara chaturmukha anekere varanga hiriyangadi moodbidri', church: 'attur milagres brahmavar-cathedral', mosque: 'kaipunjalu ullal-dargah zeenath-baksh', temple: 'kunjarugiri metkalgudde murudeshwar gokarna sringeri horanadu dharmasthala kukke kateel bappanadu' }
 export const ALL = [...PLACES, ...NEARBY]
 for (const p of ALL) { const k = p.cat === 'temple' ? 'temple' : Object.keys(KIND).find(k => KIND[k].split(' ').includes(p.id)); if (k) p.worship = k }
 export const byId = Object.fromEntries(ALL.map(p => [p.id, p]))

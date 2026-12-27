@@ -4970,5 +4970,47 @@
    "licence": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Jumma_mazjid,_Zinad_Baksh,_Bunder,_Mangalore.jpg"
   }
+ ],
+ "anekere": [
+  {
+   "src": "./photos/anekere.webp",
+   "small": "./photos/anekere-s.webp",
+   "w": 1600,
+   "h": 1064,
+   "alt": "Anekere Basadi, Karkala",
+   "by": "Mahaveer Indra",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Anekere_Chaturmukha_basadi.jpg"
+  },
+  {
+   "src": "./photos/anekere-2.webp",
+   "small": "./photos/anekere-2-s.webp",
+   "w": 1200,
+   "h": 798,
+   "alt": "Anekere Basadi, Karkala",
+   "by": "Mahaveer Indra",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Anekere_Chaturmukha_basadi_complex.jpg"
+  },
+  {
+   "src": "./photos/anekere-3.webp",
+   "small": "./photos/anekere-3-s.webp",
+   "w": 1200,
+   "h": 900,
+   "alt": "Anekere Basadi, Karkala",
+   "by": "Darshan Shetty12",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Anekere_Jain_Basadi_Karkala.jpg"
+  },
+  {
+   "src": "./photos/anekere-4.webp",
+   "small": "./photos/anekere-4-s.webp",
+   "w": 1200,
+   "h": 900,
+   "alt": "Anekere Basadi, Karkala",
+   "by": "Vikramkkl",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_view_at_Anekere_Karkala.jpg"
+  }
  ]
 }
