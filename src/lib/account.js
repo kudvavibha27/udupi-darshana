@@ -1,6 +1,6 @@
 // Login with Google, a mobile number or an email. Talks to our own small server (hosting/accounts.js), which keeps people and trips in SQL Server.
 import { store } from './backend.js'
-import { ACCOUNTS_URL, SITE_URL } from '../config.js'
+import { ACCOUNTS_URL } from '../config.js'
 const URL_ = import.meta.env.VITE_ACCOUNTS_URL || ACCOUNTS_URL
 export const possible = !!URL_ && import.meta.env.MODE !== 'preview'
 const SAY = { apple: 'Apple could not confirm it. Please try again.', down: 'The account service was asleep. It is awake now, so please try once more.', rate: 'Too many tries. Wait a minute, then try again.', code: 'That code is wrong or too old. Check it, or ask for a new one.', phone: 'Enter a 10-digit Indian mobile number.', sms: 'The SMS could not be sent just now. Try again later, or log in another way.', google: 'Google could not confirm it. Please try again.', off: 'This way of logging in is not available now.', email: 'We could not send to that address. Check the spelling.', mail: 'The email could not be sent just now. Try again in a minute.' }
@@ -27,9 +27,13 @@ export async function enterApple() {
   const u = await enter({ apple: ticket, nonce, ...(name ? { name } : {}) }); store.set('by-apple', true); return u
 }
 export const googleOnIphone = async () => enterGoogle((await native('google', { client: store.get('login-ways', {}).googleIos })).ticket)
-// Android shows Google's account box over the app. The browser is used only on a phone where that box cannot open.
+// Android shows Google's account box over the app. The app never opens a browser or the website to log in.
 export async function googleOnAndroid() {
-  let r; try { r = await NATIVE().google({ client: loginWays().google }) } catch (e) { if (e?.code === 'closed') throw Object.assign(new Error(''), { closed: true }); console.warn('Google box: ' + e?.message); await googleInBrowser(); return null }
+  const plugin = NATIVE(), { google } = loginWays(); let r
+  try { r = await plugin.google({ client: google }) } catch (e) {
+    if (e?.code === 'closed') throw Object.assign(new Error(''), { closed: true })
+    throw new Error(e?.code === 'account' ? 'Add a Google account in your phone settings, then try again.' : `Google login did not open. Please try again in a few minutes. (${String(e?.code === 'UNIMPLEMENTED' ? 'old app' : e?.message || 'no reply').slice(0, 90)})`)
+  }
   return enterGoogle(r.ticket)
 }
 // Google's own button. Its script loads only when a login page is open.
@@ -39,12 +43,6 @@ export async function googleButton(el, onTicket) {
   gsi ||= new Promise((ok, no) => { const s = document.createElement('script'); s.src = 'https://accounts.google.com/gsi/client'; s.onload = ok; s.onerror = () => { gsi = null; s.remove(); no(new Error('Google did not open. Check your internet and try again.')) }; document.head.append(s) })
   await gsi; const g = window.google.accounts.id
   g.initialize({ client_id: google, callback: r => onTicket(r.credential), ux_mode: 'popup' }); g.renderButton(el, { theme: 'outline', size: 'large', text: 'continue_with', shape: 'rectangular', width: Math.round(Math.min(400, el.clientWidth || 300) / 1.25) })
-}
-// The way through the phone's browser. Only this app holds the matching secret, so nobody else can use the pass that comes back.
-const b64 = a => btoa(String.fromCharCode(...new Uint8Array(a))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '')
-export async function googleInBrowser() {
-  const verifier = b64(crypto.getRandomValues(new Uint8Array(32))), challenge = b64(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(verifier)))
-  store.set('google-secret', { verifier, at: Date.now() }); window.open(SITE_URL + '#applogin-' + challenge, '_blank')
 }
 export const handOff = async (ticket, challenge) => (await call('handoff', { google: ticket, challenge })).pass
 export async function finishGoogle(pass) { const s = store.get('google-secret', null); store.set('google-secret', null); if (!s || Date.now() - s.at > 9e5) throw new Error('That took too long. Please try again.'); return enter({ pass, verifier: s.verifier }) }
