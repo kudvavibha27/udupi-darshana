@@ -40,7 +40,13 @@ export function login(people, why = 'off', content = null) {
   // Somebody just used the database, so it is awake: a good moment to read the content again.
   app.use('/api', (q, r, next) => { if (q.method === 'POST') r.on('finish', () => { if (r.statusCode < 400) quiet() }); next() })
   if (people) app.use('/api', accounts(people)); else app.use('/api', (q, r) => r.set({ 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Headers': 'authorization, content-type' }).json({ login: false }))
-  app.use((q, r) => r.redirect(302, HOME))
+  // Google Search Console asks for this small file to prove whose address this is. SITE_VERIFY is the file name it gives.
+  const proof = /^google[0-9a-z]{8,40}\.html$/.exec((process.env.SITE_VERIFY || '').trim())?.[0]
+  if (proof) app.get('/' + proof, (q, r) => r.type('html').send('google-site-verification: ' + proof))
+  app.get('/robots.txt', (q, r) => r.type('text').send('User-agent: *\nAllow: /\n'))
+  // No sending people on to another address and nothing to type here: that is what a false login page would do.
+  app.get('/', (q, r) => r.send(`<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Udupi Darshana data service</title><body style="font:18px/1.6 system-ui;max-width:640px;margin:40px auto;padding:0 20px;color:#1c2333"><h1 style="color:#a5132c">Udupi Darshana data service</h1><p>This address only stores saved trips and travel listings for the Udupi Darshana app. There is no login page here, and we never ask for a password.</p><p>The website is <a href="${HOME}">${HOME}</a>. <a href="${HOME}privacy.html">Privacy</a>. Questions: mahamayaenterprise23@gmail.com</p>`))
+  app.use((q, r) => r.status(404).type('text').send('Not found'))
   return app
 }
 if (!process.env.VITEST) {

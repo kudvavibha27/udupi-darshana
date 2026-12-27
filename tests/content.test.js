@@ -35,3 +35,7 @@ test('visitors read the content from memory; the database is asked only when nee
   try { const first = await fetch(u + '/content'); expect([200, 503]).toContain(first.status); const page = await (await fetch(u + '/refresh')).text(); expect(page).toMatch(/Updated|Just updated/); for (let i = 0; i < 5; i++) { const j = await (await fetch(u + '/content?region=udupi')).json(); expect(j.rows.map(x => x.name)).toEqual(['A']) } expect(asks).toBe(1); expect(c.get().notes[0]).toMatch('Row 3') } finally { s.close() }
 })
 test.runIf(process.env.TEST_DB_PASSWORD)('the content table works on a real SQL Server', async () => { const st = sqlServer({ server: 'localhost', database: 'udupi new', create: true, user: 'sa', password: process.env.TEST_DB_PASSWORD, local: true, tables: readFileSync('hosting/tables.sql', 'utf8') }); expect(Array.isArray(await st.content())).toBe(true); await st.close() }, 60000)
+test('the login server never sends anybody to another address and proves its owner only when asked to', async () => {
+  process.env.SITE_VERIFY = 'google1234567890abcdef.html'; const s = login(null).listen(0), u = 'http://localhost:' + s.address().port, get = p => fetch(u + p, { redirect: 'manual' })
+  try { const h = await get('/'); expect(h.status).toBe(200); expect(await h.text()).not.toMatch(/<form|<input|<script/); expect((await get('/anything')).status).toBe(404); expect(await (await get('/google1234567890abcdef.html')).text()).toBe('google-site-verification: google1234567890abcdef.html') } finally { delete process.env.SITE_VERIFY; s.close() }
+})
